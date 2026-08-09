@@ -1,0 +1,3476 @@
+﻿# Theren - Chronological Events  > Events are organized by session date. Transcript wording is lightly cleaned; entries preserve the chronological order of the source transcripts. 
+## Session 5-15-25
+- **Theren:** The goddess Tempest, the stone guys, Akros. It's Maern Varn. Oh, Mare Maern Tarn. Mare no. Mare Barn.
+- **Theren:** And rather Cromwell was the Greece.
+- **GM:** Sorry. I had a mild brain issue. Yes. Bias following from a distance. Hunter's mark is taking it kinda in the right direction. Anything anyone in particular wants to do as we're going Theren? Was that
+- **GM:** Alright. Acros will kind of bring up the rear following Theren then moving at his slow little old man pace. As you're walking, Vy, you hear a voice kind of in your head.
+- **Theren:** Hey, guys. I'm I'm sorry, but I gotta go.
+- **Theren:** Have fun filling in.
+
+## Session 5-25-25
+- **Theren:** Test is a multistage aerobic capacity test. Earth. Fire. Water. Air. Long ago, the foreign nations lived in harmony. And that all changed when the fire nation attacked. If it's gonna pick that up, it'd be really funny.
+- **Theren:** You know, I can make a story based on what the map. Like, I can see the map at where we are.
+- **Theren:** The last I remember is we were we were in the mine after Miranda had taken something off of either in the wall or off of one of the minor corpses. But we were tracking the things to the wall, and we found the place it came from. If I'm guessing at some point, it probably came out and attacked. Maybe. And it was, like, maybe a quick thing. But after following it, it came into this chasm, and there looks like there are it looks like Akrose probably made some witty comment or some knowledgeable thing about how old this place is and yada. But I'm seeing the signet. I'm seeing the symbol from the guy's ring that was here. I'm seeing a symbol of Lolth, and I'm seeing the symbol we're looking for and what looks like, one of the signs of Ines, if I'm guessing. So my working theory is that I don't know. As far as the recap goes, oh, and at some point. Jeff touched something. He shouldn't. How fast was I?
+- **Theren:** I was gonna I was gonna go ahead and extend the fourth level spell slot for Polymore. If I have a.
+- **Theren:** It's a fourth it's one fourth level total. I'm not gonna miss it.
+- **Theren:** He missed a couple of varies, but yeah.
+- **Theren:** And speak like that. Acura should not.
+- **Theren:** Actually don't think I did.
+- **Theren:** Different spider.
+- **Theren:** The sword actually have the same? Somewhere on it or no?
+- **Theren:** I don't know why we're wasting time with those two guys because clearly this is Theren.
+- **Theren:** What? What? What? What? Sorry. What's their name?
+- **Theren:** I'm not muted. I was just being quiet.
+- **Theren:** This is this is worth a first level spell slash, surely. TextMagic.
+- **Theren:** No. I'm I'm burning the spell slot for this one. I don't wanna wait ten minutes for Jeff to think about touching something he shouldn't.
+- **Theren:** But that's what that's what makes me more cautious.
+- **Theren:** No. No necromancy. No evocation. No abduration. Abulate its neck. Protective magic is abjuration.
+- **Theren:** You're ready. Yeah. I might I might wanna use it too.
+- **Theren:** One second here. I'll be right back. Hold.
+- **Theren:** Yeah. Very scare very scary big, very scary. Is there anything else within the 30 feet, or is there anything else out of range?
+- **Theren:** Is Akrose magical? Okay. Not like you lose it.
+- **Theren:** We were told not to trust anybody. He's the only one who I'm really suspicious of right now just because Itza gave us a warning. Though I'm also trying to really question that old man because he had a ring with this mark on it, which Theren doesn't know. But.
+- **Theren:** I'm sorry. What? I'm sorry. Sorry, Vai. I think the echoing down here is really ringing my ears. I could've sworn you just said we need to kill the nameless one, the eternal one.
+- **Theren:** I mean, yes and no. You see, to my knowledge, gods are Lies well, I guess, well, I guess, god's name never mind. Hold on. Delay that. Finding a god is not something that people do. Usually, we just bind and chain them away somewhere.
+- **Theren:** How long was I an owl sore?
+- **Theren:** Yeah. It lasts for ten minutes.
+- **Theren:** I the act you know, it took after you hit four, I realized that oh, now he's being silly because all eyes would have been faster. Jeff, where did you get this, and why was that not the first thing you told me after I came back from being an owl?
+- **Theren:** Well, that is, very interesting, but that is not a piece of God's name.
+- **Theren:** Jeff, I Jeff, I am telling you right now that is not a piece of God's name.
+- **Theren:** And why would I carry on a broken shard of useless metal?
+- **GM:** Yeah. Looking closer at it Theren, and this is a rock.
+- **Theren:** Is it a rock as in is a rock carved to look like the sort of a blade or as an it is a blade that was turned to stone?
+- **Theren:** Well, I don't I guess that would be an interesting question. Would you consider, like, if something was petrified by, like, I don't know, like a basilisk, would that count? It still be manageable if they're petrified. A really interest. Well, like okay. Because.
+- **Theren:** That's an I guess that's an interesting thought of whether or not if someone because technically, there's no man like, if you once you return to stone, you are still stone. But it can be reversed.
+- **Theren:** Petrification? I don't think so because it's not because once you're petrified like, petrified is a condition. It isn't a spell effect. Okay. I'll be off and on real quick again.
+- **Theren:** No. You need a like, the basilisk antivenom or greater restoration, I think, for that.
+- **Theren:** Does it look like a shattered sword blade? Or is it just a rock that has a weird shape?
+- **Theren:** Is a really good point, actually. 24 for investigation.
+- **Theren:** And both of those are fetch.
+- **Theren:** Right. You said that you've seen this the symbol in the North before?
+- **Theren:** You have it oh, I didn't know I didn't realize that's what he stole.
+- **Theren:** What was Jeff, you went to that shrine. Right? What's there?
+- **Theren:** Gems, little symbol. Is that enough for history or religion, Jack? Let me write proficient. I'm an expert in history, so I will choose that. Oh, god. That was. Not in the tray, but it was on the table. 18. Low roll.
+- **Theren:** Oh.
+- **Theren:** Also yeah. And my lightsaber.
+- **Theren:** So, try sound boy. Sun blade. Should look at that. I know this is, like, a whole different timeline I remember, but I think it'd be really. To mess with this naive.
+- **Theren:** Okay. But, anyhoo, anyway, I wanna focus on this first because that's the thing we're looking for. It's like soup and magic.
+- **Theren:** You know, Jeff, go ahead and plug the cube. It doesn't give up any evocation magic. It should be fine.
+- **Theren:** A cube has six sides.
+- **Theren:** The altar wasn't magic that we're using.
+- **Theren:** It is silent.
+- **Theren:** Wow. Who could have predicted that? The prince of lies and an evil what okay. Wait. Hold on. What do you mean it's evil, and why did you say silent?
+- **Theren:** I will.
+- **Theren:** I will walk up to it.
+- **Theren:** I will go ahead and.
+- **Theren:** Is up and whatever goes down?
+- **Theren:** Jeff, what was the specific question that you were asked?
+- **Theren:** You said silence and that was in perceived as an incorrect answer?
+- **Theren:** Trying to the prince of love would make sense that it doesn't want the honest truth. An honest answer, I guess. Maybe.
+- **Theren:** Inflation.
+- **Theren:** I remember when I remember when two counter pieces were installation.
+- **Theren:** Oh, it was, Was a gate stone.
+- **Theren:** Mean, like, lying down? Or.
+- **Theren:** Any good.
+- **Theren:** That's a fantastic question.
+- **Theren:** Are like, what do you mean you were told? You knew you knew about this?
+- **Theren:** And he didn't bother to speak up before.
+- **Theren:** Yeah. Yeah. His name's Akrose. Little creepy. Okay. Well, we are in a hidden temple to the prince of life. What could possibly go wrong?
+- **Theren:** Verify that was.
+- **Theren:** His name's Akros. He's named after Arkos. Afros, first of his name, son of Arkos. Every generation may flip a letter.
+- **Theren:** Yeah. That's why you think I'm staying, like, 30 feet back.
+- **Theren:** This is not the spot I come. Else is there? There's all it's always a dungeon. It's always oh, he it's always staring. There's this really cool artifact you might wanna go research. And, of course, it's in a dungeon. Hey, Thera. There was this my child got lost, and, of course, they're in a dungeon.
+- **Theren:** My cat ran up a tree. I climbed the tree, and the tree's our dungeon.
+- **Theren:** I forgot my keys. I left my keys at home. I go back to my home, it's a dungeon. And the keys and the keys are a mimic. This is why I prefer traveling. It's out of the basement of the dusty. So we have a room at the end of the Western hallway that seems to have a dragon's a black dragon's head mounted. The south goes into a room that we can. Goes into a corridor that we can barely see another room on. And the one to the east curves to the south. Also, I say, hey, Jeff. Oh, wait.
+- **Theren:** I was gonna say, hey, Jeff. Heads or tails?
+- **Theren:** Tails. Okay. Let's go west then.
+- **GM:** Alright. Go ahead. Theren. And can you do this for me? I need you to move your token right to here. It take your screen anywhere?
+- **Theren:** It did, it's blacked out.
+- **Theren:** How long did that take to figure?
+- **Theren:** Looks like it splits. Is it? I don't have it at pull. Nope. Self. Note to self. Buy a 10 foot pole or a collapse pole. Next. Right.
+- **Theren:** I should have the Tech Magic up still for, like, the next four minutes.
+- **Theren:** Of course, if it's a mundane trap, it wouldn't tell me anyway. One time where detect traps would work, except detect traps is a useless spell.
+- **Theren:** Don't touch the at least for the love- the love of the gods. Do not touch the. No.
+- **Theren:** Do you guys one of you is a cleric. One of you should know exactly who that is and why we should absolutely not be messing with that room.
+- **Theren:** There is only one entity in all of D&D that has five dragon heads of each chromatic color. There is only white.
+- **Theren:** But because Wizards of the Coast wanna give us the rights.
+- **Theren:** It's Lies, I am just a home DM, man. I can't afford this.
+- **Theren:** Can barely afford what I'm paying you now.
+- **Theren:** We have two or three pieces of God's bang.
+- **Theren:** Three pieces of guys'.
+- **Theren:** And we know that there are five. Correct?
+- **Theren:** I'm remembering from what I've remembered from either my legend if I'm remembering from my legend lore. Well, each of these pieces was associated with one of the name none Lies the nameless one.
+- **Theren:** What I'm curious is if we have a piece for the from this.
+- **Theren:** Oh, I highly doubt a summoning circle in this room would summon a thing that would in any way be an ant.
+- **Theren:** Since when are you since when are you proficient in rooms?
+- **Theren:** Thought that just tells you language.
+- **Theren:** I get the same gist from looking at the room? Is someone who has learned in magic?
+- **Theren:** Also an expert in this. As per my usual, my rolling above a 12 well, I guess I rolled only three till I got one.
+- **Theren:** That makes it worse.
+- **Theren:** The things I was hoping to link Vy too is if I could get a little more of a detailed idea of what these rooms are supposed.
+- **Theren:** Is it this is gonna be this is. Spend who knows how long it there'd be no way to tell. Are the gems magical?
+- **Theren:** Like, it's faint as in like they're a piece or something but them in themselves are not potent.
+- **Theren:** Do we really wanna be messing with this?
+- **Theren:** Jeff, this is a. Is said if we die, we don't actually die.
+- **Theren:** Five stones, five pedestals, five dragon pedestal before each dragon. But why would there why is there a dragon queen. Chamber and a prince of lies have. Hold on, before I mess with this, there's something I saw I wanted to check out real quick. Jeff, so help me so help me pour not Varn, tear. So help me tear if you move these stones while I am gone. You will spend the rest of the session as a sheet.
+- **Theren:** A statue back here I wanted to check out.
+- **Theren:** Yeah. Why am I not supposed to?
+- **Theren:** You know who you have any idea who this is?
+- **Theren:** Actually, Vy got a good point. How big is the statue?
+- **Theren:** Vy, you wanna stand on my soldier's shoulder to see if the book says anything?
+- **Theren:** I have a strength of 10. Bearing capacity is what?
+- **Theren:** She is care but she is carrying a 39 pounds of stuff that doesn't Lies.
+- **Theren:** So it's whoever violates well, it's a hundred and 30 nine. So unless violates 20 pounds.
+- **Theren:** I could not lift that.
+- **Theren:** I can't I can't lift mine.
+- **Theren:** No. Actually, I actually, I have them, but I am not attuned to them.
+- **Theren:** Why you lift me up every day?
+- **Theren:** Okay. I can come back down now. Yeah. Yeah. I I'll just hop I'll just hop off.
+- **Theren:** The book just says ask me, like, across both pages. There's. That's a great quest.
+- **Theren:** Was the sky blue in your time?
+- **Theren:** Are you aware of current event? As in as in the year of as in the year of whatever year.
+- **Theren:** Vias is okay. I won't explain I won't bother explaining.
+- **Theren:** You are one of the entities now called the nameless one. Is there more than just you and the queen of dragons represented here in this in this, temple shrine? Are all of you here?
+- **Theren:** Can hold on. Can you can you can you say those again real quick?
+- **Theren:** Bye. Can we please try and take this? Seriously for a second. I know you're having fun with, you know, the Prince of Lies. We are currently standing in a temple to multiple of the Nameless Ones right now.
+- **Theren:** So that means either the Reaper, the Many, or the Black Hand is not here. That's not that's not a question I am making a statement because we know for a fact that Prince of Lions and the Dragon Queen are represented in place. So his answer, he missed one. But you but you said who wait. You said who is not who you said who is here. Which means that all of them are not.
+- **Theren:** No. They asked the and Miranda asked the reverse of Jeff's question.
+- **Theren:** No. Because because yeah. I know. Because otherwise because yeah. Because your answer because that's why I was looking at like, I thought you were naming the names because technically, one of those would be false. Which doesn't which I thought was a clever interpretation of the question.
+- **Theren:** Well, yeah, I can't I because I don't yeah. I don't know why you gave two because otherwise, I'm thinking why did you give two different answers to the same question.
+- **Theren:** Okay. Well, no. It was because Jeff said.
+- **Theren:** Right. And you list and then you said me, and then Miranda asked who is here. And if you gave five names again, it'll be the same question. He should've just said me.
+- **Theren:** I will defeat them.
+- **Theren:** So who okay. So who is not so who is not here? Or who is sorry. Who is here?
+- **Theren:** Who is here? This is I'm repeating what Vy said just to get so just so you get a second chance.
+- **Theren:** You can go through the whole other pantheon.
+- **Theren:** Who is here of the nameless one?
+- **Theren:** That makes sense. He he was locked away somewhere else. You're saying that the physical and you're are you saying that the imprisonments of the of the nameless ones are here?
+- **Theren:** What is the perp what? Is the purpose of this place.
+- **Theren:** If you ask him anything personal related to him, I am going to turn you into a sheep. Unless you think it's relevant to this conversation we're having.
+- **Theren:** Is York's Chamber clearly marked?
+- **Theren:** Doesn't say Istus character, but that'll take the win.
+- **Theren:** What was not summoned in the Dragon Queen's chamber here?
+- **Theren:** Of the nameless ones, who is here? Sorry. All the Nameless Ones who is not here.
+- **Theren:** Didn't like the answer to those two questions.
+- **Theren:** Well, no. This is just slow. What I understand the history of the town, they have always done this. It's just become a little more than recent.
+- **Theren:** Was auto in the last visitor?
+- **Theren:** Did Odoland take an object from this place? Was this a personal item of one of the. Name all of the chambers. That he took something from.
+- **Theren:** What room did he not take some?
+- **Theren:** Because I'm assuming he is named all.
+- **Theren:** I'm I'm very happy with that question because we got all the major rooms of this dungeon.
+- **Theren:** Was God's been forged here?
+- **Theren:** If one wanted to stay as far away from the forge as possible, which way would they go?
+- **Theren:** Finally is trying to get he's finally trying to get the better.
+- **Theren:** Mean, don't we kinda with our school?
+- **Theren:** That was Jacob. That was that's actually answering now.
+- **Theren:** Mean, I've been assisting the Queen of Air no, not the Queen of Air doctors, but the Princess of Shadow Glass.
+- **Theren:** We don't know. Syllen old. Remember?
+- **Theren:** This place is old. Madeline was the last person to come here. With Adalyn looking for information on God's Bane, he was last here. Did he happen to plot information to God's bank? So he was here for the cards, and he happened to stumble upon God's Bay. That's not a question. I'm state that's a statement. Okay. I love this. Theron is having such a fun time.
+- **Theren:** Would harmful effects fall someone who messed with the Dragon Queen's shrine?
+- **Theren:** It's a terrifying answer. If you do it right, then something bad happens. Varn will befall someone who does it correct. That's Zane clarifying the DM. That's that would be an accurate interpretation of that.
+- **Theren:** Gotcha. Okay. Jesus. Okay.
+- **Theren:** What we would glean from Lies if you did it right, nothing wrong nothing bad.
+- **Theren:** Vi. If you want to go mess with different rocks, I think that Dragon Room is safe if as long as you put the colors in the right spot.
+- **Theren:** Let's see what see what it summons because Alwyn didn't take something from that room, which means it's still there. Wait. No. That's some in the gem. It summoned the gem. That was the last thing that was used for. It was used to summon the gem. Oh, there's something tingling on my brain, and I would also assume Theron's brain on the Dragon Queen and the five gems. I feel like there's a story about that some.
+- **Theren:** Sorry. Vi, you put what gemstone where?
+- **Theren:** That makes sense, Revive.
+- **Theren:** Why? What did you do?
+- **Theren:** Why? Why'd you put the green button on the white head?
+- **Theren:** It's not It's the Queen of Dragons. A chromatic dragon. It's Vy color. What part of chromatic don't you understand?
+- **Theren:** What happened to the gem?
+- **Theren:** You should stand on it, just to be safe.
+- **Theren:** I'm I'm sorry. I am having a moment of how why you thought it would be an order of the dragon head and not by the color with which the gem was associated with each dragon.
+- **Theren:** Wait for it to change to 9, then Theren tell me.
+- **Theren:** I don't know if it matters anymore. There's only four gems. You can't complete the puzzle.
+- **Theren:** Uh-oh. Oh, so you were right about the size, but you had to put the colors in the right order. Oh, boy. Call okay. We're gonna figure that out, but that's one question I wanna ask the Lies real quick. It possible for a mortal to learn your name?
+- **Theren:** Misinformed information did I give you?
+- **Theren:** Okay. Why does it say ten?
+- **Theren:** Most of the dungeons I've been in the puzzles have been simpler.
+- **Theren:** Now's Catharen just making an open statement. Because, like, in the history of, like, a lot of dungeon creations, a lot of these places were created so that, you know, their followers could do it. Now I have to keep in mind, sometimes it's designed for very specific followers, but sometimes Lies also just you just needed to know enough, which means they weren't that complex. This one apparently is actually a 10 on the difficulty scale. Why is it saying the number.
+- **Theren:** But all five sigils say 10.
+- **Theren:** You know how the puzzle of the dragon queen? Oh, he doesn't know. Oh, crap. Okay. We're on our own, guys. The prince of lies doesn't even know how this one does that make.
+- **Theren:** Hej, Syllen.
+- **Theren:** So don't be mad, but I'm pretty sure we're in a we're in a temple to all but one of the Aimless guys right now. 야 형약야.
+- **Theren:** Yeah. Well, what can I say? We're we have a hero complex. We're sorry. We think we have sorry. We think we have plot armor. I'll explain that to you later. But, Need an additional insight here. This is a puzzle for the dragon queen as you can see. The number 10 is in three of the spots where three of the gems were destroyed. Do you have any idea what that number might?
+- **Theren:** Well, gold is the color of the metallic dragon, which is the opposite of the well, it's the counterpart to the red dragon essentially, fire.
+- **Theren:** It just the instant antithesis to it? For Vy. Silent. Silent. I'm already in a brain work off of the puzzle. I don't need you give me a brain work out. I just I just had, like, 20 played 20 questions with the with the prince of lies and got actually really great information.
+- **Theren:** Oh, sure. We're talking like coin.
+- **Theren:** I will.
+- **Theren:** I will if I throw. 10 gold onto one of the on on one of the 10 spots, what have.
+- **Theren:** Let's just go to the closest one over there.
+- **Theren:** I will proceed to burn another 20 goal on the three miss. Or the two other two miss. I will atone for this I will atone for my sin.
+- **Theren:** No. This is my fault. I thought this caused liver.
+- **Theren:** What it means is that.
+- **Theren:** Vy would you will you ever forgive me for how mean I have been to you?
+- **Theren:** Why we are best of friends?
+- **Theren:** Why don't you try that green one again? Uh-oh.
+- **Theren:** Oh.
+- **Theren:** Wait. Wait. Wait. Wait. Wait.
+- **Theren:** Yellow one is frozen in place. It can't be moved. Correct?
+- **Theren:** It's just gold. Go ahead. Put the green one on.
+- **Theren:** Will I will finance this expedition.
+- **Theren:** It's just another 10 gold to get the other gem back. Unless the number went up.
+- **Theren:** The black one's a guy.
+- **Theren:** I will deduct the 20 goal to get the rest. What's the order for.
+- **GM:** Yeah. Theren paid to get it back.
+- **Theren:** Interesting. That means only one can be picked up at a time.
+- **Theren:** The white one can take one hit before it gets set.
+- **Theren:** Question is whether or not it could survive blue. I guess, to be on the safe side, what that means is either green or blue has to be placed before white.
+- **Theren:** Put blue Haskell before black.
+- **Theren:** Green has to go after white and red.
+- **Theren:** No. Because if you place red, it will well, wait. Did red reach the.
+- **Theren:** Oh, okay. That's gotcha.
+- **Theren:** Red. So red does yeah.
+- **Theren:** No. Red has red has to go light, and black has to go after blue. White has to go either after blue and before green.
+- **Theren:** Green has to go green and yeah. But green has to yeah. Green has to go before white.
+- **Theren:** Alright.
+- **Theren:** Let's I'm gonna.
+- **Theren:** What I was gonna try.
+- **Theren:** And green one the green one went the green one went here.
+- **Theren:** So blue was gonna be our first one anyways, and it's gone. And we said white was next?
+- **Theren:** Alright. And then real quick, we gotta go black.
+- **Theren:** And one grab red.
+- **Theren:** Vi, you wanna be the first to see the secret chamber?
+- **Theren:** I mean, it was it in a sense, it was color matching, but there was an order to the color matching.
+- **Theren:** That's fine.
+- **Theren:** For an uncut emerald of that size?
+- **Theren:** I guess I didn't yeah. But I feel like cut gems are always worth more than uncut. Okay. Not these ones, though. These are special magic emerald shrimp.
+- **Theren:** Like, how much goal are we talking about?
+- **Theren:** How much gold do I have left? I actually.
+- **Theren:** Don't know if your god would like that.
+- **Theren:** I know I don't have six. So how much do I spend on that?
+- **Theren:** I don't know if I kept my gold up, dude.
+- **Theren:** Gotcha. That is.
+- **Theren:** No. That's not no. Just until you're in the dungeon, you can have a special thing. If we're gonna forge it, we need dragon fire.
+- **Theren:** Think we would need actual dragon fire.
+- **Theren:** I wanna keep going. I don't work I don't work tomorrow. I'm just going to Indianapolis.
+- **Theren:** It's one of my hobbies. That's what I do. Only four hours. It's really not that bad.
+- **Theren:** That was a personal that was a personal favor for a friend.
+- **Theren:** Five hours is nothing. Oh, this is a really cool dungeon. Holy crap. That was just one.
+- **Theren:** Well, think about this well, Jeff, think about it this way. We're gonna come back to this place.
+- **Theren:** We get if once we once we get all the once we get all the pieces.
+- **Theren:** I would like to keep going because I know I know, like, now I will not be available because we'll be doing tech week. Two weeks from now, I'll be doing tech week for Hunchback, so I will not have high.
+- **Theren:** I would like at some point, I would like to do the show and be a tit and be either the titular character or one of the main characters. But this time, I am, like, the main characters one of the main characters' best friend who has no song Lies scripted. Anyhoo, I get to do a cool sword fight though. Would like to keep going because I'm this is cool. I am oh, this is cool. This sigil reminiscent of the one we came in on?
+- **Theren:** But it's deactivated.
+- **Theren:** How do you say currently?
+- **Theren:** But you see, the fun time I did that with my players was a glip of warding.
+- **Theren:** Well, it's like there was a crossbow and a shield mounted up on a wall, and they both came off as magic. Lies enchantment based. He went to remove the shield. But the thing is, based on where the Syllen was run, it gave off an enchantment, which is the same school that a glyph of warning is. He picked up the shield and the she and the cue for the trigger was the move removal of the shield from the wall. Oh, yeah. So then they deploy up.
+- **Theren:** No. I mean, they were high enough level. It didn't kill them. I just thought it would be funny to be like, hey. Manage the pen. Boom. I'm taking it.
+- **Theren:** Really? What about that what what about that sigil there?
+- **Theren:** Because you have to damage it.
+- **Theren:** Okay. Let's think this through. That could teleport us in theoretically anywhere, maybe to, like, one of her original shrines, which may be a place we really don't wanna go.
+- **Theren:** We don't know. He didn't say we didn't have. Because I was looking for the Ford. Because if that if the Schemash or God's Bane were somewhere, that's where they'd be. I'm also really curious what the heck's in his book.
+- **Theren:** I swear before the old gods and the new, I will learn what your name is just for the fact that I can say it with contempt.
+- **Theren:** Hey, guys. What room do you wanna go to next?
+- **Theren:** That would be a great name for, like, his note organization tool.
+- **Theren:** No. No. He's gonna go down and then turn right.
+- **Theren:** A great question. Where is.
+- **Theren:** I will ask the statue. Is the most roundable roundabout path or one trying to avoid?
+- **Theren:** To go south. Right. Or go south and turn right. Okay. So go north and turn left.
+- **Theren:** This is the fun part of having to answer questions untruthfully.
+- **Theren:** Protect stuff, make stuff seem like other stuff, make things curse, make things do stuff, know all the stuff, pass this towards That's great. I love that. Some magic in what they do.
+- **Theren:** I know how to get to the reaper. Wanna go there, or it can ask about the many or the black hand, or do you wanna go to the room of mirrors? Or you can go to the room with his book.
+- **Theren:** I mean, I mean, I.
+- **Theren:** I literally have magic where I can just summon things. Critted.
+- **Theren:** See, I can just turn into something heavier.
+- **Theren:** Would be a very I would be a very craft elephant.
+- **Theren:** Well, here why why don't you pick where we don't. Okay. Then we're going to the restart.
+- **Theren:** Go to north and make a left. Oh, yep. That looks like. That list looks like a river room.
+- **Theren:** I don't have my detect magic.
+- **Theren:** Yeah. Think about it. The last like, why am I the enabler right now? When does Darren become an enabler for this?
+- **Theren:** Mean, Jeff kind of get there in the pep talk of if we die, it doesn't really matter, does it?
+- **Theren:** There's I pulled out. So there's gonna be two. Pulled out. So there's gonna be two.
+- **Theren:** Why did Gels cut by the name? Is it because he didn't have a backbone?
+- **Theren:** Classic. What the heck? What are low level spell slots for anyway? I'll bring another one for detect magic.
+- **GM:** You get around the skeleton Theren, or each of the skeletons, you see, enchantment. And around the two on each side of the main one, you see. Sorry, amongst all three of them you see enchantment and necromancy. And then beside each of them, you see. Gonna say evacation.
+- **Theren:** Pool, the pool of pool of blood is not magical.
+- **Theren:** And the and the stone altar, is that right?
+- **Theren:** The only things magical are the skills. And they're all ident and all of them have identical magics, or are the two ones on the left and right evocation?
+- **Theren:** This may be the worst idea I've had yet. I think we might need to talk.
+- **Theren:** What's the song by?
+- **Theren:** Yeah. It's called the. It'll be un yeah. It's called the undeched shuffle though. 这 是 能 不 要 来 一 记 R Vy. Hope to see what happens. This might do absolutely nothing, but and here we go. I beseech the grant an audience.
+- **Theren:** Guys, I just realized that we came here because I thought there'd be something cool. Now I'm not sure what to do.
+- **Theren:** He was about to say something.
+- **Theren:** Yeah. That's a great place to start, actually.
+- **Theren:** Is that dead?
+- **Theren:** Oh, I know this. I shall choose.
+- **Theren:** He's f He's got fudged down here?
+- **Theren:** Oh, I have to step oh, I have to step over there? Okay.
+- **Theren:** Just my maximum is increased by two or current health code.
+- **Theren:** Actually, I did not have full health enterings done.
+- **GM:** Theren, yes, you take two points of damage. Maximum health is reduced by two. You have done well, and for that, I will grant you information and a boon. To kill a god. You simply have to have the doors of death open to that deity. Normally, they are closed, but one with dominion over death can open it for such deities. He'll kinda reach out with his scythe and kind of, like, almost, like, knight you. Blade going one side to the other. And you now have the following.
+- **Theren:** And what was that last that he said? The a follower of that deity can open those doors? Or a follower of dip an entity sorry.
+- **Theren:** Come on, Vy. Be sensitive. These guys don't have bodies, honey.
+- **Theren:** Out of game, the next time Theron gets to introduce himself to somebody, his goal will be to say, I am, you know, I am Theron, mover of mountains, speaker of the nameless ones. Something along those lines. Like, having spoken to them, that'd be awesome, but hang.
+- **Theren:** Oh, well, by the time this time is over, we're hopefully gonna have spoken to all of them. Three, you know, forget Solani. The dragging time leads up to. Okay. Actually, that could have gone a lot worse.
+- **Theren:** Which way do we wanna go now, guys?
+- **Theren:** I cannot I cannot see. I am legally blind.
+- **GM:** Yeah. It'll stop taking notes at three hours. Theren. Nineteen. Just from seeing, like, he has currently, like, kinda sunken eyes. His skin is pale, kind of a yellowish. You recognize this as zombie rot.
+- **Theren:** Rest one of the I think one of the restorations does, but.
+- **Theren:** It's fine. I'll be fine.
+- **Theren:** That lesser restoration queues these right?
+- **Theren:** I know. That's why I'm getting confused with.
+- **Theren:** I know. Lesser restoration. You touch a creature and can end either one disease or one condition afflicting. It's something that less a restoration.
+- **Theren:** Uh-oh. Did they change the wording?
+- **Theren:** Oh, it doesn't do disease.
+- **Theren:** That's the old that's a new spell.
+- **Theren:** I think is that doesn't zombie doesn't is zombie rat one of the listed diseases in the book?
+- **Theren:** I also know that some of the I know some of the diseases also end after a certain number of successful saves.
+- **Theren:** Though, I will say for some of those diseases. Saving throw usually is after a period of days, not.
+- **Theren:** Oh, I know I know this one's name. His name is Pestilence.
+- **Theren:** I'm fine, guys. I'm just I'm not I'm not actually I'm not that bad. I'm just I'm just acting.
+- **Theren:** Hey. Thanks, Jeff.
+- **Theren:** What do we think is over here?
+- **Theren:** What? What do you mean Dungeonmaster? I'll be repasting.
+- **Theren:** Gonna take alright. I'm just taking a step in. Woah. Woah. That was trippy. Lies just tug us back to you.
+- **Theren:** What year do you last remember?
+- **Theren:** Let's see. What are the major historical events of the last house Theren? There's this. So you missed and I rattled off, like, the 10 biggest events that happened since then.
+- **Theren:** Mean, probably. That sounds like a pretty major event.
+- **GM:** That's a pretty major event. They succeeded Theren, but now he's not. Round. I was sent to stop him. And we failed.
+- **Theren:** Is interest still alive? Question mark, or is she even.
+- **Theren:** Actually, I forget. Is Istus no. Mistral still, like, disappeared. No one knows what happened to her. Oh, mister's back. Oh, yeah. No. She's back.
+- **Theren:** You wear the symbol of Oghma. What's your concern with Mystra?
+- **Theren:** Oh, there's some powerful magic here.
+- **Theren:** You write it down?
+- **Theren:** Hey, Keith. I've got I've got I've got scribe and chalk, but it's the best I got.
+- **Theren:** You wrote down five letters, but it's only by the decimal.
+- **Theren:** Wait. Wait. Wait. Wait. Wait. Wait. Hold on. His but his name had five letters.
+- **Theren:** Theren any chance. I could glean a letter based on the way his hand was moving.
+- **Theren:** Why isn't his why isn't there a shrine to him here?
+- **Theren:** The eternal one.
+- **Theren:** Are actually vaguely familiar of where it is.
+- **Theren:** Know it's on another we know it's on another plane of existence.
+- **Theren:** Alright.
+- **Theren:** Hope you don't have to ask. Yeah.
+- **Theren:** Woah, wasn't it like that book of dark rituals?
+- **Theren:** It's not tier.
+- **Theren:** Not ill mater. Oh, I'm sorry. Ill mater ill that's right.
+- **Theren:** That's awesome. I knew what you were talking about because there's an air there I was chanting what the arrow was called.
+- **Theren:** You kind of level drawing on that? Your turn on your turn on dead doesn't destroy undead yet.
+- **Theren:** What level.
+- **Theren:** That's no. No. No. No. That's.
+- **Theren:** That kinda makes sense.
+- **Theren:** Right. Because, right, because at that point, the damage you're gonna do will probably destroy most dead of on debt of that TR.
+- **Theren:** We know that the principle Lies in five letters. We don't know what they are, but we know that it's phi. I so I swear I will figure this out.
+- **Theren:** It's it is a good stopping point, I think. And we set we still have the scribbler still has the note.
+
+## Session 6-28-25
+- **Theren:** Did we really just was the last session really the first time we entered this dungeon? Wow. I have a lot of notes.
+- **Theren:** Cause we went into the ruins partially by accident, mostly on purpose.
+- **Theren:** Well, Jeff tried to give me a piece of God's Bane that was just a rock.
+- **Theren:** Theren we went to we checked out the temples that were on the top side. Vy talked Vi talked to, Izin Izzdyn. Something happened with that I'm not entirely aware of. Jeff went to the is this temple and actually didn't touch anything for a change?
+- **Theren:** What to what was it? The one to the other temple, but I think we said was. Symbol of the earthen prince. So that was interesting. Then we found the we found the metallic cube with the that's a lies place that we found, As answer a riddle or question in a weird way, but that teleported us to the, to the hidden temple. We were there, we started exploring. We found a Tiamat room or sorry, Queen Of The Dragon's Room.
+- **Theren:** After 500 gold's worth of experimentation, figured out how to beat the puzzle. Then we found a statue of the Prince of Lies who seemed to answer our question untruthfully.
+- **Theren:** Oh, no. This is the passion tea lemonade.
+- **Theren:** But the yeah. So, actually, so talking to the statue, I actually found out a lot of information about what is down here, specifically who is down here and some of the other rooms that are here. And then yes. We got to the Dragon Queen puzzle. Then we found the Reaper.
+- **Theren:** Yeah. Of course. You know? Questions that don't help us in our current mission, but maybe we are important, just an evil entity that might try and kill us later.
+- **Theren:** Aaron's got a zombie rot, apparently. But I do I do have a boon. One of you I think is it Jeff who has the boon from the Dragon Queen? Yeah. But, anyway, we went to the went to the dungeon block, and Jeff set some of these souls free. Also learning the Prince of Name has Prince of Lies' Name has five letters and out there it has a new quest.
+- **Theren:** Jag är stolt för sommarens stugor.
+- **Theren:** We talked about what room did we wanna try and find?
+- **Theren:** Think yeah. Yeah. The forager is the one. Definitely one of the high priority.
+- **Theren:** That'd probably be a good place to start. Because then we can because then if we find what we want there, then we can spend the rest of the time exploring the rest of.
+- **Theren:** So here's how how that works is that, technically speaking, sleight of hand is not the skill used to pick locks. It's thieves tool.
+- **Theren:** Having proficiency and thieves tool allows you to add your proficiency mouse because it's a DEX based tool. If you want if you wanna be technical, if you're proficient with these tools and sleight of hand, it should be the same number. That that's oftentimes why sleight of hand gets used is because if you have sleight if you have these tools, a lot of times they're all personal sleight, which is why that these tools just gives you proficiency in the check.
+- **Theren:** No. No. I said those are, do you have any idea what dry rot looks like?
+- **Theren:** Those aren't dirty. Those are ruined.
+- **Theren:** No. Look at this. It's like I'm not touching that.
+- **Theren:** Wait. Hold on. Wait. Bye.
+- **Theren:** Another one down here.
+- **Theren:** Like to cast before. As I'd like to cast a clip of warning and put it. I don't actually, I don't have that spell so late.
+- **Theren:** No. That'd be funny. No. That'd be funny, though.
+- **Theren:** Specifically when Vi touches.
+- **Theren:** Jeff, why are you running laps?
+- **Theren:** What is well, the book that looks maybe readable.
+- **Theren:** This is, that's right. Well, it's someone buying someone you never care about. So.
+- **Theren:** If I very gingerly open this book.
+- **Theren:** Just where did it go?
+- **Theren:** That would be that it would be a d 20 reroll seventeen eighteen nineteen point.
+- **Theren:** This was a spellbook at some point.
+- **Theren:** Thanks bye. I'll just take the book.
+- **Theren:** I am aware of how of how the fungi travels.
+- **Theren:** Actually, no. Mold isn't a fungi. Right? Oh, is it?
+- **Theren:** Is it is it a mic curled?
+- **Theren:** Is a fungi.
+- **Theren:** A very specific mold is like a specific kind of fungi.
+- **Theren:** It's called black hole. It's technically it's still a fungus. It's a very bad don't breathe it.
+- **Theren:** No. Actually, I have a thought. We found, like, this little this little circle. Right?
+- **Theren:** Just I had some time I didn't think. This either takes us somewhere where the Dragon Queen wants it to go or. Now here's my reasoning behind this. If this is such a massive dungeon, it might connect us to other parts of it.
+- **Theren:** I inspect the sigils on this or to see if the runes are sigils to see if I can get an idea of where if it goes like, I guess, how it's linked, I guess, if that makes sense.
+- **Theren:** I also realized I had Vy I had one of my players ask, Hey, where's this teleportation circle going? I'm like, Well.
+- **Theren:** Technically, the well, it's like well, technically speaking, this the teleportation circle wouldn't necessarily tell you where it goes because it receives. Unless the unless this one is linked to one specifically, then it might have a rune for that location.
+- **Theren:** Okay. Okay. Well, that is a natural 20 for 30.
+- **Theren:** We have an hypothesis. We have gathered some information. Now let's test.
+- **Theren:** I was, I studied at the Arcat at the Arcana of, why can't I remember the name of the why can't I remember the name of the Elvers city I built? Ariand. I studied the Arcana of Ariand. I understand how this process works. I will step on the sigil, and I will say forge.
+- **Theren:** As part of that 30. I get an idea of how this is activated? Because I thought if I just said the word, it would go. That was wrong.
+- **GM:** Yeah. You I will say on a 30 Theren seems to be some kind of force that is suppressing the teleportation properties of the sigil. You get the feeling there's something else within the dungeon you need to do before you will gain access to this.
+- **Theren:** Oh, so it's in dirt.
+- **Theren:** Armed with expertise.
+- **Theren:** Actually, something oh, sorry. That's it says it's I was gonna ask her what I wrote down for what I wrote down here for one of the rooms because it looks I almost said, like, control center room. It's like, no. It's card creation.
+- **Theren:** No. It's fancy because you get to, you know, travel the world, have money, get a full night's sleep, and have, you know.
+- **Theren:** It's a black ottlet fist.
+- **Theren:** Guys, I think this is the room for the black hang.
+- **Theren:** I'm hiding behind you. I'm I don't wanna waste the spell slot because I'm quickly running out of the house. I was looking more for in our to determine if there's something, like, more I'm looking more along the lines of our account and not, like, gain any properties from it. Just is there something that we have to do?
+- **Theren:** Okay. J. F, you're not you're not gonna believe this. A 30 again.
+- **Theren:** Thanks. Thank you. Thank you, Miranda.
+- **Theren:** Okay. Good news, bad news. Probably mostly bad news, actually. Whatever this door is being whoever like, the door is magically sealed and whoever placed it doesn't want anyone going. We'd have to I mean, we'd have to suppress the.
+- **Theren:** Have to suppress have to suppress the seal or find another way in. Do we know about the black hands, Jeff?
+- **Theren:** There's not no. There is oh, is there?
+- **Theren:** Joe.
+- **Theren:** Actually, that's a great explanation of a high wisdom.
+- **Theren:** Yeah. The one that got dominated.
+- **Theren:** Oh, you're not sure. Oh, I thought you're not to buy.
+- **Theren:** I know. I realized that, literally, it's like you're bobbing your head towards. I was like, oh. Uh-oh.
+- **Theren:** I was gonna I was gonna let you get there on your own.
+- **Theren:** More of an autonomous collective.
+- **Theren:** She's looking for a show. Do that, you guys aren't gonna like it.
+- **Theren:** I guess it's not pattern.
+- **Theren:** Let's center it. 20 foot u? Sorry. I don't have my cards. Gonna need a wisdom save I'm gonna need a wisdom saving throw from bulldozer, Jeff, and Vi.
+- **Theren:** That fails. No. My spell what's my spell safe, DC? 18? Yeah. No.
+- **Theren:** Yep. For one minute. That enough of a show of dominance for you?
+- **Theren:** Hold on. Actually, Jeff, you might not wanna say that. I have the spell. Right? I swear I took two star to get it. I'd ask for forgiveness or permission.
+- **Theren:** I'll reach out and grab the mace.
+- **Theren:** Wanna hit him. I don't wanna hit him. I don't wanna hit him. This is what we can learn so much.
+- **Theren:** Yeah. So he's in comp if he's still in the effects of hypnotic, I believe I have advantage on this attack.
+- **Theren:** The capacity speed is zero.
+- **Theren:** So I don't have advantage on this. And I don't have two strikes to grant me any other bonus. And this is a flail which I believe is a strength based weapon. Think I don't think a 19 hits you, does it?
+- **Theren:** Is not my preferred method, bud.
+- **Theren:** Only one way I hit Jeff. Natural. There's only one there's only one way I do.
+- **Theren:** Do have True Sky. I haven't updated my character sheet in a while. I don't know how he I don't know if he's gonna, I don't know if he's gonna like this, but, hold on. Gotta check the spell I gotta check the spelling of this. Believe. I just received I I don't know if I have to I can't remember if I should be proficient for this. This is off the legacy definition of new one. This is a lot of me looking up good. Oh, there it is. Yeah. Oh, oh, I do have it. I just missed it. Am oh, I can't I can't cast two strike. I'm not proficient with flails. With something other than flails. I have to do I have to use this?
+- **Theren:** You believe a rule I'll drop concentration on hypnotic patterns here so they can talk. Do you believe this do you believe that strength is the only form in which one rules?
+- **Theren:** And how many times in the history has one been overthrown for their excessive cruelty?
+- **Theren:** Many kings of bygone heirs?
+- **Theren:** And I'm looking at one now. A reason your name's forgotten.
+- **Theren:** I'm gonna send a quick message to Jeff. Then I'm gonna say get Vy out of here. Be right behind you.
+- **Theren:** Well, we're gonna try it.
+- **Theren:** So okay. Cool. It's actually a good thing they're behind me. DM, we're gonna use my first time using my six level spell slot. Won't be able to see this. So he'll bear witness. Is Aaron's eyes turning inky black? And I will cast iByte on this entity. Wisdom save 18. I'm going for panic.
+- **Theren:** That's fair. That's totally fair.
+- **Theren:** Jesus Christ. Please don't.
+- **Theren:** Sounds yeah. That sounds about right. Hold on. Wait. Before you roll before you roll before you roll, let me check. It's been a little hot in the. Nope. Okay. That's right. Okay. Nope. Continue. So he's gotta rule this in a four.
+- **Theren:** No. He rerolls and takes the lowest.
+- **Theren:** Technically, it's effectively disadvantaged, but it's technically better.
+- **Theren:** I get to know what the DC is, or do I just need to tell you?
+- **Theren:** Was no, bud, but I didn't make it.
+- **Theren:** No. That's right. Okay.
+- **Theren:** I mean, I I knew that was part of the ability, but I didn't know that you've forgotten that was the second half of silvery parts, which is why it's a which is why it's a bust its, which is the other reason why it's a bust. Yeah. No. No. Not it's it wasn't gonna work either way, but.
+- **Theren:** What am I looking at? Where am I looking.
+- **Theren:** Actually, actually, I'm gonna. I mean, I'm gonna put in words that. Not gonna be a lot, but, hey, it might it might be it might be important. I'm going to reduce that by six.
+- **Theren:** Okay. I mean, I'm down.
+- **Theren:** Okay. This probably isn't how this probably isn't how this boon works, but I do Oh, no. No. Never mind. It doesn't because I didn't die. Never mind.
+- **Theren:** Okay. I did I did make one because I was, like, into the pay got 18.
+- **Theren:** We oh, well. We tried. He we've gotten information, but he was trying to hit wanted us to it's not my fault, Jeff. Natty 22 ACs. He gave me a weapon. I wasn't proficient. Right?
+- **Theren:** You could have brought out one of my blade I could have brought out one of my swords and used that, but he didn't want me to do that.
+- **GM:** I also didn't know that was a thing you could do until fair rather recently. Okay. So how many points does Theren heal for?
+- **Theren:** You're the one using it.
+- **Theren:** I look. It was.
+- **Theren:** I didn't I thought. If I could exert some form of dominance, they'd accept that, but apparently, that just made it work.
+- **Theren:** I'm like, should I cast Fireball back there just out of spite?
+- **Theren:** Earth plate.
+- **Theren:** Oh, back to here.
+- **Theren:** Is it that one, no.
+- **Theren:** Was such a humbling.
+- **Theren:** Guessing we haven't gone that way.
+- **Theren:** Because okay.
+- **Theren:** It's the mirror room.
+- **Theren:** Be right back. You guys keep figuring out how to get this.
+- **Theren:** What? What happened?
+- **Theren:** Real quick. It said face what's in front of you and pass through.
+- **Theren:** Nothing there's nothing there's nothing special about this big mirror, right, like looking at it, seeing the reflection?
+- **Theren:** So, Vy looked in this mirror for a coin, within this mirror now she's antsy. Jeff looked in this mirror and seems to be fine. So, what's in this mirror?
+- **Theren:** Lies you are you kidding me? That's an eight.
+- **Theren:** Sorry. Not even sorry. Not even basic.
+- **Theren:** No. Right now it's just no. Sorry. My bad. That's a 7.
+- **Theren:** No. No. No. No. No. Do we get through this room? Run over to this Maern.
+- **Theren:** Oh, wait. Oh, nope. Sorry. My bad. I have this written wrong. Sorry. That was only a 14.
+- **Theren:** Oh, that's good. Also, yeah, this is gonna be so much fun.
+- **Theren:** Can yeah. Because I can't go through the smear. Right?
+- **Theren:** Alright. Pack within this one within this one.
+- **Theren:** That's a that's a that's a 14 again.
+- **Theren:** I'm always right because the coin tells me. And because I wear the crown. Use the coin as a consultant and then, therefore, am always right because I wear the crown.
+- **Theren:** It said we needed to pass through. I have to find Amara. Then maybe she's in there.
+- **Theren:** This is this so here's the thing is I'm trying to think if this is a choice for their end.
+- **Theren:** Don't think this is a I don't think this is a choice. She disappeared through a mirror. I think she's through the mirror.
+- **Theren:** Gotta find a way I had to find a way to get through the mirror.
+- **Theren:** I am, standing.
+- **Theren:** How did I fail? Full wisdom saving throws.
+- **Theren:** Oh, wait.
+- **Theren:** Know what? Okay. I've tried all the mirrors. Nothing's working. Alright. We resort to violence.
+- **Theren:** Well, I need to get through the mirror. I've tried looking at all these old ones. I have faced what I have faced what I've seen, and one of my. Won't let me through it. Well, it won't let me through it. So the last thing I see is this mirror. I'm gonna pull out, Oh, what's his name? Syllen, and I'm gonna swing.
+- **Theren:** Oh, wow. Okay. We hit the okay. I've used all my good roles at the beginning. He's, less close. 5, five, 15, less close. 9. 11.
+- **Theren:** Eight, I believe. Or if I'm swinging two handed, you'd be the d 10.
+- **Theren:** Yes. I I'm not I'm not asking.
+- **Theren:** Can we Jeff, can we get through?
+- **Theren:** I'm gonna throw that door open if it's if it will open.
+- **Theren:** I if I try one, I'll try the other.
+- **Theren:** Yeah. But here's the thing. It is a choice, but in the consequence of it, the door will open one way. Save the role play for things that are important. Out which way to open a door is not one of those things.
+- **Theren:** I'm looking at a crown now. I'm the leader.
+- **Theren:** Open this door. Open this door.
+- **Theren:** I don't find her.
+- **Theren:** Odds, I stay evens I go. That's an a. Let's go photo finder.
+- **Theren:** I'd like to I'd like to go to the statue.
+- **Theren:** Go to the I'm actually gonna go to the I instead of my decision here is I'm gonna go talk to the statue.
+- **Theren:** Where's Amar? Where's Vine?
+- **Theren:** Where's where did Vi go? Where did Vi go?
+- **Theren:** Right. He can't he lies. He right. Right. Right. Right. Right. Crystal lies. Right.
+- **Theren:** She's not in the many. She's not in the Reaper. Where.
+- **Theren:** Is kind of par for the course. Try to f trying to find a god did not go well, and now everything else is just falling apart.
+- **Theren:** That's me. I thought that's.
+- **Theren:** I'm good for I'm good for ten minutes.
+- **Theren:** They're they're in stumbling because he ran into the mirror.
+- **Theren:** It was, so Psy, book, close the third session.
+- **Theren:** Oh, I see beggar reaper scholar. That's it.
+- **Theren:** Spelled dagger wrong.
+- **GM:** Just gonna post it in our chat. That was a bummer. I will say that it's a it's a long one, and it is important. Also notice next to each of the statues Theren are three, like, buttons, and one says, they're the same thing from top to bottom for all three statues. True, falsehood, wisdom.
+- **Theren:** Beggars to the reapers to the peg.
+- **Theren:** Need to ask you another question. Actually, if Baron will address statues, which of you is truth?
+- **Theren:** All of you into gravel. All we have to so that's all we're gonna have to go on. Three is true. 3%. I am true. The beggar says the scholar says beggar is true.
+- **Theren:** We know scholars aren't telling the truth because you said beggar was true.
+- **Theren:** But the scholar can tell the truth or lie. That's the fun part of this one is one of them can be telling the truth, one of them could be could be also be lying.
+- **Theren:** Would mean well, it would mean that the oh, I see what you mean. I see what you mean. If it was the dagger. But the reaper but the reaper lied but if the scholar says beggar is true, and then the reaper says reaper is okay. So I see what you mean. I see what you mean. So the beggar so, basically, you're saying the beggar can't be true.
+- **Theren:** That was and that wasn't the one we tried.
+- **Theren:** You put did you push random buttons?
+- **Theren:** What did you what did you push?
+- **Theren:** And the beggar was.
+- **Theren:** Isn't that what we just is that what we just said?
+- **Theren:** That would make the scholar sometimes tells the truth, sometimes lies. But that would mean Well, no. But it would it would make it would it would make a liar of the beggar, which means the reaper could not be true.
+- **Theren:** Syllen silence seems to think there's the order in which the button is pushed matters. He says that our logic is sound, but which in what order did those statues speak? I think those are the buttons that he pressed in that order. Colin, I'm reading I'm reading this.
+- **Theren:** It means it means we have to answer in so that might mean we have to answer incorrectly on purpose. Sharon's gonna, I'm gonna I'm gonna just for fun, I'm gonna push back your true collar wisdom for Lies also.
+- **Theren:** Was that was that was clever. That was that was clever.
+- **Theren:** That's Aaron as hell and Odey.
+- **Theren:** The show is at the July, which would mean that the week before is gonna be well, the weekly and after that is gonna be Tech.
+- **Theren:** No. No. No. That it wouldn't it wouldn't be in the middle of tech that wouldn't be in the middle of tech week because the shows the shows are the twenty fourth, twenty fifth, twenty sixth, '20. Right, ya, oh ya, ya kan.
+- **Theren:** It is it should be. It'd be it'd be around that time. Yeah.
+- **Theren:** Now I have show.
+- **Theren:** Yeah. It's it's a Thursday, Friday, Saturday, Sunday show.
+
+## Session 7-32-25
+- **Theren:** I'm saying I'm saying I broke Discord. I I spammed the click button, and it's like, Because I was trying I was trying I was trying to enlarge your guys' data. You do a split.
+- **GM:** Oh, gotcha. Okay. Let's do this. If I do that, and then I can do this. Theren we go. Alrighty.
+- **Theren:** Hold on. I'll be right back. Yeah. I closed the I guess I closed the window. I guess I didn't close discard. Kinda, it's actually I don't like that because that means I didn't stop the.
+- **Theren:** Yeah. I know. Okay.
+- **Theren:** Okay. Well, but I'll have to task. I might have to task.
+- **Theren:** Okay. Well, we'll figure we'll figure it out. It's not right. It's fine. Yeah. I can figure it out. Right.
+- **Theren:** No. That's weird. So I ended the call.
+- **Theren:** Oh, I have broken.
+- **Theren:** Okay. We're gonna do a sorry. We might just have to do a full restart.
+- **Theren:** Det gör vi.
+- **Theren:** Okay. Is it gonna behave now?
+- **Theren:** Can hear you. Hey. Yay. Camera.
+- **Theren:** Sir, I have defeated you. Hope oh, I just gonna be like, shit. You thought wrong, buddy.
+- **Theren:** Click. Yes. Okay. We're okay. We just need to do a system update. Let's go. Alright. Let's roll.
+- **Theren:** CritScribbler.
+- **Theren:** I'm gonna list them and see if I remember what they are. Alright. Bane of the Lost. I am looking for Amora. I swear she's here. Bane of Tyrmy. I am right. I am always right. I am not wrong. Basically.
+- **Theren:** Yes, I'm the king of choice. I have to flip a coin. I'm making a decision. Beta planted, I think something that I have all four.
+- **Theren:** How many hit points I that's how many hit points I have.
+- **Theren:** I have here's the problem. I can't remember if I've used my mandolin yet.
+- **Theren:** I Ottenga är här vidare.
+- **Theren:** I don't need my card for.
+- **Theren:** Okay. Well, I would like to use the third level spell slot of Cure Wounds. That gonna be how many is that six d eight now?
+- **Theren:** Anyway, we can continue while I roll Lies.
+- **Theren:** 42.
+- **Theren:** Four I wrote I wrote 4. Yeah.
+- **Theren:** Of course. Of course, it is. Always.
+- **Theren:** Go. Yeah. Get out. Go. Go.
+- **Theren:** I rolled less than a 10, so that would be an 18.
+- **Theren:** Is already, like, through this hole.
+- **Theren:** I fire them all the door.
+- **Theren:** Do I hear the voice?
+- **Theren:** I opened the door.
+- **Theren:** I think so.
+- **Theren:** I can all that is just a view of the cap, but.
+- **Theren:** Was a yeah. That was right up.
+- **Theren:** Bar, let's we got I'm here to get you out.
+- **Theren:** Laura, reach my handout.
+- **Theren:** I did come back.
+- **Theren:** Just didn't see you.
+- **Theren:** I take?
+- **Theren:** Okay. Price I'm offering.
+- **Theren:** I'm here now, and I'm here to get you out of this place.
+- **Theren:** Found Amara. I'm trying to get her out.
+- **Theren:** You contradicting me?
+- **Theren:** I can touch her. Do you hit me?
+- **Theren:** I have friends here to help.
+- **GM:** Sound like they're here to help. Theren to take you away again.
+- **Theren:** Of them is going one of them is one of them is going through something right now.
+- **Theren:** I see. It's the crown on my the crown on my head that means I'm right.
+- **Theren:** Did you end up here?
+- **Theren:** Thought about you all every day.
+- **Theren:** I felt like my entire world had betrayed.
+- **Theren:** Not up on the house top.
+- **Theren:** प्रकाश टबुरी.
+- **Theren:** Somebody wants attention.
+- **Theren:** Not enough, apparently.
+- **Theren:** It's a dexterity I say it's a complexity.
+- **Theren:** You say 32? Don't think I don't think I rolled higher.
+- **Theren:** Start pulling back that the coin was never there.
+- **Theren:** We got from climb the chance of meatballs.
+- **Theren:** I mean, I'd be moving I'd be shmoozing, but I wouldn't be, like, looking like that.
+- **Theren:** That's doable. That's way doable. People are on the 40r dash sub eight.
+- **Theren:** No the four like if you take ATEX around a 40 meter dash.
+- **Theren:** I met the mad god. He said to help you.
+- **Theren:** Yeah. The mad yeah. The mad god.
+- **Theren:** No. It said to go back there.
+- **Theren:** Are you being hunted too?
+- **Theren:** I value input. But. Evens I agree, odds I don't.
+- **Theren:** I say, we go to the mad god.
+- **Theren:** This he's this way. Come on. Let's go.
+- **Theren:** Back down the way I came, duh.
+- **Theren:** So hard to get good help. When you're the only one sane in a group of crazies, who's really the crazy?
+- **Theren:** Oh, but Amaro was never here.
+- **Theren:** Wait, hold on. I've been right this whole time and he was right that Amara wasn't here and I said he.
+- **Theren:** No. Yeah. No. I couldn't no. I wasn't wrong. No. I was.
+- **GM:** That Theren? I didn't catch that.
+- **Theren:** I hear the footsteps by chance, actually?
+- **Theren:** Wings. I don't hear claws. Theren two things coming at us.
+- **Theren:** Would be, yeah, it's the Prince of Lies.
+- **Theren:** Is the plaque on the door across the halls?
+- **Theren:** I picking up a pattern here?
+- **Theren:** And a mad god.
+- **Theren:** This one's oh, this one's glowing.
+- **Theren:** It's this I think it's this one we need to go. I went to was glowing. This is the one that's glowing now. Kicked I kicked down the door.
+- **Theren:** So I'm body one.
+- **Theren:** He said he could help, right? Said to come back. I don't know if he said he could help.
+- **Theren:** You, the mad god, or some form of him? Did say he takes many forms.
+- **GM:** Theren no response from the individual.
+- **Theren:** No. They need it.
+- **Theren:** Are you a form are you a form of the mad god?
+- **Theren:** That's supposed to mean?
+- **Theren:** Reach to reach a customer, press 1.
+- **Theren:** I'm sorry. There are currently no lines available.
+- **Theren:** Please go to this Please go to this site to download more RAM.
+- **Theren:** We are looking for information on gas bank.
+- **Theren:** Some of I'm sorry. Or my I'm sorry my curses are inconvenient for you.
+- **Theren:** We've met we've met, like, most of them.
+- **Theren:** Lauren did say it was wild that we knew each other.
+- **Theren:** Does not have faith. I refuse to believe that this is where my story ends.
+- **Theren:** Yep. An iconically large keyhole behind.
+- **Theren:** I'd go I would go whatever opposite direction I did when it come in. So if it pushed, I'd pull. If I pulled, I pushed.
+- **Theren:** Said you're here to teach, but you have a lesson to teach.
+- **Theren:** Literally literal meaning one who does not have faith. I have always believed that the only fate that we have is that we forge.
+- **Theren:** Right. I feel like it's like the thing where I feel like it's right there. I will walk I will walk over to where the game The Rock is. I'll grab the key.
+- **Theren:** Think there I think Theron is under the suspicion that this is a test. That I'm not supposed I'm not supposed to force the key out, but I don't wanna be trapped here. And I think Theren insisting that if I just grab the key and go forging my own path, he's gonna come with.
+- **Theren:** I will take it to the lock. It in. I shall open the door.
+- **Theren:** There's nothing hunting me. I think means there's nothing hunting by.
+- **Theren:** It's a trick of this place. Find the door that glows for you.
+- **Theren:** Her eye rolls back in her skull.
+- **Theren:** Can kill me if I'm wrong.
+- **Theren:** I can't be. I wear the crown, remember?
+- **Theren:** Push her in there?
+- **Theren:** No. Like an.
+- **Theren:** It's Theren kitten guy.
+- **Theren:** Ellipse she who annoyed the god of murder to let her go.
+- **Theren:** Any of these other plaques glowing?
+- **Theren:** Because, when I swear.
+- **Theren:** I cast Fireball with every spell slot I have left. Can I expend all of them? Theren, can I expend all of them? And cumulate them.
+- **Theren:** Do they all have or they all has to be above third level?
+- **Theren:** High spin all of them. Can I cast that many fireballs all.
+- **GM:** We'll check the ruling on that later time. Okay. Theren in this revealed. You see, an individual standing there with a mask over his face, in robes. I'm gonna hop over here real quick. Jeff. You find. A room the first thing you notice is a tapestry, a symbol of, kinda like a winding pathway with seven stars set on it. And in the process of slashing it up, you see a kind of scribbled up individual, who kind of turns to as or do you step through, I guess? What you see before you step through, like,
+- **Theren:** Same as she was same as in the other room. Saying which is there, it was in the other room.
+- **Theren:** What's our what's our.
+- **Theren:** Course you do. Of course you do.
+- **Theren:** So a guard is lying outside Nicole. Oh, peasant. Oh, peasant. I'm the guard.
+- **Theren:** Yes. Roleplayception. Yes.
+- **Theren:** I will talk to this first individual. Who are you, and what are you doing tonight?
+- **Theren:** Next individual. Same quest.
+- **Theren:** How is your day, did you say?
+- **Theren:** Nope. It's all good. We'll move back to how is the individual killed?
+- **Theren:** Same question to Clive?
+- **Theren:** The answer to this lies in one that I think something that fogged it shouldn't. Glasses which fog up. Oh, I missed I missed something. There's something I'm there's something I miss.
+- **Theren:** Lies was in the tavern and drinks. He stepped outside. His glasses fogged, and he heard the sound that she had been stabbed. Pirate was finishing, grabbed his coat, but the tried looking out, but the windows were. Clive, you were in the tavern before this happened. Right?
+- **Theren:** You see this individual? I'm pointing to Lies, not Clive, but Heirick.
+- **Theren:** And what about the pompadour?
+- **Theren:** Yeah. Yeah. Yeah. Uh-huh. Uh-huh. Uh-huh. Uh-huh. Zane's question for the DM. Has Theron heard all the information he needs to know to solve. Okay. In that case, I'm gonna ask if I can make an intelligence check to figure this out because Zane's brain's blank.
+- **Theren:** So 50 fifth 15 for intelligence.
+- **Theren:** I am pretty certain that the key to this is based on somebody saying that something fogged and when something clearly should not have been fogged. But I can't figure out is which one that is. So that's what I'm trying to glean. What item is has fogged that definitely shouldn't have had fogged? So that somebody would have. Says they have not.
+- **Theren:** For instance, when an individual stepped outside, his glasses should not have fallen.
+- **Theren:** Not the other way around.
+- **Theren:** And that should have been Clive then. Remember right Clyde was the one who was in the tavern Theren walked out and said his glasses had fogged.
+- **Theren:** And I think I do believe Lies the killer.
+- **Theren:** Take the okay. I see. I'm Lies okay. Yep. Nope. Okay. I take the mask off.
+- **Theren:** Two coin flip in the tie rent.
+- **Theren:** The tire and the beam of the undecision of the undecided of indecision.
+- **Theren:** Alright. Odds or evens?
+- **Theren:** Guys, I've been such a jerk. I am so sorry.
+- **Theren:** This a good place to stop?
+- **Theren:** If it'll only take two minutes, I think that'll.
+- **Theren:** Because I under because I have an understanding of fate now.
+- **Theren:** April 8. Wisdom safe? That's the one's only a plus one. 17.
+- **Theren:** The last one, last day.
+- **Theren:** Was fun.
+- **Theren:** Look so are we looking are we looking at the fourteenth? Okay. The theory should be good.
+
+## Session 8-20-25
+- **Theren:** Between the bard and because I'm always saying that the bard and the like, the bard is also the thief.
+- **Theren:** It's two syllables.
+- **Theren:** Are you looking for are you looking for is this is that the one you're looking?
+- **Theren:** I have been through so much in one day.
+- **Theren:** I thought we weren't supposed to tell a Lies.
+- **Theren:** The Prince of Lies decreeing Ruth. There's the irony.
+- **Theren:** That made by more than one of you.
+- **Theren:** I meant you as in deities.
+- **Theren:** Why you refer to it as your weapon?
+- **Theren:** Trying to go to the forge.
+- **Theren:** 维 维 维 文.
+- **Theren:** Wait. What do you what do you mean yours looks different? Does the map look different for each of us?
+- **Theren:** Oh, it does.
+- **Theren:** It's really cool, actually.
+- **Theren:** Actually cool that we're all perceiving something different.
+- **Theren:** Theren questions.
+- **Theren:** One of which is the truth and two are lies. Why?
+- **Theren:** What do we okay. Okay. What do we ask? Like, what do we know and what are we trying to I'm I'm asking the group. I'm not asking him.
+- **Theren:** Or do I have the handle or does the auto one have.
+- **Theren:** Have the handle. Well, we have the bichard and the handle. We have.
+- **Theren:** What we do know well, what we do know is that pretty sure we know is it has to be a forge dragon fire.
+- **Theren:** Right. Which is why I wish we got to the floors before meeting this guy.
+- **Theren:** It wasn't about it wasn't but it wasn't about God's bane. That was what your question.
+- **Theren:** Darren, ace attorney.
+- **Theren:** Would like to point out that Theren talked to try to do magic on someone who was not the prince of lies, and it did try to kill him.
+- **Theren:** Alright. So you guys want me to ask about the actual forging process?
+- **Theren:** Yeah. Or it's or it's yeah. Or yeah. Yeah.
+- **Theren:** Or what or what we do. Ask three different questions, but something about all three of them that we know is true. Potentially then, we could catch one that's catch one that's alive on the pieces.
+- **Theren:** But if we have something again, if there's something that we know to be true.
+- **Theren:** I haven't I'm not even talking to him yet.
+- **Theren:** Else comes down to what do we wanna know? Because, again, I was hoping we would be we would have gotten to the forge first.
+- **Theren:** Could just say show me the four.
+- **Theren:** I don't think they would made it Theren before.
+- **Theren:** Oh, we're back here.
+- **Theren:** Weird place to put a mirror.
+- **Theren:** No writing on it?
+- **Theren:** Does it seem that.
+- **Theren:** Mhmm. Mhmm.
+- **Theren:** I actually there's one way there's one way note for sure. Is Theren, like, just a loose cobblestone in here?
+- **Theren:** Pick up and throw it in the mirror.
+- **Theren:** That's a natural one.
+- **Theren:** Oh, there we go. 17.
+- **Theren:** It's a magic. It's a magic.
+- **Theren:** What do I know about magic mirrors? The only mirrors I've encountered are the ones in the room.
+- **Theren:** Wait. Do I have wait. Do I have that spell?
+- **Theren:** That part is that part of Vy. Rituals. My book of my book of ritual spells. Is that one?
+- **Theren:** Gonna I'll I'm gonna ritual cast identify.
+- **Theren:** Enough time for you to explore Theren come back.
+- **Theren:** Think, like, is Legend of Lore is Legend of Lore resell?
+- **Theren:** Oh, no. Legend of lore is not a legend of lore is not.
+- **Theren:** I was gonna ask about the teleportation pads.
+
+## Session 8-28-25
+- **Theren:** Trying still a free action. Right?
+- **Theren:** I got 11.
+- **GM:** Alright. Constitution saving throw Theren. We're gonna this is the first time we've done a boss. I'm gonna I'm not gonna use my fancy dice. We'll use the regular roller. Alright. Constitution saving throw. He does have proficiency in this one. That'll be a 19 on his saving throw. Silverwise, so you've already cast, you've already cast a spell this turn so you won't be able to use silvery barbs for that.
+- **Theren:** Uh-huh. I think the first thing I'm gonna do is go ahead and burn my fifth level cell slot. To once again summon my good friend, Chasidrich.
+- **Theren:** Yeah. Aside from that, remember remembering, right? This has been a hot minute. I think technically I mean, yeah. I think technically, he would roll his own initiative. I think we just we have him act right after.
+- **Theren:** Okay. Cool. Well, that's basically my turn because I don't really have anything else I can do. So, I'm so I'm just gonna be hanging on to this hanging on to this scroll for the sec for a second. Castrix is gonna go ahead and fly around to like. He is going to make two rend attacks against whatever this thing is. Alright. So here's this a. Alright. Not at Istus not at quantity. Oh, woah. 29 to hit. That's 11 points of piercing damage. Second attack. Which is a 22 to hit.
+- **Theren:** Also for 11 points of pure slash. He will then Use his breath weapon. I believe I can make a cone so it just hits this guy and doesn't hit me.
+- **Theren:** Only a it's only a it's a it's a 30 foot cone.
+- **Theren:** You owe me a dexterity save against. Dating.
+- **Theren:** Oh, that's he takes four points of cold damage. That'll be his turn.
+- **Theren:** A con save, That's a 10.
+- **Theren:** Yes. Not on the Internet. Not on the Internet.
+- **Theren:** Desk high rents?
+- **GM:** Or from Jeff. Okay. Bye. Eight from Vy? Theren.
+- **Theren:** Actually, that's probably one of the best out for sure.
+- **Theren:** If I could move, I'd give you a shrug.
+- **Theren:** You know, if you really want me to say, we should roll a d six. We roll a six.
+- **Theren:** I think I think that's gonna be a fail. Yeah. That's an eight.
+- **Theren:** Okay. So. I was looking this up. I know. Well, I was looking at this up. I can still cast a spell while restrained.
+- **Theren:** Still use, I can still do the somatic bits Vy arms just goo like this. Which means that I can burn a, oh let's say a fourth level spell so I'll select a cast firewall.
+- **Theren:** Okay. That's a spiritual weapon.
+- **Theren:** That's immune to damage environment.
+- **Theren:** Okay. Which means in theory which means in theory, I can put this somewhere so I don't hit Talwin or Cas9. Alright. So, can you just make your dexterity saving throw against 18 again? I will go ahead and roll my 96.
+- **Theren:** I rolled really low for damage. That would be it would have been it would have been 21 total. It'll be half to 10 or 11.
+- **Theren:** I'm there's some I'm still I'm still formulating a a thing here. I'm I had go ahead and have Kasidrichs do his turn first.
+- **Theren:** He can still attack him at disadvantage. Just can't get in can't get closer. Unless the firing condition has a stipulation about he has to use his turn no. There's a special thing that says they have to use their turn.
+- **Theren:** Okay. Well, first his first red attack's a natural one. And, wow, okay. That's also disadvantage natural one. Okay, well in that case he's going to use his breath attack again. So. Same thing, potentially.
+- **Theren:** Yikes. Okay. Cool. That would be that would have been seven total, so that'll be four cold damage.
+- **Theren:** That's not Rolodie. Oh, no. That is yeah. No. That's a fail. That is a way of.
+- **Theren:** That was b. Oh, wait. Hold on. I double check on this.
+- **Theren:** Ouch. Alright. Doing that. Concentration check. Vy dragon who is currently stone. That's a knight. Okay. Yeah. Knight.
+- **Theren:** This a spell?
+- **Theren:** 25.
+- **Theren:** I'll have to double something about my character sheets aren't isn't looking right, Bill. Okay. I have a question to ask, Lies.
+- **Theren:** What an exact and complete herb must be done to make the five shards of God's Bane whole again?
+- **Theren:** Alright. Oh, boy. Apparently, I don't know when I picked up that spell. I'm gonna have to check which character she's correct. Unfortunately, I don't have a fifth spell. Otherwise, I'd put Jeff I'd protect Jeff with a wall of force.
+- **Theren:** I don't have a fifth level spell slot. Can't.
+- **Theren:** Actually, it doesn't. Am I still restrained?
+- **Theren:** I am going to walk over to Jeff. I'm going to pull out my mandolin. I'm going to cast invisibility on it.
+- **Theren:** That does break my concentration, so Kassidrix, the stone, is gone.
+- **Theren:** That's my, bonus action. Let's go ahead and give a bardic inspiration a vie just in case. Even though I would like to use it, I don't have I'm not high enough level for that yet. And I have no dragon to use so that was that's all I got. I will stand with loot and face down this beholden. Oh, this death tyrant.
+- **Theren:** Least post it. That was too fast.
+- **Theren:** Uh-oh. That's a that's an, that's a nine.
+- **Theren:** I use dispel magic as an action? What what what sorry. What was it again?
+- **Theren:** Isn't a charm effect. Right?
+- **Theren:** Don't like that. Actually, dexterity is one of my better saves. It is, okay, that was 16. I think it's still a failure.
+- **Theren:** Point of order. Oh, no. Jeff did not type.
+- **Theren:** Oh, no. But no. You gave no. But you gave me an idea. You gave me an idea.
+- **Theren:** Because I keep cutting words to reduce the damage.
+- **Theren:** Wait. Hold on. Resale is 39. You say it was 39. Right?
+- **Theren:** You keep forgetting that second half of that spell.
+- **Theren:** It's fine. Actually, I'm real Theren, I'm realizing I don't even need to use cutting words because even if I reduced it by eight, it's still going. So.
+- **Theren:** Yeah. I, yeah, I have I have it at all.
+- **Theren:** No. That'll still a fail. I will lower that time.
+- **Theren:** Right. D eight. Hold on. This is my biochemistry is a d eight. Right?
+- **Theren:** Hell, it's a saving throw. And we're sure I can't counterspell that.
+- **Theren:** Theren there's no. There's nothing to I don't think I have anything to save me unless one of these spells are rereaction. This is okay. This is weird because my I have a weird issue where the spells on my character sheet are not the same spells on my spell list. Or that is well because some of them this is an old this is just an old spell list because I've added some I've changed things around at some point but Also I totally forgot, I totally forgot I had healing word as a spell. Last, unfortunately, I have two more questions to ask.
+- **Theren:** No. It was that was the end of my turn shot me at me. Right?
+- **Theren:** Is true. Yeah. It is a concentration spell.
+- **Theren:** My bar of inspiration's a d 10. There is a chance I could save myself.
+- **Theren:** No. I can use cutting words. There's a chance if I roll a nine or a 10, I don't die.
+- **Theren:** Uh-huh. That oh, no. 8. Was it was so it was 39. Right?
+- **Theren:** So minus eight would be 31. I'd still I'd still go to zero. This character sheet's outdated. I needed a new one. Yes. Outdated character.
+- **Theren:** I did realize I still have an inspiration.
+- **Theren:** Jeff, I have an idea. When it would come back to my turn, let me know.
+- **Theren:** Well there's a fun Theren fun because I was looking through my character sheet again and there was something I missed but I'll wait till the next turn order.
+- **Theren:** I had an inspiration. That I could have used on my saving throw. Who said wab?
+- **Theren:** Okay, cool.
+- **Theren:** 31 goes 31 goes to 16.
+- **Theren:** Technically, I mean, technically, I still have.
+- **Theren:** Nuh-uh. Don't give him credit for that.
+- **Theren:** I am not bound by bait.
+- **Theren:** Well, I've got another question.
+- **Theren:** Okay. Okay. Alright. That's it. I'm back.
+- **Theren:** Yeah, I'll use my last frickin' spell slot. First level spell slot.
+- **Theren:** Jeff, get 13 points back. Feeling wordy, get up. Get up Jeff.
+- **Theren:** You sir! Appointing the Prince of Lies. Appointing the Prince of Lies. I have had enough to hear of your crap!
+- **Theren:** Take Yeah. I'll take 28 points to go back to 29.
+- **Theren:** Alright. For my second question,
+- **GM:** I go and give me another, constitution saving throw as you do this. Or as Theren is asking this question. Are no longer paralyzed.
+- **Theren:** When we reforge the sword, as you had previously mentioned, What is the full what is the fullest extent of god veins god's veins power against the gods and what limits does it suffer?
+- **Theren:** When reforges you have said, what are the full properties of God's Bane? Keep in mind, the precursor to that question was when reforged is above.
+- **Theren:** So that leaves us two possibilities here. We know one of those so one of the things he has said is a lie. It's probably the first one.
+- **Theren:** I know. Well, here's the problem with question three.
+- **Theren:** The problem well the problem with the third question the problem with the third question is if he has already told the truth we know it's going to be a lie. And based on his two previous answers well, I guess, actually. In theory, it's possible he is he has lied twice. I have a feeling the second one. I will ins is that would that is that sound reasoning?
+- **Theren:** Which means if I ask him the first question again, he's gonna lie again, which means we won't we won't know how to reforge God's. Unless.
+- **Theren:** Actually, I'm gonna go walk up to that scroll that I dropped.
+- **Theren:** If I open the scroll,
+- **Theren:** Give me five seconds here because I also look at look at my update. Yeah. Because I never I never really upgraded my physical to the new rule system. Because I also realized there's actually a really fun thing about, ritual cast the ritual cast repeat. Which I need to check something real quick.
+- **Theren:** Well, the funny thing about that is I can also do that because the ritual caster feat allows me to cast a ritual spell and it's normal casting time without expanding the spell slot once.
+- **Theren:** I will cast comprehend languages.
+- **Theren:** Vy third question my third and final question. The scroll contains all the information needed to reforge the blade.
+- **Theren:** You do understand that one way or the other, I will we will figure out how to reforge his sword. You are on the top of my list.
+- **Theren:** And a god once I'll do it again.
+- **Theren:** I said I've slain a god once. I'll do it again.
+- **Theren:** Oh god. I was terrified.
+- **Theren:** Oh, I don't ever wanna come back.
+- **Theren:** I mean, like, the lord of knowledge, lord of darkness, the assassin, that thing?
+- **Theren:** Okay, Jeff.
+- **Theren:** Would we go say hi to the bone guys?
+- **Theren:** Is where I got my bone.
+- **Theren:** Okay. I'm leaving this room.
+- **GM:** Be my guest. Theren it is. You walk in. There's a snort of fire. Is it like, oh, shoot. Oh, shoot. Oh, shoot.
+- **Theren:** I found the stable.
+- **Theren:** Found a loop Lies.
+- **Theren:** Oh, yeah. Good. I found a door. Good. I found a door.
+- **Theren:** I knock I knock on the door. You know what's good for you, open up.
+- **Theren:** Oh, yeah. Sorry. I'm by the mirror room.
+- **Theren:** It can I open the door?
+- **Theren:** Wait. Oh, so I wouldn't so I wouldn't know I'm in the mirror. Sorry. My bad. The dragon like, the dragon I, like, I took a turn down one of the dragon corridors. South I think the south I think the south one.
+- **Theren:** Ein Teil des. I will cast fireball to open the door if I have to.
+- **Theren:** That's why I'm asking the DM, but he's like, do you push or pull?
+- **Theren:** Was half expecting to open on its own accord because it know better.
+- **Theren:** Smells like ozone.
+- **Theren:** Yeah. To do 10.
+- **Theren:** Yeah. I was just looking for something. Lies was right in front of my face the whole.
+- **Theren:** I'm gonna draw from my deck of wonder.
+- **Theren:** I already know this can't trip.
+- **Theren:** Does the room react does the room react at all?
+- **GM:** Right you're just holding it out of the app. You hold it out there and it glows but it glows a little bit more than the other cards. Not like super bright but it is Theren is a distinct like it's slightly brighter than it.
+- **Theren:** Because I was walking around trying to find my deck that was right in front of Vy face. What is what did that quick snappers, what did everybody do?
+- **Theren:** A gold scale that what?
+- **Theren:** Lies a gold drag like a gold like a golden scale that weighs or a gold scale like a dragon scale?
+- **Theren:** Search clue. Something was left behind. I would like to search for clues to see if something was left here, like either, like, a piece of paper or something that Otto and Maya left behind.
+- **GM:** You can offer the help action. So Theren, you get advantage on this role. 21. It takes you a while, but hidden in one of the piles of dice, like, you're about to give up because it's taking so long, and you catch just out of the corner of your eye a piece of paper within one of the, Within one of the piles of the cards there.
+- **Theren:** Have we here?
+- **Theren:** So paper from Treant?
+- **Theren:** Looking at, like, the materials on this bench, does that seem to match what we're looking at here?
+- **Theren:** Said so the paper says unicorn hair brushes. Ink from Tarasque vial, Gold foil from a gold dragon scale. Paper from a tree. Guys, I think we could make a card.
+- **Theren:** Not that kind of not that kind of Varn, Vai. Like, a deck of any sting card. A card with power.
+- **Theren:** Is it still does it still have its magical property?
+- **Theren:** We're trying to say is it's not gonna work.
+- **Theren:** Let's see. We have our hey, guys. Did we ever find a jug?
+- **Theren:** A jug that create that creates liquid or water.
+- **Theren:** Drive low. Just. Did we ever find it? Just to transfer. Darren Spring. Seems like too good of an opportunity to waste.
+- **Theren:** The two Varn the two card the two cards that Jeff was looking. Varn similar except for Shadowy Figured acquired that was not quite.
+- **Theren:** So, Odeline was trying to. I don't think Theranos all I don't think Theranos what the cards in the deck of things are. I'm curious if the liar is a card that is in the deck of.
+- **Theren:** The fact that there's two of them and that they're different is leading me to think that Alan was trying to make this car. Sounds like he might have succeeded. What that car does, I don't know.
+- **Theren:** Vy is that you have a jug of endless mud?
+- **Theren:** Can I pull out one of my shirts?
+- **Theren:** I am sure Theren does. Yeah. I do. I've actually well, I have to look one of my fancy performing costume.
+- **Theren:** Hey, Vy. Can you, put some mud into this?
+- **Theren:** You can't give me less than that?
+- **Theren:** Theren again, then let's do a let's do let's do a gallon.
+- **Theren:** Gonna collect it in the shirt. Going to walk over to the dried bowl of vial and I'm going to see if I can wring the water out.
+- **Theren:** I was hoping it wasn't mundane water because it was pretty magic.
+- **Theren:** I I do know that I do know there is the plane of mud.
+- **Theren:** See, the theory see, the theory that I have is I don't know if is I have a feeling there's something special about this room.
+- **Theren:** Using all of my arcane wisdom, do I get a sense if a card were to be created, it would have to be in this room? Or is it only the materials what's ne- what's ne-.
+- **Theren:** Can I use can I use a second level spell slot to cast enhanced ability on myself?
+- **Theren:** Fox's honey. Yeah. Actually, I do. I have three I have all of my second level spells a lot.
+- **Theren:** Well, I have advantage on. Not that it's super feasible for me to hit a d five, but better safe than sorry. Oh, the new version just dumbed it down. Like, Fox is cutting us, and I Lies, just shoot the ability score. That would be. 20.
+- **GM:** Okay. You get the feeling Theren was a lot of Theren was a powerful Lies ritual performed in this room but it was more about the materials used in the ritual. The room itself is just a room magical only in the fact that it exists, within this dungeon itself which is within a cube that's within a shrine to the prince of lies. The feeling location does not necessarily matter.
+- **Theren:** We're looting the dungeon.
+- **Theren:** Yeah. I'll I'll throw all of it in the bag of holding.
+- **Theren:** The funny see, the funny thing about that is I have thought about it, and I think there's actually a very easy way to kill either one of. It's a two step plan.
+- **Theren:** Kill anybody, really, there's a two step plan.
+- **Theren:** Because it requires something that I did not have, and it would not have worked in that area specifically because it relies on gravity.
+- **Theren:** Think that was.
+- **Theren:** Farren's note to self. You need to figure out we have the materials. Now we need to figure out the bridge. Funny thing is, you wanna know what supplies Theren is actually surprisingly proficient?
+- **Theren:** Okay. We found the we found the room. We have we have the stuff. We ready to get out of here? Okay. Let's get out of this god's forsaken place.
+- **Theren:** Actually, no. There's a couple of things I wanted. Well, it's minor shopping. It takes it'll take ten seconds.
+- **Theren:** I know. I just I want I just I wanna acquire more.
+- **Theren:** Sorry, savvy, spellbook what?
+- **Theren:** Forgot. That's why we went down there.
+
+## Session 9-11-25
+- **Theren:** That blue that blue purple guy was our favorite nil bond. Right?
+- **Theren:** Found a mega dungeon to a bunch of dark to Lies all the dark deities.
+- **Theren:** There's this scroll. I've got this book.
+- **Theren:** Oh, we got unicorn hairbrushes, Tarasque bile ink that's all dried up, paper from a tree ant. There's also a astral forge.
+- **Theren:** Varn creation room.
+- **Theren:** I, yeah, I suspect the deck of many things. Yeah.
+- **Theren:** Three of them are mine.
+- **Theren:** Oh, I think it was.
+- **Theren:** I think so. What was it, oh, shoot. What was the Varn he created? Hannah named Lies. Yeah. He wrote he kept good notes. He kept down his experiments and how he did it. So. Made a card. It seems like it was successful based on the aura that's still happening.
+- **Theren:** Look, I almost got into cynic.
+- **Theren:** I did I did not touch a trap. There was a scroll. They just happened to be a guardian of the scroll.
+- **Theren:** It's okay. It did okay.
+- **GM:** Theren were mysterious energies within there, and I thought there might be some information on God's Bane. But to find the actual forge itself, there have been many a deity that have tried and not succeeded. Very curious. But you have the scroll that you showed me. Varn, dear bar. Said it what does it contain?
+- **Theren:** Well, no. I did. It literally has exactly how it was made.
+- **Theren:** Have curiosity. How reflective is. Instead of looking directly at card, I take out razor's edge, and I try and look at the shadowy figure collection of.
+- **Theren:** Won't have a does they won't have a. Is that part of a disguise kit?
+- **Theren:** All the rules are very much I don't know if the new rules are actually telling me that you're vague. Doesn't specifically say there's a mirror in there.
+- **Theren:** What if I use the what if I use the small mirror to look at the shadowy figure?
+- **Theren:** Vi är.
+- **GM:** You see on a 16 you it's you like focus and Theren you feel a very dark presence Varn familiar dark presence trying to cloud your mind, and you're able to shake off, the effects of it and you look into this reflection and you see even though it's very shadowy and dark, you see a silhouette of a very gaunt figure, with hair pulled back, outlines of leather armor on and glowing purple eyes. Do you know I think you might do you know? Recognize the outline of the Prince of Lies?
+- **Theren:** Shocker. The liar card. Why? Prince of so Prince of Lies, guys.
+- **Theren:** Look I can try I can try something. I don't know how well it's gonna work. I can try. Well, if you have. I reprinted all my spell cards, so I actually had it all up to date.
+- **Theren:** Luckily for you, I am a ritual caster.
+- **Theren:** Oh, yeah. Oh, wait. Oh, wait. Actually, no. Actually, no. Actually, I just have to I just have to touch the card. I I was I don't know why I was thinking of casting Leje lore on it. I just I wanna cast identify on. The Lies card, the one that we physically have.
+- **Theren:** The one that's real. They're not. Jeff, they're not. You know they're not. Why?
+- **Theren:** If you look at the shadowy figure in yours, does it make you forget what you are, what you're looking at?
+- **Theren:** No. It doesn't. The one that you have doesn't do that.
+- **Theren:** May I with your grace.
+- **Theren:** Out Lies 347 gold pearl. I touch it and for the next eleven minute.
+- **Theren:** Yes, says Vi.
+- **Theren:** You guys aware of this card, Dez?
+- **Theren:** How did you just pull a card and we can see what it is without it actually taking magical effect?
+- **Theren:** One of the books I read made it sound like the Varn like, you can't even the cards don't make themselves known. They're blank. Why we never trust why we never trust.
+- **Theren:** Never trust a wizard to tell a story.
+- **Theren:** No. The this card, like, literally prevents. They can pass off any lie as truth for a duration of time that seems to be semi random. Is it magic can't determine if they're a lot if they're telling the truth or not? Entities that normally can tell the discern the truth can't. Like, it is, like, the ultimate, like, you can tell a lie to a, what's not well, Dana. Like, you could you could speak a lie in his own truth. You could also there's also there's also, like, a really powerful angel, like, celestial entity that always, like, that like, basically, whenever it hears a lie, it knows. It, like, it couldn't tell.
+- **Theren:** Oh, one important thing. We saw our Nilbog friend leaving.
+- **Theren:** Did I die?
+- **Theren:** Happy unicorn.
+- **Theren:** It's a happy uniform.
+- **Theren:** Will I will look them up.
+- **Theren:** Does Alber not, like, does Alber not, like, save them?
+- **Theren:** It's another thing, like, about Foundry.
+- **Theren:** I flat pull out my adventure's license.
+- **Theren:** Cast fire. I cast fireball.
+- **Theren:** Sixth level, why not?
+- **Theren:** What? Come to siege your city.
+- **Theren:** To find where I wrote down. There's a guy in the northern side of this lake. Right? Because, like, the Peterborough is on the lake. Right?
+- **Theren:** RLC. There was somebody we were supposed to try and oh. Do you guys know of a sailor named Nimbus?
+- **Theren:** Okay. Well, keep up the good work.
+- **Theren:** I can't. I I can't go into a tunnel.
+- **Theren:** Oh, real quick. On my way on my way through town, I find a place that sells scents. On my way to can I find a can I find a place that sells incense? Do you think they would have 500 gold's worth with it?
+- **Theren:** That's wild because I.
+- **Theren:** Agent, you mean the RLC?
+- **Theren:** Gross. I Tara doesn't see it.
+- **Theren:** Lauren doesn't see it. It's under the it's under the table. There and made no such comment.
+- **Theren:** Same same family of bird.
+- **Theren:** So, actually, actually, actually, hold on. Wait a minute. Is this still my Lies before we went into because she died she like got disintegrated at some point in the dungeon.
+- **Theren:** Except it takes an hour.
+- **Theren:** I mean, I can ask silent.
+- **Theren:** I pull out I pull out razor's head.
+- **Theren:** Do you think should happen to milk your?
+- **Theren:** Servant of the eternal.
+- **Theren:** Like, literally trying to bring him back. Killed a lot of people. Assuming he kills a lot of people. I guess I don't.
+- **Theren:** Alright. Well, thanks, Syllen.
+- **Theren:** No. That's fine. I was just being dramatic.
+- **Theren:** Well, no. Yes. You weren't giving me a very clear answer. We were asking for an opinion. We're trying to break a tie.
+- **Theren:** No. No. The gray wizard. I've read about them.
+- **Theren:** Wait. Never mind. Because you don't know anything about the sword you were in prison.
+- **Theren:** Ask you later. We'll put a pin in this calendar.
+- **Theren:** He had no useful insight since he did not know him, so he will not pass judge.
+- **GM:** Theren it is settled. Okay. Well, it is like, well, that was grisly, but understandable. Now we need to make the determined, though. The Maelstrom Market is coming to town within the next three days. We need to just we will we'll decide the details as to whether, the execution should be a public affair that we have occurred, maybe a bit of a morale boost for the people of the city, or if we make it a quiet affair as soon as possible.
+- **Theren:** I would argue against the public.
+- **Theren:** I'll tell them, do you have to. Tell me how to get there, but only holler if you. I also I also have a bad feeling about this. And I have a couple of things. I I have, like, I have, like, I am getting my to do list for, like, the downtime to bury.
+- **Theren:** You left him on guard.
+- **Theren:** You didn't slay the dragon?
+- **GM:** Absolutely. I'm gonna go and, like, pierce through the window. Wake up the moron we left in charge, and he storms through the door shouting, boy. Don't you know we have a very powerful dangerous entity Theren, individual protecting shouts out various other. Rude comments that this poor, like, intern I almost said, like, police, not police. Guard that has just started his work there. Obviously, just started to nod off.
+- **Theren:** It's cons if it's consumed, yes. And I actually, you still need the material.
+- **Theren:** To prevent.
+- **Theren:** So I was I still have.
+- **Theren:** I have, like, a small check. I have a small list of. Because I was looking at some of my equipment. It's like there are things I have that I don't really use or need. I don't think anyone else really want. Because I would love to try and sell the mithril chain shirt that I have.
+- **Theren:** You're saying I should wait? Sì.
+- **Theren:** Okay. Well, the main one on my priority. Because I am running low on fun. I keep betting on my goal to cast Legend Lore. Thing, it's just five failures only. Okay. I would like to get if I can find if a place sell it, I'm looking for 510 gold pieces worth of incense.
+- **GM:** Let me see if I've got. I'm gonna see if I can get a let me pull up this map for you real quick. Say it really quick. I will be fully honest. I was thinking that was gonna take a little longer for everything. I mistimed it. So we will go ahead and pull up this snap for your Theren. Walking through the city, you do find Theren is an apothecary, that you're able to kinda find and visit. We'll call this one, the simple twig.
+- **Theren:** Hello?
+- **Theren:** Well, not too bad. How about yourself?
+- **Theren:** Oh, yeah. I heard about that.
+- **Theren:** It gets our Adwell travel?
+- **Theren:** I, insect. Incense. Looking for.
+- **Theren:** Have I told you guys about the Book of Misspells?
+- **Theren:** Yep. So the fresh shipment. How much would you say is in said shit?
+- **Theren:** I'm when I'm curious about how much she has.
+- **Theren:** I'm looking for I'm looking for, like, five gold.
+- **Theren:** No. I'll take a.
+- **Theren:** I'll take, I'll take what you have.
+- **Theren:** Got about five seconds to explain while you're here before I put the sword through you.
+- **Theren:** So the book is what ties you to the location.
+- **Theren:** Sensor's stuck with. Now feel free to answer untruthfully.
+- **Theren:** What information in this book of yours?
+- **Theren:** Is not this wasn't it, but I'll ask it. What was the what was the sword before It Is What It Is Now?
+- **Theren:** The sword mentioned in the book?
+- **Theren:** How about we play a game of lies?
+- **Theren:** In exchange for a true piece of information. Don't know what you I don't know what you would want if you would I can't speak for you.
+- **Theren:** The rules are simple. We each show each other a lie. And who have been able to oh, to have this. Not we have we only show we each tell each other one statement, the other has a guess the statement true or false.
+- **Theren:** Want to go first or should I?
+- **Theren:** I am 200 years old.
+- **Theren:** Yes. You can ask yours now.
+- **Theren:** Any Alice is not a lie because any Alice never truly lived.
+- **GM:** It's a clever one. You are a liar Theren in the bar. Not know your true age, or you are not 200 years old.
+- **Theren:** A long time, Chad. The age I am is not the age I look. And Theron takes off the necklace that he wears. And his age, he gets to actually show. What my back start said, he looked like he I'm pretty sure he said he had it looked like he had aged. About two hundred years. Believe I believe. Starting to think it might have only a 100, in which case I misspoke.
+- **Theren:** Looks like, looks like he had aged a century.
+- **Theren:** Per the terms we have built,
+- **Theren:** Either that or we do or we do one more question to break the tie.
+- **Theren:** Uh-huh. Yeah. Sure. There you go. Dump it right in the bag of holding.
+- **Theren:** You. You as well.
+
+## Session 9-22-25
+- **Theren:** There is. Those two different things.
+- **GM:** Well Theren, let's get them out here.
+- **Theren:** Theren will take a Theron will take a look with I think that would make sense. This is a high secure this is a we're all on.
+- **Theren:** Wow. Yeah. Nine.
+- **Theren:** I've done my look. Everything looks fine.
+- **Theren:** Get on with it.
+- **Theren:** Not that I can remember.
+- **Theren:** Asking the DM. It asked for sufficient information. Oh, I short changed that. That should be in a last week plus okay. 28.
+- **Theren:** Seems like Jeff it sounds like Jeff's forbidden sword.
+- **Theren:** Oh, so we called in.
+- **Theren:** I'll do, a cursory detect magic to see if there's anything else at play here.
+- **Theren:** Holy abjuration, Batman. I guess, enchantment address. What's the bag with?
+- **Theren:** Was the bag enchanted or was something in the bag?
+- **Theren:** Yeah. That would be a illusion.
+- **Theren:** I have some I mean, I guess I guess.
+- **Theren:** Mean, like, for today or, like.
+- **Theren:** Okay. I mean, there's a lot I wanna do. Because, I still need to find that other apothecary I got to. Because I still have a 100 golds worth of incense to buy. Wanna stop by and see Jivens at some point. Wrong place.
+- **Theren:** Actually might wanna check out the temple. And everything else I'm planning on doing would happen during it. Apothecary.
+- **Theren:** Because I might need the I might need with the apothecary when I go to the.
+- **GM:** I think that's kinda up to you. Oh, Theren is over here? Yeah. I mean, yeah, you would see that and you can absolutely be disgusted. That is a long way to walk.
+- **GM:** Pull it up and this seems to be a storage room. You see various barrels of, like, ale, casks of ale, and you see some various, like, hops that are sitting. Obviously, some of them are getting a little old. Sitting with his room. Seems to be a type of storage room and a chest sitting towards the north side. Theren is.
+- **Theren:** Where do I go? Oh, did you just flip it upside down?
+- **Theren:** Me guess. Sister owns an apothecary shop.
+- **Theren:** Only when I wanna be.
+- **Theren:** Hit the hit the Windows key.
+- **Theren:** Lost me more money. There is a thing coming. I don't know. Oh, let's just do a hundreds worth.
+- **Theren:** No. You come to me this time.
+- **Theren:** Know, you can say whatever you want, but the fact that remains that since I have the book, I kind of control you.
+- **Theren:** Me, Prince, if this book is destroyed, do you go with it?
+- **Theren:** I've got friends on the other side.
+- **Theren:** I wasn't talking about I wasn't talking about the debt.
+- **Theren:** Oh, that would be telling.
+- **Theren:** So that's not a rich this isn't a ritual spell, is it?
+- **Theren:** Nah. That'll take ten minutes. Yeah. You can go first. I think did I go first last time? Do you go first time?
+- **Theren:** This is the this is this is not the fade. This is the shadow. Had a really good answer if it was something that day. I believe that is another lie.
+- **Theren:** Well, to avoid another tie.
+- **GM:** To avoid another time? Very well. You got me. That was a lie. It won't stop with the death of the princess or with the queen of Sharon darkness. Most aspirational leaders don't set their sights so low. This princess of shadow glass. Theren are none that could even remotely compare to my vast intelligence and. Desire for power. But. She is leagues ahead of the rest of you.
+- **Theren:** The sword God's bank will be reforged.
+- **Theren:** How can one know if this is the truth?
+- **Theren:** I could find a way to destroy one of these pieces. I could jettison them into the astral sea never to be seen again. I could scatter them to the forecourt. I control the destiny of the sword.
+- **Theren:** Point of the matter remains. Only time will tell if you are lying.
+- **Theren:** Not soon enough it was. Tata.
+- **Theren:** Be funny. I could just hit them. I'm like the intrusive thought, classmates Lies, oh, yeah. Your sister has the payment.
+- **Theren:** I will hand over my gold, and I will claim my.
+- **Theren:** I have two castings of legend lore. Yay. I will also use 10 of the incense that I have. Well I have five twenty total. I will use 10 of it to bring back my bird.
+- **Theren:** Jeff, as I do, I think it's temple time.
+- **Theren:** Farrah's on the academic.
+- **Theren:** At the Venture's license.
+- **Theren:** I don't know why you're asking either.
+- **Theren:** Okay. This is, this was mid lane.
+- **Theren:** Persuasion? 26.
+- **Theren:** Is the map loaded? Aystie är aktiv.
+- **Theren:** Oh, cool.
+- **Theren:** Like how this one looks more like a face.
+- **Theren:** Where did I where did I find site?
+- **Theren:** Why? Scared about We should do lunch sometime. Wow, that is.
+- **Theren:** There because I feel like is there anything else here with Syllen? That's what I'm kinda looking for now. Is it just silent?
+- **Theren:** I'm looking. Or either some sort of documentation about this about Syllen. This it may not be in this room. I actually have a sneaking suspicion. It probably actually might be over in Colonel One's room. He has, like, a diary or something. He kept a ledger of things because I think there's something because as my legend lawyer said, there's something more to this sword than just silent soul got bound to. Not a great investigation. It is higher now though. It is only a seven.
+- **Theren:** Know what? I'll take Syllen out for this.
+- **Theren:** Looking for clues.
+- **Theren:** There's something there's something about this blade that you're bound to. There's something special about it. And it's connected to the Prince of Lies.
+- **Theren:** Well, it's backed by magic, so I know some academics may question that, but.
+- **Theren:** A sword like this, I think someone might have made note about when it was put here. Especially since it was in the center chest of the room. Because I know Lies he might have claimed it Lies for you as a prize, but I think the sword itself was also very important. So I think there's something written down about this.
+- **Theren:** I feel like an idiot.
+- **Theren:** Yeah, but I'm, yeah, but I'm not the one who got their soul bound to a sword.
+- **Theren:** Don't take shots at me if you can't take them.
+- **Theren:** Let's go hang take a check-in on the old flag ladder. Let's go check on the yeol phylactery.
+- **Theren:** We do not touch. These are bad.
+- **Theren:** This was this was his book. Right?
+- **Theren:** Okay. Let's go ahead and do a ritual casting act magic here. Theron's gonna touch a tether.
+- **Theren:** Am more focused on the tone, not specifically staff because we don't really wanna touch.
+- **Theren:** No, I don't. I'm just. I think just to get me safe.
+- **Theren:** What might that be? Silent, is this Lies a mail book per se?
+- **Theren:** I'm getting that many skulls of magic except for a loose. It stands to reason this is probably some sort of spell book and that's why it's given off the kaleidoscope.
+- **Theren:** Learn the odds that this is a cursed spell.
+- **Theren:** Oh, that's a you know, silent? That is a great idea. I start taking Razor's Edge, like, kind of holding it near the book.
+- **GM:** But it would Theren Theron, let's talk about this.
+- **Theren:** Well, if it if you if it touch like. You touch it, do you think it'll zap your soul?
+- **Theren:** Here let me try something else. I'll pull out the sun blade.
+- **Theren:** I take the sun blade and I start kind of bringing it towards the book, does the book react?
+- **Theren:** Know I know I know how magic items work. If the book was gonna respond. Okay. Istus silly. I hate to do. I might go land on that.
+- **Theren:** She gonna take damage on a save? Then why is this is so go poo?
+- **Theren:** That seems that seems about right. Right?
+- **Theren:** Was making sure it was safe. It's not.
+- **Theren:** It is. I'm just look. I got I got two voices talking to you right now. You're but one of many.
+- **Theren:** 那 什 么 B0TYHAP.
+- **Theren:** Well, it's not talking too much is a person to who the entity to whom it belongs talking.
+- **Theren:** It might contain information.
+- **Theren:** Take that here. I can take the book out, see if it has a weird reaction place. Bagerfolie.
+- **Theren:** I tossed it onto the other.
+- **Theren:** Natural 20.
+- **Theren:** Well, you know, Syllen, what they say about good science? Let's see if we get the same result.
+- **Theren:** So learning all the things in here are worded. That should be a 23.
+- **Theren:** Alright. So all the items here are awarded in asset protection.
+- **Theren:** Obviously, it couldn't have been the eternal one. Eternal one got.
+- **Theren:** That's a splendid idea. Let's do. Level 12 level 12 bard.
+- **Theren:** Anything else in here besides your item?
+- **Theren:** I'll definitely be able to get. Don't know. Like, there's these three items that are obvious. I was trying to see if there's anything else in here that is not as obvious. That is oh, this is just not this die is not rolling well today. That's a nine again, I believe.
+- **Theren:** Nothing else from CheckMate.
+- **Theren:** Right here. I can't find anything else. Anyway, we'll just go ahead and set up shop here. I will take out my $2.50 gold pieces worth of incest. Will take out my four ivory strips that do not get consumed by the spell. In the next ten minutes, I will cast Legend Lore once again focusing on this blade.
+- **Theren:** I don't know if you probably can see that.
+- **Theren:** Think this is, one of your tales, one of your adventures. There are three individuals, one in heavy armor, female who's casting spells, and then there seems like some roguish figure.
+- **Theren:** Do you know do you know anything about ethereal stairs?
+- **Theren:** I will recount what you told.
+- **Theren:** There was an Elven male in heavy armor? Then there was a female who was slinging spells. The other was a figure clad in leather armor with also a leather face cover. Then there's a fourth individual who I was seeing through the eyes of who was wielding the blade. Now this figure, could I tell that?
+- **Theren:** They were oh, they were bending off, like, monstrosities.
+- **GM:** There was a time. Before the spellplague when all spells were destroyed when the Prince of Lies murdered the goddess of magic, Mystra. Theren the acting pantheon of deities were cast out from their divinity in a sort of calling, as it were, by an even more powerful entity, known as the one who watches. Sorry. That name might be wrong. The watcher. Wow. Literally just the watcher. Okay. The one who is hidden is what I'm looking for. The one who is hidden. When the one who was hidden cast out to divine, he issued a challenge that any entity who would be able to return something, it's the legends are a little wonky, could reclaim divinity. There were many groups of adventurers who were able to claim divinity for themselves. I'm trying to see if I recall this particular group, and I just I can't. So this seems to be from that time period many millennia ago. There's not much in terms of records of this time, but it seems that this blade, if your vision is to be believed must have been wielded by in one who became divine.
+- **Theren:** That entity still be in exist?
+- **Theren:** But then I'm more request. Yeah. About the deities, Afinal play.
+- **Theren:** Would an entity to descended in this way be over a domain for which they exhibited in life?
+- **Theren:** When you first received this blade, did they tell you what it was?
+- **Theren:** Theron in his well traveledness is going to attempt to see if he can recall any stories about an ascension of a mortal to godhood around this time period if such stories are still told. If not, there's any current deities who would fit into this niche of a sword wielding individual of this Gish entity.
+- **Theren:** Hey. This dye is rolling well. It's another natural 20 for arcana 31.
+- **Theren:** Hold on. Thirty. No. Just a minute. Right? Looking oh, yeah. It should be 31. K. I'll be right back. Hold on one second. My nose is bleeding.
+- **Theren:** Sound right, Silas?
+- **Theren:** Know I think I heard a story of another legendary, champion of hers, a gnomish individual.
+- **GM:** That perhaps Theren there are many individuals who followed her. It would not be surprising to me if there was a no mesh individual as well.
+- **Theren:** It's time to get Jeff. Also curious if there's a temple to her around.
+- **Theren:** I with a twirl of my cape that I don't have. Walk away. I have a I have a cloak. I have a traveling cloak. It's about actually, I probably do have a performance cape in my bag. It's probably part of my.
+- **Theren:** At least thirty minutes. It's been at least thirty.
+- **Theren:** To bring role did you have roles?
+- **Theren:** 0KETFIS.
+- **Theren:** Yep. That was nothing like you described.
+- **Theren:** Across the square.
+- **Theren:** Wait. No. It does. Not WASD. Sorry.
+- **Theren:** I'll look at these books in a. What, Jeff, do you know anything about the goddess, Sarah?
+- **Theren:** I'll take a quick peek at this while I can see if I can find the entry on Theren Ray.
+- **Theren:** We think that there is a temple to serve in a town.
+- **Theren:** Should have taken wind walk. I literally thought, like, you know, it would be fun to have, like, a fun mobility spell. A lock could do. I can get.
+- **Theren:** As if I had wind walk, we move it 300 feet per second. 300 feet per round so every six seconds we go 300 feet.
+- **Theren:** All I'm saying it lasts for eight hours. So all I'm saying is, like, the amount of discount over that is insane.
+- **Theren:** We did the math we did the math on it at one point because here's the thing, it's 300 sweet. But if I take the dash x and dash x 600.
+- **Theren:** Don't know if it wasn't sound there.
+- **Theren:** Guess that's hey. Hey. Hey. I guess, I mean, I guess that's pretty good.
+- **Theren:** Do have a magic broomstick.
+- **Theren:** Well, thanks,
+- **Theren:** Darren's just pulling on way too many threads.
+- **Theren:** I am the I am I am Theren, Alorvard. I pull it Alorvard.
+
+## Session 10-2-25
+- **GM:** Anyway, we will be heading to the Milestone Market. We're doing a little bit of a time jump a couple of days. Like I said, just feel free for book work, having taken care of stuff, and I meant to send you a message before now, Micah, but I do I have been thinking about your flipping of the building. We will get to that after the session, and I'll just send you a message about what we're kind of thinking, and we can say that you started implementing stuff with it, going forward. But, yes, we are heading to the Maelstrom Market. A little bit of background about this market, is it is run mostly by pirates. And as a result, everything is done through haggling. This is from a book I picked up a while ago. I've been wanting to implement it, trying to find a good time to do so. I think this is a pretty decent time. So haggling's broken into three steps, which. Valuation, bargaining checks, and then the conclusion of those bargaining checks. It's listed on the owl bear here, but I'll read it out, since we are down one, visual Theren. So valuation is when you find an item that you want, they will the merchants will give you a price. Because they are pirates and want as much gold as possible, their prices are a little more inflated than the base value of the item. You can make a history or arcana check to try to determine the market value of the item which is price, that is listed. There have been some tweaks from those. If you get within a certain amount, it tells you about gives you a ballpark depending on how well of a check how well your check is. And that kinda gives you your base kind of starting point of where you think the item is valued. From there, we do rounds of bargainings where a player make you. Guys make an offer against the given price, which you will know is a little inflated, and you make a persuasion check. If you succeed on that, they the, vendor will end up lowering their bargaining price by about 20% for each of them. Each, merchant that you will encounter here has a particular kind of character trait as it were that if you play into role play wise or in with your haggling, you could potentially gain advantage on that persuasion check. And then conclusion, bargaining ends when either the player and merchant agree on a price, three bargaining checks are made, or the vendor reaches their lowest price. For the most part, vendors will like, the lowest they're willing to pay for an item is about 80% of the market value. So if you roll well on all three of your checks, you could bring it down to a point where. You would end up getting a better deal than just a traditional buying from a market. Yeah. And the same kind of thing can happen with selling too. If you wanna sell an item, it's in reverse, the merchant will offer a bit of a lower price on from the market value and you make persuasion checks to try them to increase their price. Same kind of thing if you can kind of find that thing that gains you advantage, you can well, take advantage. Most merchants will not pay much more than the base market price for an item. And I know that's a lot. If it comes up, we will go over a little bit more. Just something we're trying out and we're gonna contain it to this market for right now. Alright, with that being said, I need to grab my book as you all head to the docks of Petersborough and a little trolley waits and you see quite an interesting sight on the horizon. As you see a massive raft that appears to float about a quarter mile or so off the coast, it seems to be made of various, like, almost like gangways and, like, parts of ships that have been put together, and like lashed together with ropes and with nails and with planks, to create like a humongous, a humongous mark floating marketplace. As you approach on ship you do notice there are parts of the water beneath the marketplace that are disturbed as you watch as a large tendril reaches up from the water before splashing back down and we will go ahead and load up. Alright, it is a kind of low quality image I could not find one that was better, but, Zane it's actually a really nice, quality image and you're just gonna have to take my word for it.
+- **Theren:** I I would like to know, I have changed a couple of attunements in the last couple days. They're in right now would be attuned to the fuel illusion, the gallant of hunger power, and razor's edge.
+- **Theren:** And razor the edge.
+- **Theren:** Rousing the market.
+- **Theren:** Yep. In a way, I actually. Get an eye for the.
+- **Theren:** I'm gonna say I'm gonna say skip me because I'm just pulling in. I'll be off for a bit. I'll try and hop back on the last hour or so, but that just depends.
+- **GM:** Well Theren it would be fine for you. Great for practical jokes and keeping. Was about to say keeping you safe but it kind of depends. They're very they can control and she like points accusingly at this platypus. They control when it happens but they like to have fun. And so even though they can choose when to use their ability or not, they tend to be, like I said, chaotic about it. If they get bored, too bored. If you don't play with them enough and keep them too bored, they'll cause you some grief.
+- **GM:** I often do. And she kind of nods her head up at the seagull up there. Albert up there can take many forms. Not take many forms. Can travel vast distances and acts almost like a bit of a homing pigeon. I have him check up on some things from time to time. And if I don't like what I hear, well Theren I speak to I speak to one of our sponsors, and I pay them a visit. And when I pay them a visit, well, Zorbaix has a new decoration for his store. She hisses as the snakes around her head kind of like hiss in agreement.
+- **Theren:** Uh-huh. Yeah. Yeah. Maybe.
+- **Theren:** Yeah. Getting the way out of the way. I'm just walking past the stalls, seeing who's selling and what, if anything catches my eye.
+- **Theren:** Next one, go up. Not good.
+- **Theren:** Oh, I'm always on the Outlook for incense or arcane. I have a really powerful spell that requires a lot of ins.
+- **Theren:** See your, cell and cell and incense.
+- **Theren:** Else? Like, for not just instance, what else you what else you're selling?
+- **Theren:** Have I heard of Weavroun?
+- **Theren:** Okay. Better than better than average.
+- **Theren:** Okay. No. Not quite the thing I'm looking for. More kind of just interested in your. And then then I'm looking for, like, both.
+- **Theren:** Tell you what. I'm not a priest.
+- **Theren:** I've already cleared out two shops in town.
+- **Theren:** Do I have to and I know joy happens. I would. So I yes. I would have so I would be here. Yes.
+- **Theren:** Oh, I bought because the fun part about this the fun part about using is a spoke component is the value of the incense itself is what matters, not the price he sells it to me at. So how much.
+- **Theren:** Karin.
+- **Theren:** Says about 3 100.
+- **Theren:** Look, I wasn't born yesterday. I'll give you 200 for the lot.
+- **Theren:** 34333.
+- **Theren:** 225 in Gadiel.
+- **Theren:** Is that your idea?
+- **Theren:** Looking to see if there's anyone who I'm still looking for if anyone if I'm in a spot that someone sells magic items or if these guys don't or if someone knows how to find something like that or someone who sells armor specifically.
+- **Theren:** Okay. I'll walk over to them.
+- **Theren:** Yeah. More or less. I get called different things to be honest.
+- **Theren:** But, actually, this might be how can I help you?
+- **Theren:** I'm gonna take a really quick scan. What is it is she selling kind of mundane stuff?
+- **Theren:** Yeah. Because I'm because I think I think I have a rough idea because it's one thing magic items don't have values for whatever reason. I know it's an I know it's an uncommon magic item so I think it's around 400 gold pieces but that depends it'd be whatever a chain shirt is plus like whatever you think it uncombs Lies a base number for our uncommon.
+- **Theren:** Okay. Oh, that's good. Nice. You'll have to okay. You'll have to when we're done with this, you'll have to.
+- **Theren:** 14. 14. Really? Thanks. Okay. It's, I believe mithril's uncomm. Mithril's future is uncomm.
+- **Theren:** Think I know I want I know I kinda wanna try and get. Well, now this, as you know, is very rare. Not very not very easy to come by.
+- **Theren:** This is a mythril, my friend.
+- **Theren:** Will go ahead and actually give him the 10 goal pieces. Thanks for the info. I hate to leave you with nothing.
+- **Theren:** And who should I send them to? Point, I was at the casino, but I want pocket change first.
+- **Theren:** Also heading towards the killer.
+- **Theren:** Okay. So who is Glimmer?
+- **Theren:** It is a glimmer or it's called.
+- **GM:** Alright. As you walk yes. Kinda in the walkway here. As the as you enter into this gilded galleon and ignore the backdrop, it's not actually leaves, but this is too perfect of a map to pass up. The, Sound of various, coins hitting tables and rolling of dice and the shuffling of cards fills the air as you get Theren various shouts of excitements and exclamations of disdain, as people win it big and also lose everything that they have. As you walk in a, woman with a golden eyepatch ignore the picture golden eyepatch steps forward. Welcome to the gilded galleon. Theren which sort of libations do you prefer?
+- **Theren:** Believe that of a feminine kind by the name of Waveheart.
+- **Theren:** So Jacob, it the she's telling me to go to the stern or the bow.
+- **Theren:** Upper level upper level or lower level?
+- **Theren:** I see I see I see two doors.
+- **Theren:** Not this one. This one.
+- **Theren:** Okay. I'll start heading.
+- **Theren:** Are these.
+- **GM:** And if you'll say the same thing, man, pushing now. I've already lost so much money. Alright. And we will move to. Did it again. Hi. Bye. Keep wanting to press that button in order to move there. Alright. As you to enter into the. Space here. Give me one moment. Let me know when this map has loaded. Alright. You can go ahead and place your tokens at the opening there. To walk in Theren appears to be no one in the shop at the moment. You see various items and display cases and hanging on the walls, very comfortable spot for you to sit in a couple of decorative armor pieces that sit out. After a moment, There's a swinging of a door as a small gnomish individual opens the door up and kind of walks up out of the top of the counter. Well, welcome to Waveheart's wonders. Hi. I'm Kaylia Waveheart, and she bows and dips her, pirate hat in a well, a bow. How can I help you?
+- **Theren:** They're literally sitting here watching Jeff pay money for the get this thing.
+- **GM:** Four. Oh, you are quite the silly, orcish individual. 25 is what I would stand with. Don't go all green around the gills for me to get your. From the corner shop Theren, good one, boss.
+- **Theren:** You're being rude.
+- **Theren:** Well, I'm looking to sell. Potentially, Vy. Depends on what you have.
+- **Theren:** I will pull out from a bag my mithril chain natures.
+- **Theren:** Now you see, I was thinking 700.
+- **Theren:** 21. Low rule.
+- **Theren:** I'm really afraid I must I can go six fifty. This might be of particular interest to someone of your profession as you might know. This can be worn under clothing.
+- **Theren:** Mark, can we roll higher, please? 19. He complains.
+- **Theren:** Vy vinyl cryo?
+- **Theren:** That's funny. This is worth 500.
+- **Theren:** Warm, var minis slow wee back!
+- **Theren:** You might have heard a song or two of mine.
+- **Theren:** And that would do what for me?
+- **Theren:** Shall I tell shall I tell you a story?
+- **Theren:** Then perhaps Zora. Who is Zora?
+- **Theren:** And is Zorbet here?
+- **Theren:** Well, then I'll perhaps try my luck selling there, but at the very least, I can't come in here and not ask what you have in your collection.
+- **Theren:** Okay. There are there are two for certain I want to ask about.
+- **Theren:** Are you asking me or are we jumping?
+- **Theren:** Oh, sorry. Well, the two things I know personally I'm gonna ask about are the turquoise rope and the black and gold cloak.
+- **Theren:** I know unless I know enough about what entanglement does, I could fathom a gas room.
+- **Theren:** Sure. Let's do that. Okay. 24.
+- **Theren:** Black and gold cloak.
+- **Theren:** I have to ask I feel like I have to ask about the box and scimitars, then we can that's okay. But we can do a jump and we can come back to this. I know a rant.
+- **Theren:** I've gotta I've gotta take off, but.
+- **GM:** And alright. I will take these items, and you can add 96 golden pieces. Do you have inspiration, Miranda? Okay. I was gonna give you some because that is that's such a what? You can have two inspirations. Theren only one slot for a clicky click.
+
+## Session 10-30-25
+- **Theren:** What? What do you what do you want from me?
+- **Theren:** Well, sorry for we had a graduate student outing, so we were in a little bit of traffic. What are you dressed up as?
+- **Theren:** Oh, it's catching up. Amazing. I can't sorry. I couldn't see the hook from that angle.
+- **Theren:** Yeah. Yeah. I don't I do not have my computer. Well, like, I have my computer, but my computer has no Wi Fi here. So I will be all on the phone today. If I can at least get a camera to show my face, maybe.
+- **Theren:** So is Kristen what's Kristen dressed up as? Or is she working?
+- **Theren:** Will say, I have act I have actually never had a really bad experience with the DMV.
+- **Theren:** At least at least.
+- **Theren:** There's your problem.
+- **Theren:** If it wasn't already.
+- **Theren:** Yep. That's not it. But yep. Carl.
+- **Theren:** Am I the only one am I do have my the only one who can't see Miranda?
+- **Theren:** Hello. I hear your voice. I can't see you.
+- **GM:** And yes. Very nice. Let's see. Vy, I knew you were at the current to get some, you bought some bracers for Roxy. Was there anything else you wanted to do at the current? K. Then we will hop over to the Gilded Galleon, which is actually to Waveheart's wonders, because I believe that Theren had a list of things he wanted to check out there.
+- **Theren:** Yeah. Let's see. Because I've we've we got to the rope. We got to the cloak of the manta ray. The only the things I also had asterisks next to I mean, I'd love to know what all of them do, but that would be, the ones that particularly, we've caught Theren's Eye would have also been the gold coin. The eyepatch compass. There were two different scimitars that looked interesting, and then I'm really curious about the 12 by six box.
+- **Theren:** I'm gonna go down the list.
+- **Theren:** Yeah. No. But we can we can we can do the iPads. Like, I have one, two, three, four. I got I have I have I have there's I have five marked I don't know that I that I really wanna know.
+- **Theren:** Since we also have consensus, let's start with the iPad. I also think that would be. That is correct.
+- **Theren:** Magic item. That's.
+- **Theren:** Let's do the gold coin next.
+- **Theren:** Would've been the sec it would've been it was a it was a second item you mentioned, I think. Call it something different. Yeah. Yep. I see.
+- **Theren:** No. The key part is the the key part about is it avoids detection. How much is how much is this one? Amazing. Okay.
+- **Theren:** Alright. And then my last item I want for this round before we pass it over is what's in the metal box? What is the metal box?
+- **Theren:** Oh, okay.
+- **Theren:** This is fun. Players in a in a different campaign have a foldable wagon, same principle. Folding both. Yeah. Yep. No. The fold folding both.
+- **Theren:** That's fun. That's cool.
+- **Theren:** What what are you asking? What do you mean?
+- **Theren:** I have not no. I know. I thought you were doing that.
+- **Theren:** Good news in this.
+- **Theren:** I cast iron.
+- **Theren:** Barrel. Barrel.
+- **Theren:** Some sort of ruins, if I remember correctly.
+- **Theren:** That's it. Yeah.
+- **Theren:** Didn't think that is all I know. That sounds right. But now maybe this person knows about that.
+- **Theren:** Funny. It was Jeff isn't there.
+- **Theren:** Thanks, Mike.
+- **Theren:** That seems expensive. What if we provide our own boat?
+- **Theren:** Well, no. But, like, would that reduce the price?
+- **Theren:** Tell them we'll think about it. Don't do anything right now. Let's let's discuss this a little more first.
+- **Theren:** Let find us at some point or talk to the other guy first just so we can get comparable rates, and then we can make a decision as a group. And then I can talk to.
+- **Theren:** I am very persuasive and good at haggling. It's kind of literally one the things they teach us at bard school. It is. No. Because there are there are five.
+- **Theren:** By there are certain regions and cultures that purposely overprice items for the sake of haggling because they will oversell it. Because if someone is naive enough to just buy it full price, they make a profit.
+- **Theren:** No. Haggling is not stealing. There are so many play there are so many places that will overcharge for an item because they know there are some people who will just pay it because they don't understand what it's actually worth.
+- **Theren:** Time and time and experience. En önemlimeyecek. Which I have all three.
+- **Theren:** Not at the moment. Let's explore our options. We don't we don't just sign the first guy who gives us something. That's not how you shop for a house.
+- **Theren:** Same principle. Do your research. Start and look around. See what's out there. There might be someone who offers a better deal.
+- **Theren:** Yeah. And if we can acquire a boat and a crew for cheaper than that person, then. Why would we go through them?
+- **Theren:** Because I'm on my own thing at the moment. I'm trying to get rid of something.
+- **Theren:** Look. If you want look. Vy, if you personally Vy, look. Vy okay. Let me let me phrase it let me let me phrase it this way, Vy. If you personally want to finance this for 1,400 gold pieces, you are more than willing to do so. It's not my money.
+- **Theren:** Just won't I won't reimburse I won't reimburse I won't reimburse you until we shop around for it. It's 14 because 1,400 for a ten day is a 140 gold pieces a day, which is an absurd amount even for skilled laborers.
+- **GM:** You've got I guess it's a restaurant and a tavern. Swaying deck. Okay. Sounds like a plan. We will hop real quick back over to Waveheart's wonders for the last couple of items for Theren.
+- **Theren:** The last two I had, I think, were the two the two scimitars were the immediate things that I think caught my eyes. I'm gonna call them. I can't even I can't even use Symmetry. Why am I looking at this?
+- **Theren:** Yeah. I want let's start with the sleek one.
+- **Theren:** That's what actually, that's what I hope was hoping it was. Alright. Give me the give me the price tag. I can handle it.
+- **Theren:** Alright. And then the and then the other one was is the core let's have the core one then.
+- **Theren:** I see. I understand.
+- **Theren:** So this is a deep sea scimitar. Oh, makes sense.
+- **Theren:** How much how much is that one? Sounds like a Griffin style bag item, actually.
+- **Theren:** There. That wow. Okay. That's I mean, that sounds more appropriate, but yeah. Alright. Well, I have seen your wares. And that have I shown I can't remember if I've I can't remember if I've shown you mine,
+- **Theren:** Unbuttons trousers. Okay. The first thing I mean, I will pull out my mid roll change shirt.
+- **Theren:** That was the gnome who told me to go here. Did she also send me to a new place? I didn't have that written down.
+- **Theren:** The gnome sent me here. Yes. The gnome sent me here because the gnome the gnome couldn't buy it because it was magical.
+- **Theren:** Because I don't have anything in my notes about heard of that. Heard with this.
+- **Theren:** Don't have it written down. Now you're saying that it almost does sound it almost does sound familiar that she we can't come to the agreement because I was asking for 500.
+- **Theren:** It is possible you wrote it down, I didn't.
+- **Theren:** Control f, methylol. I'll probably take it later.
+- **Theren:** So am I so am I understanding that we can have this conversation, but I'm still gonna have to go talk to Zorbeks?
+- **Theren:** You but once you said I'm like that, actually, that's temporary.
+- **Theren:** What point do I have on me right now? Okay. I am for sure gonna need to see if I can try and acquire. 9,000 gold in this place. I don't know if I can. That would be really funny if I could, though.
+- **Theren:** I get a if I do a performance check and get higher than 30, what would you think that might reach might get me there?
+- **Theren:** I will do my best at some point. Okay. Do I have anything else that I can sell? Feeling like a lot of these there's a couple of items I'm just sitting on, but there's also a couple of items that I have that. Okay. Okay. Okay. Okay.
+- **Theren:** I would actually really like to get the grifters gold. The I am more than happy to pay for that.
+- **Theren:** I just said I just went through Vy about haggling. Oh, absolutely not. 65 for this gold coin. You know, for something of that caliber, it's a magical coin.
+- **Theren:** Let's go. I'm a bard. Move and roll.
+- **Theren:** Money wasn't high enough. That's wild. That one's a little bit lower. That's an 18.
+- **Theren:** There's no way she's been beating that. It's 32.
+- **Theren:** Therefore we go. Hand it on.
+- **Theren:** I just remember I can I can toss it? I choose the the face it lands on, and as a bonus action, I can make it return to my.
+- **Theren:** And I guess I guess I have to find the Zorbek. Where can I find the Zorbek?
+- **Theren:** Oh, that's right. He'd be up a level. I think that's I think that's right. I think he's up a level.
+- **Theren:** Said alright.
+- **Theren:** I'm hoping this will be quite profitable for me.
+- **Theren:** Is this is this how is this what's his name? I forgot.
+- **Theren:** I'm I think he might be under an enchantment.
+- **Theren:** Family curse is what it sounds like to therein, but.
+- **Theren:** This is a birth.
+- **Theren:** My gosh. Wait. Numis sorry. I can't see. Is he in Eric Okra?
+- **Theren:** I gotta go through corporate. I gotta go through marketing first. You can't just stop pushing yourself company cards.
+- **Theren:** Which one? There's, three of them on this wreckage.
+- **Theren:** Only one tavern on this platform. Oh.
+- **Theren:** Actually, it's actually, no. That's good to hear, actually. Well, I'll be I'll be all over there. Then we got we got I have to meet this one individual first. Ya yo.
+- **Theren:** Informed to market very loudly. No idea.
+- **Theren:** Because I have we also have the conflicts of overpower, so I'm, like, freakishly strong right now.
+- **Theren:** Yeah. Well, I was informed not to. Oh, it's a whole coffin of scrolls. That's wild. Are they, like, like, get a quick glance of these, like, magic drills or are these, like, scrolls that have like, these are these, like, scrolls? Oh, okay. So that's a 20.
+- **Theren:** Oh, I've fought one of you before.
+- **Theren:** Oh, I think this one was already dead. Well, this one was already dead. So. Think it was already done.
+- **Theren:** I will relay a story of us essentially going through I won't give super specific, but going through an old ruin of a dungeon, going to a whole extra dimensional space, me touching something I probably shouldn't, and then us finding like an undead beholder.
+- **Theren:** Oh, I'll I'm a bard. I'll punch it up.
+- **Theren:** Darn. This one this is not my strong performing it, ironically, not my strong suit. But I'm also rolling low, but that's a 16.
+- **Theren:** I was just recounting a story of fighting an undead beholder.
+- **Theren:** Already did. I will.
+- **Theren:** Well, I have this. I pull out my mithril chain shirt. I am trying I'm trying to get rid of. It's been with me a very long time. And.
+- **Theren:** Quite a few. Yes. I have I have essentially upgraded and. Well, it's time for it to make memories, I think, with either somebody else or to be remembered for what it for what it's seen me through.
+- **Theren:** There are two notable adventures that I've been on with this particular piece. This is the armor I wore when I faced down the great white dragon, Casadrix, the scourge of the North.
+- **Theren:** The other one, this was the armor that I wore when I became trapped in the shadow fell.
+- **Theren:** Well, I've done I put a lot let's just say I put a lot of work into my appearance. Leave it at that.
+- **Theren:** Actually, actually, wow. That's actually, you actually pretty it sounds like a very fair offer.
+- **Theren:** I'm I thought I maybe I did. That's because that sounds about right that sounded about right, though.
+- **Theren:** Oh, gotcha. Sorry. I was right. Okay. Sorry. I was already asking for. I see. I'd really like to see it go for closer to 500. It's been through so much.
+- **Theren:** Okay. Starting to roll a little better. 26.
+- **Theren:** You know, for you, I think I can make $4.50 work.
+- **Theren:** Theren.
+- **Theren:** Yep. Indeed. In fact, if you'd like to hear some more my tales, I plan on making an, short and impromptu performance either later tonight or tomorrow. I understand.
+- **Theren:** Yes. Indeed, I have. This is quite a call this is quite a collection.
+- **Theren:** What's your favorite piece here?
+- **Theren:** Because the trans transmitter stone isn't a common magic item. It's usually something that only transmitter wizards produce.
+- **Theren:** Maya? Besides, who is that? Maya?
+- **Theren:** I know, Arthur. No more or less.
+- **Theren:** He knew he did. Forgot that he also was an he also yeah. Because, I guess, I knew he an inventor, but I haven't heard this part of the tale. That's interesting.
+- **Theren:** Oh, enough. Now if it makes the story if it makes the story better, then who can say it then who can say it's an embellishment?
+- **Theren:** This enable the.
+- **Theren:** And perhaps I'll come back and have we'll have another chat about some of these then.
+- **Theren:** You as well.
+- **Theren:** Oh, I have the tavern. As much as I wanna try and make my money scamming people in cards or whatever or with this new coin, I think as a bard, I'll have a better option of giving a wild performance. But on the way over, I do wanna stop by the gnomish individual. I was wondering if you could do me a favor.
+- **Theren:** I've I've already I've already paid you well.
+- **Theren:** I just want you to spread word around that there's going to be a one night only performance from Theren, the bard of.
+- **Theren:** They're in the bard of moon and shadow. Keep the screen out. Yeah.
+- **GM:** That sounds mighty delightful. As long as I don't have to pay, I'd be happy to spread the word. And he turns around. Hey, everybody. There's a bard who's gonna be performing for us. Theren, the bard of moon and shadow. And he begins walking around, like, shouting it at the top of his lungs.
+- **Theren:** Alright. Cool. Now that the word's getting now that the word's getting traveled, I will now go to the tower.
+- **Theren:** Well, Jeff yeah. Jeff, what are you doing here?
+- **Theren:** I think I think I think in the moment, remembered, but I don't think Theren was there.
+- **Theren:** Something like that.
+- **GM:** Yes. Theren walks in as they're saying this.
+- **Theren:** Oh, we're drinking? Hell, poor me one.
+- **Theren:** And who might you be?
+- **GM:** Looks at you, Theren. I'm an impasse, a captain of a ship with a crew.
+- **Theren:** Oh, we've been looking for you.
+- **Theren:** And what do we have here? We what do we what do we have here? RLC.
+- **Theren:** What about that northern quadrant?
+- **Theren:** And I'll ask you. Wait. What about this like, this spot up here he hasn't checked?
+- **Theren:** Since it's 17,
+- **Theren:** I do I have I just have that I have that spelled. Right? Yeah. That's in my it's in my book, though. Copy and languages to test file. Do I wait. Do I not have the text magic? I swear I do.
+- **Theren:** I not have the tech magic, really?
+- **Theren:** I swear I've used the tech I swear I've used the Tech Magic before. Hold on. I gotta check my.
+- **Theren:** I know. It's.
+- **Theren:** Hold on. I'm check let me check my no. That's I gotta check my character sheet real quick.
+- **Theren:** I know I have. Now I'm trying to figure out why I can't why I can't find it.
+- **Theren:** Zero.
+- **Theren:** I don't think so. Let me that's why I'm just I'm trying to see where it is.
+- **Theren:** C'est à toi de l'avance, par contre.
+- **Theren:** Should be a first well, it it should be a it should be a first level spell.
+- **Theren:** No. One second here. It might be I swear it's in my ritual book because I'm pretty sure it can be ritually cast.
+- **Theren:** はい ワイ ワイ な らしい ね。. I don't have it on any of my spell list.
+- **Theren:** Okay. Then I'll just I'll have okay. I'll do some investigation, and I must have changed something. Because I swear I also had too, but. Okay. Yeah. Detect detecting magic. Looking over this map, lose I think there's a reason why we can see there's gotta be a reason why these people can't see it, especially since her eyes are their eye her eye wasn't focusing on.
+- **Theren:** You're losing. Yeah.
+- **Theren:** Know what do I know what a genasi is?
+- **Theren:** Wow. I'm doing pretty well tonight. 26.
+- **GM:** 11. I'll say, yeah. Via what you and Jeff were discussing is absolutely what you believe an to be. Jeff, I'm gonna say just some for some reason, you have heard of air genasi before. You know that they're related to air as like an element, that they're a people. It's a little odd to you. Theren, you must have spent time maybe with an or speaking with an or traveling with one or even just, like, read stories about them. They are a people who are basically, like, The element of air combined with a person, they have a rich history, coming down from the elemental plane of air into the material plane, where they, you know, were kind of came to be in, left their life in the plane of air and built one here in the, material plane. They're very rare to find because they usually like to stay in high elevated places, to the point where there, you know, there are some floating cities that are dedicated to the air generosity. It is quite an outlandish claim for this very damp bird to claim that he is an air genasi.
+- **Theren:** Right. You need to tell me that you. How did what did you do to get turned from a Genasi into a. Bear a bird? Okay. Okay. I get we get the picture. I get the picture. What did they do?
+- **Theren:** Well, I hate to inform you this. Well, this might be your lucky day, my friend. Because is this what happens? Well, to you, it may seem like this map is completely filled. It is actually enchanted so you avoid looking at a spot right here.
+- **Theren:** But besides the point, I so happen my my companions and myself are in possession of magic that can show us the way. Perhaps in the morning. It will make it worse.
+- **Theren:** Did you get them? Where you say you made the map?
+- **Theren:** Map is cursed by your possession. Why can't anyone else see it? Whose shard would this be?
+- **Theren:** Mix-beats.
+- **GM:** So 19. So you have beaten it. You watch as, Theren, you're pointing at this, and Jeff, for the second time in this campaign, uses dispel magic, and you watch as Nimbus' eyes move in and then in again as they focus in on where your fingers are. How did wait. He looks at his glass, which is, like, half full, and he, like, bosses part of it out there. Perhaps this is fate, but I'm gonna need a little bit more. It just so happens there's a spot. They're actually I run the Dolphin Derby here. Let's see if fate is really with you. If either of the three of you can beat me in the derby tomorrow, you will have my ship and crew.
+- **Theren:** Want it in writing and.
+- **Theren:** I reach in I reach in my pack and pull out all in parchment because, of course, I carry it.
+- **Theren:** Yeah. Yeah. I also I did I did check my I did check my ritual book. I do have detect magic as a ritual.
+- **Theren:** Really, we should really come up with a name for ourselves.
+- **Theren:** Okay. That's all I needed to see. Actually, wait. What was her what was the what was the hey, Jeff. What's the park keeper's name again? Oh, it's really a oh, can you.
+- **Theren:** Yeah. Well, we can work with unstable. I just need someone to notarize it.
+- **Theren:** All right. I guess we have a Dolphin Derby to attend.
+- **Theren:** Bon, regarde-y.
+
+## Session 11-13-25
+- **Theren:** I'm doing alright. Towards the end of the semester, so you. Not ramping up, but deadlines are drawing.
+- **Theren:** Mean, I'm still not sure about some. How is how it works?
+- **Theren:** When did I was doing my special. Remember when I said I was doing special perform.
+- **Theren:** Well, I feel like it would be better to do it tonight or, like, tomorrow night based on the give another give it, like, a longer time to circulate.
+- **Theren:** Let's give it another day. Yeah. We'll do that. Speaking of which, what day is it?
+- **Theren:** We were in a time zone loss for a for a while, so I have Right.
+- **Theren:** Yeah. So the fun thing about fun yeah. The fun thing about that, though, was that we, like I mean, a lot of our sessions are, like, in nine. A lot of our. Time was in, you know, Istus' realm, so forgot time.
+- **Theren:** Okay. So we came back the twenty third of chest.
+- **Theren:** Why did it why did make why did it make sure? Because it's like we're finally back in the physical.
+- **Theren:** I'd actually probably say it the in. Maybe do some light musical playing as bards are off to do it in.
+- **Theren:** I'm mainly performing so that I don't have to pay to stay. That's that was an old bard feature.
+- **Theren:** Alright. Cool. Starting out strong. That's it.
+- **Theren:** Yep. Something standard. This is as much for me just to start getting the plug around. It's like, hey. There's a bar that's.
+- **Theren:** D kind of a D and D behind left all the time.
+- **GM:** Oh, okay. That's good. I was I was wondering. I didn't realize it. Once you said that, I looked over, and I was like, oh, Vy's not in the room. It just says Theren and Brown Bear. So, yeah, you can dash. Dolphins can dash or allow their rider to remount. When your dolphin dashes, you have to succeed on either an athletics or acrobatic check-in order to stay mounted. If you are dismounted, you obviously do not move, and then your next turn is spent picking you up. Dolphin still gets their movement, so you could still, in theory, move six squares, but you won't be have the option to dash. You, on your turn, have three actions you can do. You can steady yourself to gain advantage on your next check to stay mounted. You can remount if you are dismounted, or you can spur your dolphin to try to get it to gain an additional. And feet of movement, from you. If you fail on the animal handling check for that, instead, your movement will decrease by 10 feet because the dolphin's annoyed with you. Any questions on that?
+- **Theren:** So I have a point a quick question. So I have a particular magic item that might allow me to charm said dull. Would I have advantage on the animal handling check if I have it?
+- **Theren:** Just a little mask I.
+- **GM:** I will say for that, that is gonna be something that you will have to take an action on one of your turns to do as well as the charm. What is the item, Theren, that gives you the charm?
+- **Theren:** It mask the mask of the.
+- **Theren:** The wooden mask is while wearing the mask, you may use one charge to cast the ammo friendship spells in action.
+- **Theren:** Second question. Do we know what the d is for the animal.
+- **Theren:** My sorry. My last follow-up question there. Do we will is it would we know ahead of time if this is incremental change? If it changes incrementally as the race goes on or if it's possible throughout the.
+- **Theren:** Well, I'll go ahead and put on my cap of I'll put my cap of water breathing on.
+- **Theren:** Just in case. And I will also put on my racing mask.
+- **Theren:** Imagine the masterpiece is actually something that, like, would look very druidic.
+- **Theren:** So now I should be attached to the dolphin. Now the dolphin attached no matter which I move it.
+- **Theren:** Well, I didn't realize it. It's a one way direction to attach. There'd be times where I'd move, like, in this case, I would move there. Like, I would move there and then the dolphin, now it doesn't matter who thinks. Said in athletics or acrobatic?
+- **Theren:** Let's go, Wilbur.
+- **Theren:** Assume it's the first dolphin to cross the line.
+- **Theren:** Okay. Am I using the Dolphin's dexterity or mine?
+- **Theren:** Does it not or should we just or should we just roll, play, and ignore it?
+- **Theren:** It 12 or 21?
+- **GM:** Alright. Theren, what's your initiative on that? 22. Jeff. 8. Okay. I do have your inspiration if you wanna use it, but if you wanna save it for the race, you can as well. Right. Oh, nope. That's not what I wanted to do. Okay. Well, we're just gonna do this then. Alright. My music stopped. Oh, it just changed. Never mind. Alright. So up at the top of the round, have Theren. You've got your action and your dolphin action.
+- **Theren:** I will use my first action to a Alright, Wilbur. You and me, we're in this together, to expend a charge of animal friendship. He dolphin needs to be for wisdom saving. I believe they get this item.
+- **Theren:** It's against my DC.
+- **Theren:** There actually a five piece golfing. Actually a five year old.
+- **Theren:** Alright. Akrobax, third.
+- **GM:** Yeah. There you go. That's alright. Anything else for me, Jeff? Alright. Nimbus is gonna go. He is gonna start with a dash, and he's gonna make his check as well. That's an 18 for him. So he is going to move up to where Theren's at. He's gonna also attempt to spur. Check the. As well. Actually, here's what we're gonna do.
+- **GM:** Alright. The others are gonna go, and we're just gonna go ahead and do two rolls. First one, Is a five, so it ends up in the exact same space that Jeff is. Jeff, you have a friend who's at the beginning with you. The next person's gonna go ahead and do the role. And another one. Apparently, Neary is not very comfortable in the water. So that's it for them. We're back to the top of the round. Theren, you have so far, you are a 10 foot lead, but you have Vy and Nimbus right on your heels.
+- **Theren:** Well, I'll have Wilbur advance six spaces.
+- **Theren:** Y a un van. Go ahead and have dash.
+- **Theren:** Akrobax twenty.
+- **Theren:** No need for her knee to spur. I will just give him positive reinforcement for doing such a good job.
+- **Theren:** I cast fly on wood.
+- **Theren:** Think that would be pretty clearly cheating.
+- **Theren:** Now they're not. We're just sporadic connection.
+- **Theren:** I've seen it announced, and they're moving reason. Long as they can hear us, that's important.
+- **Theren:** Lolth:0.5.
+- **Theren:** It's a very I'll turn up your volume.
+- **GM:** Well, hello there. I'm Darby. Nice to meet you. Alright. They're gonna the other people are gonna move, and I'm just gonna one, two, three, four, five, six, and they move up six. And that is all that they will do. Alright. Top of the round. Theren.
+- **Theren:** I will use my action to set it.
+- **Theren:** Almost there, Rumor. Almost there.
+- **GM:** 19 is enough. You can move forward another space, drawing even with Theren. Anything else from you?
+- **Theren:** Actually have to I would actually like you to know that Theren has not cheated this entire time.
+- **Theren:** I have I have made a friend with animal friends.
+- **GM:** Alright. The other, other companions have gone. They're closing in on Nimbus, but you guys are leaving them pretty well in well, I would say the dust, the foam, I guess. The weight. Your weight. There that's so much better. Ugh. Alright. Theren, it's your go.
+- **Theren:** Don't like that Vy is closing in, so I'm gonna.
+- **Theren:** I think it'll be really fine if I poll and well off and. It would not no. Seahorse does not have them. I will I will move six.
+- **Theren:** Math. I actually, Based on the initiative order, I will use my action to steady dash.
+- **Theren:** Should've actually been using Athletics. It's higher right now. I'm 22.
+- **Theren:** It's like, we got this in the bag, Wilbur.
+- **Theren:** Can teleport himself or the dolphin.
+- **Theren:** Mean, it's only three squares.
+- **Theren:** Akrose, bank you.
+- **Theren:** Thought this is Darby.
+- **GM:** Oh, it's Darby. I forgot what voice I gave her. Thank you. I went to the people who were at the Golden Gallion. Anything else, bye. Nope. All right. Others have gone. Tap the round, Theren.
+- **Theren:** The three willies.
+- **Theren:** Yeah. I don't there's nothing I need to do.
+- **Theren:** This was not established beforehand, I might point out.
+- **Theren:** There is an there's a initiative matters to some extent. I roll high. Also played safer than everybody else. I was rewarded for that.
+- **Theren:** No. That's why you play safe. You play safe to you you don't get the benefits, you minimize the risk. That was the whole point.
+- **Theren:** Never was until this last.
+- **Theren:** If we're doing this at the very end, that would change some of the strategy throughout. That's that's why I'm saying we can't change it the last.
+- **Theren:** Read everything? You reroll initiative each round, don't you?
+- **Theren:** Theren doesn't care if you beat Heather for he only cares if you beat everybody.
+- **Theren:** If I spur, then the best I can do is tie. Like, right now, the best I can do is tie with Vy based on AirTap. I was on operating under the assumption that the first to cross the finish line wins. That's why I asked that clarifying question, Denny.
+- **Theren:** I cast tsunami.
+- **Theren:** I mean, if that's the case, I can literally either polymorph or dolphin something else, or I can come in a wall of force across.
+- **Theren:** Oh, you did say before the so I I missed I missed the part of disqualified. Actually don't have, Hayes.
+- **GM:** No. No. Like, oh, no. It's fine. You just miscalculated. Just I know. Vy and Theren crossing the finish line at nearly the same time, but by a snout, Theren and Wilbur have taken this one with Jeff a very close third. And Nimbus trailing in half dismounted from his mount crying and sobbing as the thing he used to be amazing at, the one thing he had left in his life has been ripped away from him.
+- **Theren:** I'm just saying, how are these commoners surviving? Fishes six fishes of gold. A copper is like a dollar.
+- **Theren:** It's a it's a three gallon of fish. It's a little piece.
+- **Theren:** Is a weird way to measure fish. Hey. Doesn't matter.
+- **Theren:** What is on green?
+- **Theren:** I will promote myself having a performance just before sundown. Over with wherever, like, a relatively open area of the market.
+- **Theren:** Okay. I would like to know. Theren is wearing one of his perform I don't know if actually seen where before because he's usually traveling other stuff like Dungeon Dive being disintegrated. But this is, like, a teal, like, a teal silk with, like, gold trimming in line that just kind of sparkles. I probably would have set up here about. Probably before everyone starts showing up because I have to have a spell on casting 10 because I'm casting hallucinatory terrain.
+- **Theren:** This will be over the course of, like, my first. Couple songs, I'm gonna be casting as I'm playing. We're building up to.
+- **Theren:** One for each or one for all?
+- **Theren:** It's a this is a jaunty tale. This whole night is telling an epic of essentially some of my travel.
+- **Theren:** We're gonna do up. We're keeping things up. This is a pirate club. We want Jati and Rowdy.
+- **Theren:** Oh, I'd yeah. I'd start I'd start with.
+- **GM:** She got a five. She has a minus one, so that's a four. So she tries to keep along with you, and she is very entertained by it, but she's got two left feet. But she's having fun. She laughs along as you guys are dancing around. See a couple others kinda see you dancing. They're like, oh, that sounds like fun. And they kinda join in and do some dancing as they're going as Theren prepares his next set.
+- **Theren:** This point, the listener.
+- **Theren:** I said, and now we reached the daring portion of our tail. It's at this point where the hallucinatory terrain takes place, and the area turns into a snowy forest.
+- **Theren:** He'll also go over to his case instead of putting away the mandolin and pull out the veal of the.
+- **Theren:** Not really a problem. Sorry. As I start playing, it's like, tell you the story. Before. And there's gonna as I play, you know, there's gonna be illusory copies. Syllvia, the elven paladin, might. Artificer made a pure fire. Fire genasi of Paladin.
+- **Theren:** There was then there was I. Made our way. What? We were set upon by passing. At this point, I'm casting someone's iconic spirit.
+- **Theren:** They say the next part of the performance is essentially the dragon coming back and then fight it off.
+- **Theren:** Then I think for my final piece, let's leave it on a happy note. Whenever a very fun jaunty antidote is something let's do something a little more fun. I wanted to show off my talent.
+- **Theren:** The actual tail is not quite as in that one. We can't have that out.
+- **GM:** Probably for the dogs upstairs. So nothing from Jeff, Vy. Is there anything you wanna do? Theren? Whenever you would like, just in the next day.
+- **GM:** Abs absolutely. Well, I because I know, Theren, you said you might have a couple of things. While you're figuring that out, we will hop over to the new estate. We'll say it's either the night of or the morning either night before the morning of your departure, you make your way back into the city and you find Mr. Scamander. Oh, sorry. Not Scamander. That's copyright infringement. Do I have I don't think I still have that map. I don't still have that map up, so we're gonna use our imaginations. And I forget what voice I gave Newt. A thick one? Oh, pick one. I was like, oh,
+- **Theren:** If I don't have the 10. Coin. I don't have the coin for what I wanted. But I don't think the market will be back.
+- **Theren:** Like a border.
+
+## Session 12-4-25
+- **Theren:** The wet the wet dog.
+- **Theren:** What the divination wizards call foreshadowing.
+- **Theren:** It's all the divination wizards call for, shall we?
+- **Theren:** She got thrown in jail.
+- **Theren:** Out sailing. Have you heard of Davey Chuck? The only one I know.
+- **Theren:** I contribute well and wise.
+- **GM:** Oh, I see. Okay. No. Those are very different creatures. Very different creatures. Never mind. Interesting. Well, that's a very fun thing to learn today. So we got two through the storm. Theren, do you have any input through the storm or to the rocks?
+- **Theren:** Well, we're going through. I'm just gonna stay below deck.
+- **GM:** Fair enough. Alright. And we got Theren going below deck. Anyone who wants to join him for that?
+- **Theren:** So that is a real thing,
+- **Theren:** Treasure Planet has is kinda is kinda right. Depends on the size of the ship where you would actually would actually tie themselves, like, to it to going off. But on the boat I was on, it was a line that ran, like, on either side somewhere just people grab onto it. A great way for him to get.
+- **Theren:** It's really snowing.
+- **GM:** Okay. We'll do this one, as the storm has hit you. Theren, you're below decks. Right? Okay. So we are going to have some roles that are made here. Anyone using a lifeline? That is a ridiculous video. Alright. Okay. So Jeff's saying he's using a lifeline. Bulldozer and glimmer are beneath decks. Why are you above deck?
+- **GM:** 24 at nineteen. You both were able to save against that. Theren, you're buffeted around a little bit, bonk your head, and take three points of bludgeoning damage from bouncing around beneath deck. You watch though as a couple of the crew are dragged, hit by this wave, and dragged a little bit. The edge of the boat.
+- **GM:** Alright. Theren. 21. You are you catch yourself this time as you wobble a little bit, like, not this time waves. Jeff, 18. Awesome. And let's check your friend. Oh, nice. Yeah. He's able to also maintain grip there. Vy. 18 is good enough, and you've got your friend nearby you. Let's see how well he does. You watch as he is grabbed by the ocean. Hold on. Yeah. He is grabbed by the ocean, and he begins to be swept overboard. He manages to reach a little clawed handover, but he is hanging from the edge of the boat as the final wave begins to approach. You have one round. What would you like to do?
+- **GM:** Okay. Let's see. Theren. 13. That is for you. That's the number you need. So you're totally you're able to almost get rocked around a little bit, but you're able to pull it back. Jeff. Seven. Okay. You are hit by this wave and you are pushed right up to the edge of the boat. As you are slammed by it, you take. Okay. It was four d six of bludgeoning damage, and I rolled fours for everything. So that is 16 points of bludgeoning damage as you're buffeted by this wind there. Thankfully, your friend there was able to kind of maintain a grip. He comes with you a little bit, but keeps you from going overboard. Bye.
+- **Theren:** I swear if it come on come on. If it is another ghost ship, I'm gonna lose it.
+- **Theren:** If the ship a ghost though, is it?
+- **Theren:** What did you say what you say the name of that ship was?
+- **Theren:** How far away is it?
+- **Theren:** Hate to tell you this, but we're not running.
+- **Theren:** Hard. They're down the blood.
+- **Theren:** Basically, multiple characters need to take actions to existing.
+- **Theren:** Hi. You wanna take the other ballista?
+- **Theren:** Well, I the the best thing I the best things that I can do, I need to be within a 150 feet.
+- **GM:** Okay. Alright. With that being. The bolts begin to fly. Go ahead and give me those initiative numbers. I guess roll for initiative. 21. Alright. And let's see how the other ship fares. Jeff, what's your dexterity what's your dexterity score? 12. Theren, what's yours? Sixteen? Okay. So, Theren will go before Jeff. Alright. With that being said, bye. Your fishy friends have aimed. They have loaded. Unless you wanna do one of those things. Okay. It's aimed. It's loaded. Go ahead. You gain for this one, it is a plus six to hit with this particular ballista. So go ahead and give me an attack roll. 19s wardrobe plus.
+- **GM:** It's a it's a big gone. 17. Alright. That damage is taken. Very nice. Up next, Theren. Anything that you were doing or prepping? I know it's got a bit of distance. Which activity were you doing?
+- **Theren:** Hang up. I'm not in range.
+- **Theren:** Yep. I think I don't do it. Mama, she's doing.
+- **Theren:** Wait. We're within a 150 feet?
+- **Theren:** Yep. No. Sorry. Yeah. That was that was the distance I was waiting for.
+- **Theren:** How fast how many how fast has it been closing?
+- **Theren:** Where would it be next.
+- **Theren:** Okay. We'll do it now then. Spot on deck that I that is with oops. Not that guy. Thin range. We're gonna go for a six level fireball. 20 foot radius.
+- **Theren:** What's in range?
+- **Theren:** I'm actually gonna use my in that case, I'm holding my action for a six little firewall as soon as it's within. 120. At that point, I should be able to drop on, like, right.
+- **GM:** Alright. Theren, it's now within your range band. Go ahead and make oop. That's not what I meant to do. Go ahead and make your, oh, no. You don't make anything. Need to make dexterity saving throws.
+- **Theren:** They make they didn't make dexterity saving throws. This is more devised than anti personnel attack rather than ship damage. 11 d 6.
+- **Theren:** 48 Fire Dam.
+- **GM:** Alrighty. Anything else? Right. Theren, your turn once again after a devastating fireball.
+- **Theren:** Is there a shift layout basically the same as this one? Is their layout basically the same as this.
+- **Theren:** 34 fire ammo.
+- **Theren:** Let's go ahead and give a bardic inspiration to Jeff. He seems to need it.
+- **Theren:** You can you can add a d 10 to an attack role. Billy check sitting through. Just an ability. It might just be an ability.
+- **Theren:** It's whenever you fail on a d 20 test. You roll a d 20, you can use the bar.
+- **Theren:** What? What are we talking are we talking about?
+- **Theren:** I knew you were gonna ask that. I hate it.
+- **Theren:** Attempt to interrupt a creature in the process of casting a spell, a creature makes a constitution saving throw. On a failed save, the spell dissipates with alright. That's right. The spell does he has to roll a con save. That's why I said I don't roll any he gets to roll.
+- **Theren:** It does not.
+- **Theren:** The difference is the slot is meant. Is not expended either way. The action's lost lots not.
+- **Theren:** Which there is a really interesting debate online about the wording, the monster the monster man. We we'll get into that later. I'm not gonna bring it out.
+- **Theren:** I am per I am perfectly okay if you want to use the old counterspell rule. I think it I think this one is worse.
+- **Theren:** What level? So then if it's above if I'm supposed to be at what level.
+- **GM:** So it's just done. He poof, it's gone. You see a little mote of light hurling towards you, and suddenly, Theren does. He goes, and he just, poof, extinguishes. Then a little ember streaks its way and, like, lands on your shoulder, you brush it off. As the glowing eyes of this skull turn to you, Theren, he is not happy. But that's all he can do.
+- **Theren:** I have a little glare at them and point. You're in.
+- **GM:** He is going to move his way forward a little bit with Hunter's Mark attached to him. Don't know why it's not. Oh, it's because it's attached to someone else. Let's try this again. There we go. And he's gonna level a crossbow at you, Theren, and or level a couple of crossbows at you using these in place of pistols because I think pistols don't fit in this particular setting. And he's gonna unleash a volley of three bolts at you. These are disadvantaged though, because it's within his long range band. First attack is a 17. Okay. Second attack. Is a nine. So I believe only one of those hits. That is 23 points of piercing damage to you. As your quarrel finds its way into your shoulder. You rolled really well on that damage. Holy cow. That is it for him. Jeff, you are up now.
+- **Theren:** I thought I was gonna do it. It comes back to you, but it doesn't really double.
+- **GM:** Okay. The captain is bloodied. Nice. Anything else from you, Jeff? Alright. Theren, it's your go. So lightning returns to Jeff's hand.
+- **Theren:** Let's be aggressive. So I'm gonna do something. I think we've done this before, but. Essentially gonna use a standing long jump. Jump like nine feet. Only getting right out.
+- **Theren:** And I know. And he's like, you know, I had an idea, but now that I'm.
+- **Theren:** Gonna go ahead and do this now. It's like, oh, alright. Well, can I ask, like, What? It's like, I'm gonna pull I'm gonna pull out Razor's Edge and be like, what is what is your name so that I may so that I may continue your story after you're gone.
+- **Theren:** We'll workshop we'll workshop that we'll work we'll workshop that in the in the final draft.
+- **Theren:** And I'm gonna cap and I'm gonna raise, like, the sword up. I'm gonna cast fount of moonlight on myself.
+- **Theren:** Nothing happens, but Or fill a spell slot. There is 20 feet dim light, 20 bright light. I have resistance to radiant damage, and my melee attacks still an extra two d six.
+- **Theren:** And there's a if he hit if he hits me, there's something else I can do.
+- **Theren:** But that is my action. My bonus action was Misty Step, and I technically have a little bit of movement left, but I'm put where I am.
+- **Theren:** Something I could do, but the re I need a re any reaction. I kinda need to keep my nose open in case I ganged up on him.
+- **GM:** Oh, you're fine. That is it for the flame dude. Next, captain. Captain is going to make three attacks against you with his rapier, Jeff or Theren, not Jeff. Three attacks. We're in the higher CR things now. This is one of the new pirates from the monster manual. He's very fun. Alright. Three rapier attacks. That's a 12 for the first one. Okay. That is a 19 on the second attack.
+- **Theren:** I will use my very newly acquired shield.
+- **Theren:** That was my hit. You know, for as much fear, you inspired in our captain. You don't seem to be that bad.
+- **GM:** Alright. Nicely done. Yeah. Alright. Theren, your turn.
+- **Theren:** I think I'll use that advantage that I got. I'm gonna cast through Stripe. Tech captain Bart.
+- **Theren:** Well, did it did not crit, but I assume a 29 hits.
+- **Theren:** I'm gonna choose to make this deal radiant damage, but probably doesn't special. But okay. So that's an extra four d six radiant with everything I have going on.
+- **Theren:** Also was curious about that.
+- **GM:** No. Because I shifted from having a written down initiative while you guys were fighting on the ship to an initiative within an initiative tracker, and the stupid initiative tracker doesn't take into effect dexterity, and my brain's not working. So going forward, Theren will go before Jeff.
+- **Theren:** Is anybody looking to hurt.
+- **Theren:** Don't have a lot I don't have a lot of things I can do as a bonus, actually.
+- **Theren:** Pablo's actually healing word myself.
+- **GM:** Vy's version of, Bardic inspiration. It's Vy inspiration. Vy inspiration, if you will. Or the inspiration. Anyway. Very nice. Alright. I believe the next person up, because everyone else is dead, is the pirate captain. In a fit of rage, he's going to make three attacks against Theren. Gonna get you a little for down for calling me captain bad, c bad.
+- **Theren:** Work on your branding.
+- **Theren:** Yeah. It's one of the reasons why I shield is sometimes a band spell for tables because, yeah, just add five year AC and nothing else.
+- **GM:** Theren, the captain is sobbing before you.
+- **Theren:** Feel really bad about doing this, but, man, you attacked us first. Wait, hold on. You did. Right? You attacked first?
+- **Theren:** But now I feel bad.
+- **Theren:** I'll true strike.
+- **Theren:** 29 to hit again.
+- **Theren:** Plus eight thirty one in radiant.
+- **Theren:** Gonna do this in a flavorful way. I think if you'll allow it. I'm gonna do is I'm gonna I'm gonna describe I'm gonna kinda describe. I'm gonna be narrative.
+- **Theren:** Don't wanna kill him. What I am gonna do is just knock the sword out of his. You know, for a ship called the Blood Rider, that's a name that inspires. And you, sir, aren't even worth my time. Job. Stay here. Cry. The sad Sorry excuse for a pirate you are.
+- **Theren:** I'm just I'm just going to walk past.
+- **Theren:** Alright. That's a that's my charge.
+- **Theren:** Have you already have you already oh, you have any. Because you didn't use it earlier. It's once per dawn.
+- **Theren:** I'm glad you had two.
+- **Theren:** Think so. This is. Target. It was designed to Yeah.
+- **Theren:** Hold on one last thing. I'll turn back at the beep of a sorry. It's happened. Do you have any loot on this ship?
+- **Theren:** Okay. Then I'll use my other spell that I command him. I own him.
+- **Theren:** And I'll get I'll, crashing outside. Do you look here? You ever cross my path?
+- **Theren:** I guess I guess said, are you like a guardian of this or are you just. Guard these ruins or do you not know these ruins.
+- **Theren:** Nope. Never mind. Have a good day.
+- **Theren:** Come on. Let's get out of here. Jeff here's your Memphis, I'm not bringing you his head. Man, I why were you even scared of this guy?
+- **Theren:** Now that is what I was expecting.
+- **Theren:** Some are. Higher level undead are.
+- **Theren:** Ah, tchau. Mod'spere.
+
+## Session 12-18-25
+- **Theren:** Sorry I was I'm catch I'm catch up notes. Oh, I guess some quick news. I have survived my first semester of PhD school. So I'm alive. I have a lab. So now I just gotta get to the next five years.
+- **Theren:** Yes. It is.
+- **Theren:** That's what it's what I use for when, there's a large insects.
+- **Theren:** Mine's got a scope, tripod handle. It, like, it's it looks very tactical. See. Can I reach it? Can I reach it from here?
+- **Theren:** That's what this that's what the bipod's from.
+- **Theren:** This is a yeah. What's it? This is this is like a hybrid of a like, three different three or four different ones. Like, the stock in this in, like, the main chamber parts from the retaliator, the barrels from, the CS strike, CS six or whatever it was. This is from the centurion. This is from a whole different that I can't remember the name of. And this one also came with the then the hand grip came with the retaliator also.
+- **Theren:** Oh, no. It's a singer it's a singer start.
+- **Theren:** I think I, if I am able to, would like to counterspell.
+- **Theren:** Because otherwise, he'd be making a constitution saving through.
+- **GM:** And that was what we agreed on last session. Okay. And he did does only have access to that third level, so you are able to counterspell it. As he stands up there, wings out, and commands you to grovel, Theren counterspells it, you watch as his burning eyes turn towards you. Thank you for volunteering. I will see you in a moment.
+- **Theren:** Oh, oh, yes. You are definitely much more of a captain of the Blood Rider.
+- **GM:** Theren, it's your go.
+- **Theren:** Alright. Well, I need to conf I don't know what I don't know what these purple things are.
+- **Theren:** Alright. Well, we gotta figure this out somehow, so let's give it a shot.
+- **Theren:** Right around here. Oh, let me get my point. Let me get my I think I'm centering this I'm centering this, like, right at this intersection, which I have to do my math right. I shouldn't be able to get that guy. Also be able to get him. Probably can't get that guy. Fourth level fireball centered right there. I'm curious. I have a hunch.
+- **Theren:** Okay. So, I don't know if b is actually gonna be within range of this.
+- **Theren:** So, I mean, technically, this is a yeah. I mean, it is a sphere.
+- **Theren:** Right. So I'm just gonna say hello. Okay. Immune to most of them are immune to fire. Guessing there's some type of devil then based on this guy.
+- **Theren:** Yeah. Definitely some horns, wings, not quite immune to most of the other two like immunifiers. This seems like, look, I Anyhoo. I'm not gonna take I'm not gonna take that. I'm gonna go ahead and back up. 10. And bonus action, I'm gonna throw a bardic inspiration at Jeff.
+- **GM:** Lovely. Okay. That's it for Theren. Back to the top of the round. Purple dudes. The one in front of you, Vy, is not very happy that you smacked him, so he's gonna try to return in kind. You've got two attacks coming at you. First one is a natural one. You watch as his beard tries to lunge out and grab you, but gets, like, tangled up in the, for some reason, real hair that's there, because I'm mad about it. And then decides, you know what? Let's use the weapon in my hand, and he's gonna swing his glaive at you. That is a natural 20 to hit. 11 points of slashing damage, and I need you to give me a constitution saving throw, please.
+- **Theren:** Is there is there yeah. Okay. Was gonna say with the curious if there's burning.
+- **GM:** Alright. Five points of damage taken. He is hanging on there barely. Alright. Up next, lieutenant Miles Terrell looks at you, Theren, and he extends his wings and flies right down next to you. And to check, it is 32 feet using a squared plus b squared equals c squared to get to you. And he's gonna say, You're a bard. Right? I've encountered two bards in my time. Ones who tell tales and ones who run away. Let's find out which one you are, and he is going to attack you a couple of times. I guess I can't actually do the thing I wanted to do. Oh, there we go. Yeah. We'll leave it for now. Alright. You've got two of its hellish saber attacks coming against you. That is a 26 for the first one. And an 18 for the second.
+- **Theren:** Will use my reaction to cutting words the second attack.
+- **Theren:** Well, I'm subtracting a d 10. Is that a one or a seven? That's a one so that's still gonna hit. That's unfortunate.
+- **Theren:** Okay. So I need two cons saves, both DC 10. Both succeed.
+- **Theren:** Yes. Okay. Acrobatics is. Well, actually, is athletics higher right now? Athletics is higher right now, so I'll do that. It's a 13, though.
+- **GM:** Okay. Up next then is Theren. You are being hoisted by your own petard, as it were, into the air.
+- **Theren:** Guess you'll find out I guess you'll find that I'm the former. I'm gonna cast true strike. This die. And so we're using this, and then we're also rolling these. Six plus second. Mhmm.
+- **Theren:** Der hat keine Herr.
+- **Theren:** Okay. Instead of making this concentration check, am going to use this spell's second ability. I need him to make, I believe, a constitution saving throw.
+- **Theren:** That's gonna succeed. 81918. Okay. Well, basically, the spell ends. There is a burst of light, and he will not be blinded.
+- **Theren:** I will then use a bonus action for a second level spell slot casting of healing word on myself. Amazing. Let's see. Plus six 14. Alright. I have no movement speed, so that is my turn.
+- **Theren:** My PC stopped.
+- **GM:** Anything else? Yeah. Since you won't have much time, probably. We'll see. Anything else from you? Alright. Lieutenant Maz Terrell, he's got a Theren. He looks at you, Theren. Let's have some more fun over here. Actually, at the beginning of his turn, watch Jeff as that ring of fire dissipates, closes in, and shoots back up into a ring onto his finger. So that fire is gone.
+- **Theren:** Because the point's wet.
+- **Theren:** Because those ships wet.
+- **GM:** Grab you, Theren, and say, let's have more fun. And he's gonna drag you over top of Jeff and let you go. Jeff, give me a dexterity saving throw. This should feel very reminiscent of the time that you I mean, while Theren is a very magical individual, I wouldn't consider his body falling on you from 25 feet up to be a magical effect.
+- **GM:** You're able to let me double check the. Rules there. I'm gonna say you're deftly Okay. You're deftly able to avoid the fall there or the falling, Theren. Theren, you are going to take gonna roll it here because it's easier. Four points of bludgeoning damage. Maestrel is going to sheathe his weapon and pull out two metallic cylinders and make three shots, one at each of you. This thing lights up with fire,
+- **Theren:** I'm not I'm not certain.
+- **Theren:** Against my better judgment, I'm gonna cut him with that too. Okay. Minus 10.
+- **GM:** Okay. So Theren's words, struck him a little bit. But for Jeff, you were taking Adderall's 12 points of fire damage. And he currently does not have a hand freeze, so he's not gonna be using his ring effect. That is the end of his turn then. Jeff, it's your go.
+- **GM:** Let me check. Unfortunately not. Theren, your turn.
+- **Theren:** Summon draconic theory.
+- **Theren:** I use back, I will use half my movements to stand up, half my movement mount.
+- **Theren:** Alright. Will pass this over to Kassadriq. Oh, also part of this, because he's a chromatic, he's a white dragon. I can actually choose to have a resistance of one type of damage he's resistant to, and fire is one of those. I am gonna be I am is this a fire? Mine is something I swear used to be like a template for measure.
+- **Theren:** Where are the where are the shapes?
+- **Theren:** We're gonna we're gonna concentrate we're gonna concentrate fire. First thing he's gonna do is use a breath weapon aimed up at. 10 and Ms. Parrell. Mazel needs to make a dexterity saving.
+- **Theren:** He takes seven points of cold.
+- **Theren:** And that kit from then, cataracts is gonna fly. Fly up 15 feet. Have a range of 10. And he's going to make poor end attacks against. The first one's with advantage. 21 है.
+- **Theren:** Cool. Second round attack. 19 to hit.
+- **Theren:** Okay. That's going be 13 points piercing dam.
+- **Theren:** Keeping about the same level. How fast have I know has I have I noticed he's been going? He's gone at least 30 feet. In that case. That's Patrick's turn.
+- **Theren:** Oh, I'm not high enough.
+- **Theren:** Well, Cathcitrix isn't high enough.
+- **Theren:** When we say in this case, in range and I'm not.
+- **Theren:** Should be mine.
+- **Theren:** Both of them actually end up being the same number of team. Both of them end up being six.
+- **GM:** Okay. So that is a fail. So we have Vy succeeded, Jeff, Theren, and Kasajic's fail. If you succeeded, you are taking six points of fire damage. If you failed, you're taking 12. That was really crappy rolls on those, but it is what it is.
+- **Theren:** So me, caster drips, caster six 6. Okay. Cool. And see it on my.
+- **GM:** 12 times five at sixty. Oh, no. Your ship's fine. I was like, wait a minute. If the health is low, it might break the no. Oh, but that doesn't specify. Nope. Doesn't specify, so never mind that. Alright. The bombs have detonated. They were maybe a little less, little less oomph, because they didn't have enough time to charge up, but you've made them desperate. With that being said, Theren, it is now your turn.
+- **Theren:** Alright. Am going to hold my action to cast through strike. And I am with the latest. I'll heat my bonus action. I'm at a second level feel word on myself. Okay. That will be my turn. 358. He will unleash his breath attack first again. Isturrell. Tech save.
+- **Theren:** K. Six hold.
+- **Theren:** So then make his couple of Rend attack.
+- **Theren:** So we're rolling we're rolling double data.
+- **Theren:** That's 90 piercing damage.
+- **Theren:** Is the 22 to hit?
+- **Theren:** That will be our turn completed.
+- **Theren:** Gonna give it a shot. I'm gonna use my reaction to cutting words that.
+- **Theren:** Have a third level spell slot for counterspell.
+- **Theren:** Okay. DC 17. Check, if I remember correctly.
+- **Theren:** A charisma check, not an archon check?
+- **Theren:** Hell's only an eight.
+- **GM:** It take how long does your body inspiration last, Theren? It's either an hour or ten minutes.
+- **Theren:** App I'm just app giving them out.
+- **Theren:** Was yelling at me for running. He ran.
+- **Theren:** I don't think I have a minute. I don't have a I don't have a Band Aid.
+- **Theren:** He was gonna turn it. He's gonna.
+- **Theren:** Did he come up from?
+- **Theren:** You wanna be really tight, should be, like, completely on fire because I hit fire.
+- **Theren:** I'll grab the I'll grab the logs. Least taken something of his.
+- **Theren:** Yeah. Yeah. Either of you two wanna look for anything here? Okay. As I'm walking back across the plane, last fourth level site last fourth level spell slot back at the ship, fireball.
+- **Theren:** Haven't you seen Paisley. Just walk along the bottom.
+- **Theren:** Actually, quick question on you for for for an. You and you've seen this shit before. Right?
+- **Theren:** Well, he was very unsatisfied.
+- **Theren:** Remember this, this you can always tell the tale of how this crew were the ones who sank the blood.
+- **Theren:** I'm not sure that's gonna make yeah. I'm not sure that's gonna cut the song,
+- **Theren:** I am also leaning towards long rest. I'd I would like to from a ship's point, it would make more sense to make it to the Cove at least because that's a safe harbor. Theren's line of thinking here is this seems to be the only guy that's defending. Been doing this for a thousand years. One's it doesn't seem like a quick glance. No one's gotten past. So that leaves that's leaving fear and delete belief. There shouldn't be anything nasty there because this is the nasty thing that keeps everything. We should be able to just get there and hang out, get a long rest, and then go dumpster diving. That's there that's Theren's land. That's.
+- **Theren:** He was, you know, he was mocking me for it. I'm gonna mock him the mortal life.
+
+## Session 1-8-26
+- **Theren:** About the same. Back in the lab, classes don't start.
+- **Theren:** Many things to erase. Section 11.
+- **Theren:** Are looking for under the water. Right?
+- **Theren:** As far as, like, on, like, the world map, kind of, like, Northwestern part of the Aurles, kind of the Southeast part of the.
+- **Theren:** Was there did I ever encounter anyone in my years of travel talking about some weird glass lightning bolt?
+- **Theren:** I'm very proud of History, '25. Mean, those have an above average role.
+- **Theren:** So I've heard I've heard about this lightning bolt actually. According to according to according to legend, a primordial a primordial was sealed away by another primordial.
+- **Theren:** In the land before tah.
+- **Theren:** I don't know. I I don't I actually, I don't know. Theren would have some basic knowledge. Is this like typical d and d typical d and d lore if I were to.
+- **Theren:** The legend the legend doesn't the legend does not stay. If I had a guess, since we're well, let me put a couple of things together. This is a lightning bolt, which to me sounds like something the sky primordial would. We know that here around here are the ruins of Umberly. Potentially, Umberly was sealed by a potty.
+- **Theren:** May maybe. That's Theren's hypothesis. That's my that's my hypothesis. But as far as primordial skill, big, powerful, inhabit, you know, specific elements. Some say they were here before the gods. Some say that the gods around the power level.
+- **Theren:** Well, so To there is understanding already, they tend to be very chaotic. They don't necessarily care much for our.
+- **Theren:** I don't I don't know. I've never met a no one's met a Primorik.
+- **Theren:** Have you ever tried talking to a fire not to. They but they they said anything, like, embody their element.
+- **Theren:** Look. Maybe they would. Maybe they won't.
+- **Theren:** So think it think about this way. One primordial sealed away another. If we free this one, that makes this one unhappy.
+- **Theren:** This would be fair enough.
+- **Theren:** Look. You can go you can go touch it all you want. Don't come back to me if you get electric. Sure. It's just glass.
+- **GM:** Alright. While she is doing that, Jeff Theren, anything you guys would like to do?
+- **Theren:** Actually, no. Bye. You do what you want. I'm within I'm within reach. I was gonna go for a quick.
+- **Theren:** When you put it that way,
+- **Theren:** We have we have a couple, like, fish people.
+- **Theren:** So underneath this water is allegedly a sunken ruin. Do you think you could take a quick peek for me?
+- **Theren:** Bill. Thanks, Bill. Actually, good in.
+- **Theren:** No. That's all I have for now. Thank you.
+- **Theren:** Wait. You let you let Vy go alone?
+- **GM:** Alright. As you touch down, you find, the I mean, this lightning bolt's nothing to scoff at. It probably goes up a good hundred, hundred and twenty feet into the air. But definitely, it's like, you know, not as big as the legend that Theren had, given you would lead you to believe. You see the ground itself in a large area around, the initial strike point in which sticking out of the ground, has been coated in glass with some sand that has blown in, and some various cracks as well. Touching down as well, you can see off to the distance the cove there. So, Jeff, you're heading in just to kind of investigate and get a sense of.
+- **Theren:** You guys okay over there? I saw an explosion.
+- **Theren:** Anyone tried touching it yet?
+- **Theren:** How have I so now. Glad no one's touched it yet because if it caused something to explode, I don't know how safe that is. What does this thing look like? Like, it all like, what, like, what exactly happened?
+- **Theren:** So it's a it's a it's a giant glass light.
+- **Theren:** It's like charge.
+- **Theren:** It's not like it's not like just laugh.
+- **Theren:** Hold on. You might be on deck.
+- **Theren:** Actually, I can't even believe that. Like,
+- **Theren:** Well, actually, hold on. I have a quick update on my end, because I sent Billy here down because, you know, the ruins we're looking for are, you know, underneath the water. They don't seem to be underneath the ship, but he'd find caves underneath the water that are close to where the lightning bolt is, except they are sealed off by glass.
+- **Theren:** He didn't touch the glass because that's how he kinda found out that the caves are blocked. He tried going into a they always didn't electrocute him. Oh, hey. You know I know how, like have you ever, like, tapped on a window, Billy?
+- **Theren:** You don't know what a window.
+- **Theren:** That is a very interesting question, but we'll get we'll get to that in a in a minute. Okay. Well, when you bumped into it, did it make, like, a deep wood sound, or did it make more like a sound? Did it make, like, a a deep word down, or did it make more like a.
+- **Theren:** Okay. So it's probably. Okay. He so he touched it. He was fine, but it sounds like it's pretty thick. Based on this based on the heat, the sound that he thought it made, that also is could be could be water. That lightning bolt is a. Potentially, the fact that it's still active is suggesting that this is keeping. I guess what I'm trying to say is I think this is the lock. The ruins are underwater. They might be underneath the caves, but they're blocked off, sealed. This is the lock. Now how to open this lock item.
+- **Theren:** That's a great idea.
+- **Theren:** That's great. Central. We created good to. I'll call out Syllen. Okay. Really weird. We are what I we are at what I believe are the ruins. Potentially, also the location where Umberly is trapped by a, I think, a Coddy based off, like, there's a giant lightning. Do you know anything about the primordial.
+- **Theren:** I think this lightning bolt is actually locked. I don't know if you would have any ideas of what might open it. So to discharge it?
+- **Theren:** She hasn't tried hitting. Let me know if you think of any.
+- **Theren:** Alright. Well, right when you are. Thought you were going to hit it. I mean, that's what Syllen suggested. I don't know what is.
+- **Theren:** Always we can always check out the. The actual cove, that might actually hold a that might hold a clue as to how to get in. I mean, unless I I mean, unless you have any other ideas with this thing. I mean, I'm not there, but. Don't know. I can't really tell what's on.
+- **Theren:** You know spells. Right? What what can you do? What do you like, without, like, using, like, intense resource, intense energy, what can you.
+- **Theren:** I would almost say fay. I don't know what know what it glued. It sounds fay.
+- **Theren:** Istus. Right.
+- **Theren:** I was about to say you're close you're closer in score to her than you are than me to me.
+- **Theren:** Okay. Hold on. I want you to try something. Have Glimmer near you, and I want you to start that thaumaturgy. And I want to tell me what color her frillter.
+- **Theren:** The lightning bolt was red. At your acid splash. I want you to try that one.
+- **Theren:** What about hey, Jeff. What cancer do you know?
+- **Theren:** Want you to try I want you to try Toll the Dead.
+- **Theren:** Oh, interesting. That's odd. Because those are two different schools of magic. They got the same color. Acid splash is a conjuration. Sacred Flame is in vocation. What part is the thing or is Glimmer confused?
+- **GM:** Glimmer is not confused. Theren is working with old data.
+- **Theren:** Gotcha. All my resources immediately go to the. Okay. Well, then that's my. I thought that was also Asian. Weird for okay. Okay. Well, maybe to nobody's surprised. It's giving off evocation.
+- **Theren:** Okay. So your thaumaturgy was orange, which is a transmutation. The acid splash and sacred flame are both evocation. That's what red is. While the dead is a necromancer. So the fact that lightning bolt is giving red frills means evocation, which is like which is like the school magic usually associated with, things that hurt.
+- **Theren:** Yeah. So which makes sense.
+- **Theren:** You have anything metal?
+- **Theren:** So you know how, like, some, like, larger towns have, like, these metal rods on top of stone? The whole reason they have the. Is to avoid lightning striking because metal tends to draw elect or light lightning specifically. So I'm wondering if you could use something like that. Because if you said it drained it, Mean, I guess you could touch it again and see if that helps, but it tells me that it will kill you before it dissipates.
+- **Theren:** That may last.
+- **Theren:** Jeff, what happened to the lightning?
+- **Theren:** Is there is there another robo on this boat, Jake?
+- **Theren:** There's I can also I can also fly. Actually, I can't even, like, go cut. I'll use my mandolin cast fly on myself.
+- **GM:** Okay. You cast fly and you As you're flying on over, and therein you can place your character on the map. While Theren's flying over, is there anything you guys would like to do, or are you waiting for Theren?
+- **Theren:** I want to press it ring side against this glass bolt. I'm trying to see if it makes sort of a vibration.
+- **Theren:** Now being a trained bard, Know that music words have a way of acting.
+- **Theren:** Yeah. Being a I said being a trained bard, I know that the music and words have can have impact over the week. Based on these sounds I'm getting. I get a little more insight in what this Brian.
+- **Theren:** Know that touching discharges it. Pent penthe up energy trying to escape. It needs something living to transmit it because we just tried using metal in that. Something's gotta act around it.
+- **Theren:** Is there any in the wizard world, in the evocation school? Is there, like, a direct opposite to light. Think there's five l m I think there's five or six elements.
+- **Theren:** Yes. There is.
+- **Theren:** I could I mean, I can should I have think I have been. I can try. They're just. Something about this sales. That what I have would not gonna be enough to know. This is from a primordial probably gonna be way too powerful effect.
+- **Theren:** Can try. You know what? I can try. I've gotten a little bit of a frequency from it. Let's see if I can interrupt it.
+- **Theren:** Shaking earth, gathering of clouds from heavens.
+- **GM:** And then they after the spell his spell Theren's spell has dissipated, there's no change in her normal furrow color. It's still the same kind of pink color.
+- **Theren:** Well, no, that's just spell magic because there's an idea that it's cool. I would almost think it would be conjuration or enhancement or abjuration.
+- **Theren:** Okay. I am gonna Darren wants to snoop around this area a little bit more.
+- **Theren:** This is inert now. I'm trying to see if anything around here is nothing seems to have but something must.
+- **Theren:** Looking for clues. 15.
+- **Theren:** I'm looking on the bullet. I'm looking at the ground around it. This.
+- **Theren:** Dig in a little bit,
+- **Theren:** Does it look like this is a really tall is it like a direct line from, like, this lightning bolt down? Or is there or is it like we're standing on top like a glass cavern?
+- **Theren:** So as in, like, if we broke this glass, it would fall down.
+- **Theren:** Whatever we it is probably affecting whatever is down. We need to find a way to we gotta need to either find a way to get in that cavern or go check for loot where the pirate captain was or might be able to help us adventure. You know, have a feeling if we take this route, we're just gonna go straight to.
+- **Theren:** Also pirate also. But also, Oddlwin. The code will still be here when we get back up. Right? We can go investigate it after.
+- **Theren:** I actually, I would still have fly. Well, it's either we go underwater. Find a way in, or we find a way to shadow.
+- **Theren:** What was that hat put on. Dolphin ray, dolphin derby. Didn't you put on water breathing cap? Try something else. Oh, no. You cast a spell. Right? Because I put on them to add. Know, with bard who hasn't do not have way of producing thunder.
+- **Theren:** It's either that or see if breaking this lightning bolt breaks or anything else, but I don't wanna be near this.
+- **Theren:** I don't know. It's a big thing that is now inert, and it can break.
+- **Theren:** Jeff, you have something that deals bludgeon. Right?
+- **Theren:** I'm gonna I I kinda wanna try. I have fly. I'm also still wearing the gauntlets of ogre power, I. Gonna put the mandolin back in the case, sling it over. Alright. Run. Run.
+- **Theren:** Yeah. Proficient in that. So one e one.
+- **Theren:** Natural 20 so 10.
+- **GM:** Alright. You hit, and as you smack with this natural 20, the glass shatters and gives way. Theren, you stay where you're at because you have a fly speed right now. Vy, however, falls. I needed to give me a dexterity saving throw, Vy, as a 10 foot by 10 foot section of this glass has given way.
+- **Theren:** Town will favor. Right?
+- **Theren:** We have an approval?
+- **Theren:** Oh, that actually doesn't sound too bad.
+- **Theren:** You know, I probably should you know, in hindsight, probably should've said stand back.
+- **Theren:** Don't even need to, like, carry him so much as to have a much slower descent. Okay. Both of us are come here.
+- **Theren:** Jeff, I'll be right back.
+- **Theren:** Okay. Hand back up for Jeff. Actually, hold on. How much rope.
+- **Theren:** Let's make a link. I think we should be able to make a sand or if not a snowing. Climb back up. It's essentially you dig out, like, a large, like, circular thing in the in, you remember, like, in Frozen, Christophe does this? Same thing with like, you can do the same thing like sand. It basically makes it so like, because we don't have a tree attached to, but can't set it and bury it. It won't get dragged because.
+- **Theren:** Now that you have a rope, you can just slide down, I guess. I don't need to carry.
+- **Theren:** I mean, I guess I can I can still carry you down if you want?
+- **Theren:** Sending like a seraphim.
+- **Theren:** Like normal underwater cape.
+- **Theren:** Does anyone here not have dark vision and light something? Actually, having light would be a good idea anyway. Dark vision helps see, but doesn't help see.
+- **Theren:** I not know a light did I not pick up a light cam? I don't think I did because our.
+- **Theren:** Have a I don't have torches. I have a candle.
+- **Theren:** Candle is like five feet five feet.
+- **Theren:** Oh, I do have a I do have a broom of fly.
+- **Theren:** I have to yeah. I just I have to I have to attune to it with my. Was a that was a chain twenty four tour.
+- **Theren:** Makes sense. Flight is pretty busted.
+- **Theren:** Pay for the Wave Mother.
+- **Theren:** So that sounds like certain. Religious. This is also a primordial, not. This would be a this would be this would definitely be a.
+- **Theren:** Imagine comment, read it.
+- **Theren:** I will take one of my 10 gulp gems. I will toss that.
+- **Theren:** These, like, all connector? Are these, like, separate pool?
+- **Theren:** Skeleton count is four.
+- **Theren:** Oh, a magic perfection. Let's say someone had the spell speak dead.
+- **Theren:** Need to figure out which way to go. Otherwise, I can cast legend more and find out.
+- **Theren:** That's weird because the stories I heard, they usually just pay some sort of tribute. Wonder if the shards of God's being point to where the. Haven't done that in the past. Do you have any way of talking to a skeleton?
+- **Theren:** We need to find out which way to go. Well, never been a very religious. I've never been a active.
+- **Theren:** I'll pull up at.
+- **Theren:** Gonna take that gem. Gonna, like, I'm gonna walk up to this pool. I'm gonna place it in the water. Wave mother, protect us on our journey. Guide us guide us to your shrines that we may remove the evil that rests there.
+- **Theren:** Beseeching the way of mother's aspect. Sometimes these are that important. 24.
+- **Theren:** Thank you. Wave mother attacked us.
+- **Theren:** About to go into a shrine to real end to the wave. Alright. Tally ho.
+- **Theren:** Who dragged me back there?
+- **Theren:** Stop. Who hit control z? Stop it. Oh, so whoever moved it just.
+- **Theren:** Okay, Jeff's gone.
+- **GM:** Can place your tokens on in the middle. As this panic seizes you, as you look around desperately, for some kind of entrance or some kind of pocket of air and find nothing, hopelessness begins to set in as what this isn't an entity that you can fight. And that is where our campaign ends, with our three heroes I'm just kidding. Had although it could have gone very differently. However, Theren's plea to protect you to the wave mother has reached her ears as you all find yourself the last second before you lose consciousness. Find the ability to breathe. It's a very weird feeling breathing water and very viscous compared to, well, air. As you're coming to grips with that, you see something off in the distance, a bright yellow light. And I need everybody to go ahead and give me a wisdom saving throw, please.
+- **Theren:** That's where the campaign ends.
+- **Theren:** Actually, Jeff Clarke's fellows, I believe, have.
+- **Theren:** It's so much fun, you guys. Because remember, mainly, they tax moderate disadvantage.
+- **Theren:** Is like this is this like their sig one of their signature styles and how they orient.
+
+## Session 1-26-26
+- **Theren:** Found a wet hole. We went down a wet hole, and we're in a wet hole.
+- **Theren:** You don't have to give me inspiration for that. I was just a really good.
+- **Theren:** Rules, yeah, rules is written. There's not.
+- **Theren:** There's a mean, there's there is some misconception too about electricity and, a large body of water. Just it depend it depends on the voltage. It depends on how close you are because it dissipates out pretty quick if you wanna be technical.
+- **GM:** Awesome. Theren, it's your turn.
+- **Theren:** Amazing. I am almost useless without my ability to move. So I got a couple of options. I.
+- **Theren:** Very big boy. I'm gonna send a, what's this? A mote of a light. What is this? Star a starry wisp. I'm saying a starry wisp, let's say Charlie.
+- **Theren:** Charlie doesn't owe me anything. I just have to make an attack roll. Eleventh level. So if this hits. Okay. I got I don't I don't use this modifier very often. 27 to hit.
+- **Theren:** Shouldn't be 10 radiant damage.
+- **Theren:** Awesome. Well, Charlie is currently emitting dim light and can't benefit from the invisible condition.
+- **Theren:** Alright. My next bit, I am just going to go five, ten, 15 feet this way. Nope. That's it.
+- **GM:** You have a no status condition yet. He is just swarming around you. Let's see. What do we have? Alfalfa. See how far away. Is going to also dash. And is going to surround Vy. And good old Charlie did not like that moat one bit, and he is going to move up to Theren, and he's gonna make an attack on you since he did not need to dash.
+- **Theren:** I do have all of my hit points.
+- **Theren:** It means that you are on the center of one of the edges.
+- **GM:** Six points of damage onto boil. Okay. Damage is taken. You see a couple of fish that get stunned and kinda twirl around a little bit. Alright. Theren, it is your go. You are also surrounded by Charlie now. Guess not also, but you are surrounded by Charlie.
+- **Theren:** Well, they're within melee, so I'm gonna go ahead and pull out my trusty sword. It's a razor's edge. I will cast true strike and just swing. Oh, good. Okay. Disadvantage because I am underwater.
+- **Theren:** Let's see. I'm underwater. It uses my. That was on modifier. It's that, and it's also a plus three. So that's a 15 to hit. Okay. She will take. 24 radian damage.
+- **Theren:** I will continue to back away. I'll go ahead and give a part of inspiration to Vy just in case.
+- **GM:** He is going to turn again to you. Actually, he realized it didn't work. Theren, give me a wisdom saving throw, please.
+- **Theren:** I gotta look at something interesting. Okay. Wisdom safe.
+- **Theren:** No. Actually, yes. Fae Ancestry.
+- **Theren:** Hey. Do I have the. I have that? I should have that. I'm a half elf. Well, okay. The half elfs don't exist in the new rules.
+- **Theren:** BSN. Okay. Okay. Okay. I only have a plus one that is an 18.
+- **GM:** Yeah. Alright. Theren, your turn. I might have an answer. A very big boy. Large. Cheese large.
+- **Theren:** I have a question. Would Theren know well, two quest I have two questions. This guy, like, how big is he, would you say? Like, category like, category wise, is he huge? He's large? Question two, would Theren know what a whale is?
+- **GM:** I think Theren would know what a whale is.
+- **Theren:** Cool. We're gonna kick this fish hot then. So I don't use this spell very often. I used to I've used it a few times, but a polymorph is a really fun spell. This will be really I think this will be funny because Darren can like I can go up in attack field but I think this would be way more hilarious. So I'm double checking this bell because I gotta make sure. This is from this creature stat block is from Icewind Dale. I'm gonna be turning into a sperm whale. I'm just I'm double checking to make sure there's no other restrictions with polymorph here. 10 transport criteria I see within range into a beast. The target must have seen a wasn't safe. There were shapeshift into the beast form for duration. Defeat any beast. I can choose that a challenge rate equal to or less than the targets. Which in my case, if it targets level, if it's if it doesn't have a challenge ring, they are replaced, but the target re retains its alignment personality, hit points, and dice. Target gains a number of temp HP equal to the hit points of the beast form. Target actions. The targets gear melting before. The spell state ends early if I lose the 10 pick oh, that's awesome. Okay. Oh, wow. Polymorph is, like, better than wild shape.
+- **Theren:** That so that's a reworking. Cool. Okay. So. Gargantuan.
+- **Theren:** Why I was checking. It's like, is there a size requirement on this? I don't see one. So in that case, I yeah. I'm away now.
+- **GM:** You all watch as, Theren.
+- **Theren:** Anyhoo, him. Well, this will be well, this is gonna be so late.
+- **Theren:** Okay was the ray that teen faith.
+- **Theren:** Okay. So I'm gonna, like, go 15 feet. Like, based on this, gonna, like, get, like, a little bit above the sky, and I'm gonna make my first attack with my tail as I'm coming up. Okay. This is a do I? I have a Swansbee. I have a Swansbee so it is isn't it disadvantage? Correct. Awesome. Okay. And this is not an darn. This is not an object. Okay. It makes sense.
+- **Theren:** Oh, that was okay. That's a 13 to hit.
+- **Theren:** Okay. I'll use my second cap to make a bite. The bites the okay. The bite are the eights, not the. Okay. That's a 30 to hit.
+- **Theren:** Okay. He takes. 16 piercing damage. Since he is large or smaller, he needs to make a d c 14 deck save.
+- **Theren:** We will try again. But don't no. And that I only get two attacks, but okay. Yep. That's it for me. I'm a whale.
+- **Theren:** Okay. Those all hit the whale.
+- **Theren:** All of them? So polymorph is a concentration spell. Need the individuals.
+- **Theren:** 19? Okay. So I have to so I have to beat a 10. Have to beat a 10 as a whale. Think I have to use the pretty sure I have to use the whale stats for that. Oh, wow. Well, that was a natural one. That's a four.
+- **Theren:** That didn't last very long. I was trying to swallow him. Yeah. If he failed that DexSafe, he'd been swallowed.
+- **Theren:** Rules. I have rules for it. 22 would still hit. Hacer sin web nat heads.
+- **Theren:** Valuable are my fourth level spell slots?
+- **Theren:** Else can I turn into?
+- **Theren:** Know, I'm gonna try again because I think there might be a better option than a giant than the whale. I'll polymorph myself again. Giant shark. Giant shark.
+- **Theren:** It's a size it's size huge.
+- **Theren:** That's that goes to.
+- **Theren:** Okay. Alright. Now he said he said he's in he's in the yellow? He does not have all of his hit points.
+- **Theren:** I have advantage on this attack, both of them. I'd like to think that turns into a shark. Finish him.
+- **Theren:** The screen's still.
+- **Theren:** Technically, the act technically, the sound would be carried better. To our ears, but anyway, so I'm rolling with advantage.
+- **Theren:** That's not are you kidding me? The first attack even with advantage is a 14. Okay. Well, we'll try this again. I do get that was wild if that was so low. My dice are not rolling. Okay. How about a dirty 20 to hit?
+- **Theren:** That's 30 points of piercing damage.
+- **Theren:** 30. 30. It's 3 10 plus six. I rolled a 10 and two sevens.
+- **Theren:** There's blood in the wall. Oh, we're not gonna talk about what my intelligence is. Alright. That's all that's all shark therein can do.
+- **GM:** Back and forth and back and forth and back. You can expand, like, two and a half feet of movement every time. Just be like, I'm in. I'm out. I'm in. I'm out. In. I'm out. It's like the fish are, like, swirling around. Like, I don't know what's going on. Alright. Theren. Shark theren, it's your turn.
+- **Theren:** There's some fish that I can smell.
+- **Theren:** Alright. Let's see if we can do this in one bite. Is Boyle missing Boyle's missing hit points. Right? Oh, man. Really? 12? Second okay. Second pass. Wow. I am my dice to hate my dice hate me.
+- **Theren:** Двадцать эй тэ гэ.
+- **Theren:** Actually, wait. Wait. Vyas speak with speak with animals up. Right?
+- **Theren:** So in that case, I can communicate device like ride.
+- **GM:** Everyone piles on to Theren, the gigantic shark.
+- **Theren:** Yeah. Let's go check out let's go check out whatever that glimmer was.
+- **GM:** It's a couple tears away. Quick question. Theren, what's what a school of magic is Polymore? Transmutation.
+- **Theren:** You arrange certain level you do?
+- **Theren:** Oh my. I can drop the charge.
+- **Theren:** I had to I had to drop my shirt.
+- **Theren:** Now that's that's fine. It was fun. I was a shark and a whale.
+- **Theren:** Oh, oh, killer whales in the.
+- **Theren:** Seems like something worth checking out.
+- **Theren:** Okay. Actually, the shark's intelligence was a one.
+- **Theren:** I get the cultural insensitivity award.
+- **Theren:** Yeah. I'm yeah. Theren definitely is. Also, maybe also looking at the pillars too.
+- **Theren:** These pillars are pristine. Holy cow. Think after all this time, they would've been eroded a little bit. I'll turn my attention to the brazier and just start looking around, looking for clues.
+- **Theren:** Red.
+- **Theren:** IX0.
+- **Theren:** No. That was not a beast.
+- **Theren:** Did we say did you say ab duration in there?
+- **Theren:** Blue. So conjuration is possible. Illusion is another. That should be how many did you have listed? Four? Okay. So that's two more. So then there's two other schools. Did we say necromancy? We we do have necromancy.
+- **Theren:** There's observation, conservation, transportation, and divination is another. Gotta go through the I had to go through the song. Turn things into other things. Evocation.
+- **Theren:** Vacation, transmutation, abduration, conjuration, necromancy, divination. There's eight schools of magic. What's the one I'm forgetting? Enchantment.
+- **Theren:** Do I think of did I look this last time? I can't remember. Do I have to I don't actually think Theren has detect magic.
+- **Theren:** So I don't know.
+- **Theren:** Let me know when I get also, let me know when I get around to the words that Jeff hasn't pointed out yet.
+- **Theren:** Because you're the one who went and looked directly at the brazier. It's there was looking at the pillars first.
+- **Theren:** Oh, theren locks over.
+- **Theren:** On the other side. I speak. Comment your kind towards Elvish, Nomish, Scotland, Happensilvan.
+- **Theren:** Know, I forgot I forgot that you had that held by.
+- **Theren:** You know what language that is, Vy?
+- **Theren:** You probably won't. I don't think it tells you I don't think it tells you the language. Therein, let's see here, the Dustine. We're in the temple of a titan, which would probably mean that is some form of the elemental or primordial language. I'm guessing since we're underwater. Just Theren's pitbulling. Theren doesn't know. Theren doesn't speak primordial. Because Zane's played this game for a long time.
+- **Theren:** About the other doors?
+- **Theren:** Okay. It's three doors.
+- **Theren:** Star square circle is the repeating pattern on the left and right door.
+- **Theren:** Circle square star. Oh, no.
+- **Theren:** Circle face shape.
+- **Theren:** Didn't see any sim I didn't see any label, like, inscriptions on these pillars. Right?
+- **Theren:** You wanna try moving to pillar?
+- **Theren:** Anything about anything about the pedestal that the brazier's on?
+- **Theren:** 88 cold damage.
+- **Theren:** Oh, you didn't get the l's?
+- **Theren:** There are two doors that have a shield symbol, I believe. Now there's just one. Never mind. And he changed the door.
+- **Theren:** Alright. Well, let's see. Darren will put his hand to the fire.
+- **Theren:** It's not schools of magic.
+- **Theren:** Allen, can you stand in the fire for a second?
+- **Theren:** Okay. Okay. I'm calling that one sun.
+- **Theren:** No symbol appears. Interesting. Magic. Something magic. Okay. Let's try something. If I send a mote of light, like a mote of starlight into or a starry wisp into the brazier, what happens?
+- **Theren:** What is magic? Interesting. Okay. So it's so my this is interesting. Theren had a theory. Now his theory is shaking a little bit.
+- **Theren:** I want to I'm going to try to press the digitation to try and change the color of the flame.
+- **Theren:** Is transmutation if you're looking if school matters. Transmutation prestidigitation.
+- **Theren:** That's uska au thiron.
+- **Theren:** Oh, it was picking up the it was it picks up lingering magic.
+- **Theren:** I might yeah. Thought I'd give it a yeah. Might give it a shot.
+- **Theren:** I will pull out, razor's edge, and I will cast true strike through it as I put it into the razor. Met de definition spijl.
+- **Theren:** Stored is Evocation. Well, no. I've already gotten sore.
+- **Theren:** Caught accusing me of a cheater.
+- **Theren:** Square. So it's not a square. Gotcha.
+- **Theren:** Let me come take a look.
+- **GM:** Give me a perception check. Who are you? Theren.
+- **Theren:** If I have a thinking that these are potions, might I suggest Arcana?
+- **Theren:** My dice have decided they hate me.
+- **Theren:** Blow roll 14.
+- **Theren:** Okay. Cool. Yeah. They're healing potions. Why? Leave an offering if you take them.
+- **Theren:** I am not the religious one with. They don't well, not. With. But they I would feel like some sort of a treasurer is usually, I think, what they would use as tribute. I used I used a couple of gems that I had. I will tell all I will tell you all of the cantrips I have in their schools.
+- **Theren:** Okay. Alright. I have conjuration, transmutation, evocation, divination, and enchantment.
+- **Theren:** Advise a ranger who doesn't have cantrips.
+- **Theren:** New ranger rules. Thaumaturgy and acid splash.
+- **Theren:** Forget what thought measures is. I forget if it's a transmutation or. Transportation? Okay.
+- **Theren:** I have some time. I will I will enchant my words for vicious mockery and speak to the flame.
+- **Theren:** I don't know if I'm actually insulting. In Theren's mind, he's summoning the he's calling on the magic that he would use versus mockery. It's like an infusion. He's not necessarily in I don't know.
+- **Theren:** If it makes sense, he is giving the energy of the spell to the flame. He's not like if that like, that's kind the that's what Theren's going for, because he doesn't wanna insult Umbrali in her own house.
+- **Theren:** Like, two seconds.
+- **GM:** I guess it's up to Theren. How long did you wait when he started doing his casting? Okay. So, yeah, you were in the middle of ritual casting, silence. So let's get some initiative numbers here real fast.
+- **Theren:** 11.
+- **GM:** Okay. Alright. That is anything else for you, Vy? Alright. The beluga turns his attention towards you, Theren. You watch as its, star glows. I need you to give me a wisdom saving throw, please. It is not a charm effect.
+- **Theren:** Is a charm effect? Oh, fantastic. Three.
+- **Theren:** My wisdom is not a very high stat.
+- **Theren:** You are trained as if concentrating on a cell.
+- **Theren:** Enchantment usually doesn't do damage.
+- **Theren:** I'm still rebarbing him to death.
+- **GM:** Okay. It is Theren's turn now.
+- **Theren:** Okay. Quick question. Is there a symbol still over the brazier?
+- **Theren:** As an action, would like to I would like to use my action for an arcana check to try and determine if I if I if there's enough evidence here for me to think that there's a tether between the current active razor and the beluga.
+- **Theren:** My dice are really trying. 13.
+- **Theren:** Okay. Well, Wave mother, forgive me for if I have trespassed. That's Theren's turd.
+- **Theren:** So how is it five foot radius?
+- **GM:** Okay. It is the beluga whale's turn. Theren, give me another wisdom saving throw.
+- **Theren:** Yeah. It may have upset it. 17.
+- **Theren:** I am gonna pull out Razor's Edge. I am going to cast Truestrike and once again plunge it into the Brazier.
+- **Theren:** No. Divination.
+- **GM:** Just run over and yoink. It is made of stone, so it's not an actual pearl. It's just a little ball in there. We did have some information that was given, though. Anything else for you, Theren? 자.
+- **Theren:** Oh, yeah. It's okay. A clam can't move. It's fine.
+- **Theren:** Sounds like Vy.
+- **GM:** Okay. It is the clam's turn. It's going to in the very strange way clams do or this is a creature that it's gonna go five and fifteen. Up to you. And, Theren, I need you to give me a strength saving throw.
+- **Theren:** Oh, I don't like where that's going. Actually, my strength's pretty actually, my strength's high right now. Natural 20.
+- **GM:** Theren, speaking of, it is your turn.
+- **Theren:** I would like to try and grapple the clam.
+- **Theren:** Needs a contested athletics or acrobatics. I believe I think I think actually well, do I wanna use do I have to use Acrobat, or do I have to use Athletics? I forget.
+- **Theren:** Okay with using the twenty four rules.
+- **Theren:** I would like to move it into the brazier.
+- **Theren:** Okay. Theren has two theories, but there's only but I need to figure out which one it is and the best and there's either I Theren, can either that's like, okay. I have two theories,
+- **Theren:** There's there are two ways to test it, but each one would only test one of the theories. So, really, the best way I think for me to do this. Is I'm gonna do another razor. If what if what I do sets it off sets off another hostile thing, then we know it's me who's the problem. I think I might have done something out of sequence, and that's the problem. We're gonna find out. What are my what.
+- **Theren:** Starry mode into the razor. So let's start with this. I like mode. Yeah.
+- **Theren:** That's what I thought. Okay. It was it was a it was out of sequence. So we got which means we got lucky a couple times.
+- **Theren:** An illusion spell.
+- **Theren:** I don't actually know if Erinn has an illusion spell. Weird because it's usually a upload.
+- **Theren:** It does require a two minute. Okay. I don't have a two minute. Okay.
+- **Theren:** Okay. Actually, I I have a theory. The problem is this is a one this would be a one shot, and I don't know if it's the right one. Have that scroll of color spray that we never used to signal the people from. If we do it out of sequence,
+- **Theren:** What do we oh, no. No. No. No. We don't know. It's we haven't lit up star. No. We lit up sun.
+- **Theren:** It was the rest of sorry. I thought it the sun. My bad. That's why. I see. I see. Okay. Yep. So it's oh, well, in that case.
+- **Theren:** No. It's not necrotic. That one, I would think it's illusion because the shield would be abjuration.
+- **Theren:** Well, if it's star and we just need enchantment, I will once again offer this now that I think I have we have the sequence right, I will off once again offer my vicious mockery energy.
+- **Theren:** Need a divination spell.
+- **Theren:** True strike.
+- **Theren:** There are two possibilities. The face could be the face could also be conjuration.
+- **Theren:** No. Because I can test to see if it's conjuration.
+- **Theren:** I'm looking I'm just I'm looking back through the symbols here. I'm trying to place them all together. Butterfly was.
+- **Theren:** Butterfly was transportation. That makes sense. The butterfly changes. The face is necrotic. The book is divination. The sword is evocation. The shield should be abjuration. That is a typical that is a typical which leaves we don't have eight separate symbols unless we talk about I guess well the sun but the sun doesn't look like it glows.
+- **Theren:** Ow, But two with a somming, the sonnest congration. Thank you, Jeff. So I will go ahead and let you finish off with your illusion. I'm glad we figured that out.
+- **Theren:** Why is there a train in narcotic?
+- **Theren:** Let me see. I can find out what this does. Okay. I double checked. This is some there's some new rules with this.
+- **Theren:** How long with casting time is the spell?
+- **Theren:** Because I can a cool new thing about the ritual caster feet or something I picked up. There's some feet or there's some ability with it. There's what did I have? Ritual caster. Yeah. I think yeah. Because I picked up that feet. I'm all this one my feet. Okay. I will use the ability to be able to cast one of these spells from my ritual book. It's normal casting time rather than the ritual casting time. I'm using identify on this sword. So it's gonna take one minute of thorough inspection.
+- **Theren:** Let me pull up the specifics. Because. Because. Because. Where are my ritual spells? Is a first level spell. Why isn't it appearing interesting? I'll just go to manage spells then.
+- **Theren:** I okay. If the object is mat is a magic item or some other magical object, I learn its properties, how to use them, whether it requires attunement, how many charges it has, if any. I learn if there are any ongoing spells affecting it and what they are. If it was created by a spell, I learn the spell's name.
+- **Theren:** DC 15 strength or dex for that last bit?
+- **Theren:** Stretch or push 10 feet and prone.
+- **Theren:** That is a pretty wicked sword.
+
+## Session 2-5-26
+- **Theren:** What do I what do I have? Excellent question. Bye.
+- **Theren:** Now you see, if we had gone and investigated the pirate co first, We come this far already.
+- **Theren:** Do I the way have we do we know what that does?
+- **Theren:** That would probably work. Basically, the whole point is if you take it, you must leave it. Least that's my understanding of this deity. It's also could be entirely made up.
+- **Theren:** I'm not proficient, but I can use it.
+- **Theren:** Well, perfect. You don't have to you don't have to be proficient to use its abilities. Proficiency just adds your proficiency bonus to the attack role.
+- **Theren:** Anyhow, all I'm saying, it's a cool sword. I could not make the most out of it, but I'm also tempted just to take it just because it's a cool sword.
+- **Theren:** Mean, I do too, but you can rotate.
+- **Theren:** Just means you wanna get your AC bonus from the shield.
+- **Theren:** Did I not transfer all my I still haven't I've been meaning to do this for, like, weeks. I haven't done it yet.
+- **Theren:** If I take it, it's just gonna sit in my bag of holding.
+- **Theren:** Yeah. It could be. It it is one it's one of those things where it's like, even if we just don't use it, it might it could be use it could be useful later. No, I'm not.
+- **Theren:** Underwater?
+- **Theren:** Gonna come back over here. I'm gonna drop off one of my 10 gold piece gems and pick up the healing potions.
+- **Theren:** They were just normal they were just normal healing function.
+- **Theren:** Live here.
+- **Theren:** I mean, I don't understand why we would spend an hour. You're asking us to wait here for an hour so you can use a sword. Minutes. Yeah. We have.
+- **Theren:** But that that provided utility. Think Jeff is perfectly capable without this. In fact, the sword actually might make Jeff worse.
+- **Theren:** I mean, we could wait. I could I could use a short rest would help me with hit points. I just don't get anything I I just don't get anything else out of it.
+- **Theren:** Well, Vy has Vy has three health healing potions now. Yeah. I did. Yeah. Did you, yeah, did you not hear it? There just walked in, shoved him at you, said, here you go, and walked out.
+- **Theren:** I'm pretty sure I looked at them and they were healing potions. At least one of them was. I thought they were all the same color.
+- **Theren:** Is one of them is one of them actually a potion of poison?
+- **Theren:** नहीं, तीन दिन यहां हूं. Sign me out. New potato. If I remember right, I had to look back in my notes for this because I'm trying to remember because I think I had one of nomenclatures wrong.
+- **Theren:** Which one?
+- **Theren:** Mask. Oh, what okay. That's a.
+- **Theren:** Coldo zenden.
+- **Theren:** Have we figured out what the circle does? I guess that's the small black circle.
+- **Theren:** Is separate. Okay. The sun alright. Alright. The sun was that's right.
+- **Theren:** David. Pretty sure it's enchantment.
+- **Theren:** Right. Raven's paw lit up the sun as. She's a summon till it's conjuration. That that I do remember we're deducing that.
+- **Theren:** Let me let me recheck to any of my Clonduration.
+- **Theren:** Alright. Right. Right. Right. Okay. So are we ready to open the center door? Okay. I will offer up my mage hand of the fire.
+- **Theren:** Yes. May chan is a conjuration smell. No. Wait. So what what nope. Sorry. Wait. Wait a second.
+- **Theren:** I forgot I forgot to look. The star is a different color than all the other symbols here. It throw it threw me off. We would we would need to start with whatever's in the bottom left. Which is the face or skull slash mask. Not the mask, that's the face and skull. So we need a necromancy. Need a necromancy spell first.
+- **Theren:** Next, we need abjuration. Abjuration. So just to the nation, that's a vocation, transportation. Ab duration is not in my cantrip list. I do have other means, but does anyone have a cantrip for abjuration?
+- **Theren:** I have an ability. I have an ability that's aberration, and I can I can contribute the energy to that, and that doesn't use a spell slot?
+- **Theren:** Okay. I'm gonna I'm gonna go I'm gonna go ahead and reach out, and I'm gonna channel my magic initiate once per long rest use of shield and donate that energy to the flame.
+- **Theren:** Next is the sun, which is enchantment.
+- **Theren:** Star's enchantment. This is conjuration. That's right. This one's mage hand. I will yep.
+- **Theren:** Makes so much more sense now that's what that is.
+- **Theren:** Then illusion. Vy niyalı öcene.
+- **Theren:** That's a mat it's a mask. Right?
+- **Theren:** I do not have catnap as a spell.
+- **Theren:** Das ist das Iconsinare Profil von der Mapper:0. Okay. That's cool iconography.
+- **Theren:** Send me send me this map when you're done.
+- **Theren:** That is what we're here for.
+- **Theren:** This is the thing we're here for, and we're not the only people look and we're not the only people looking for it.
+- **Theren:** I don't I don't have detect magic, do I? I think I keep going through this. It's like detect magic is not because detect magic isn't a ritual spell. It is a ritual spell. I really not have to take that?
+- **Theren:** Actually, that would be great,
+- **GM:** Swims gracefully over, to Theren. Theren, her frills are going crazy right now. You see goodness. I need to pull up more documents. Sorry about that.
+- **Theren:** It is Taven. Right? Or no. Sorry. Not Taven. Tawan. This isn't Tawan. This is Glimmer. My bad. Tallinn, not Haven. Tallinn.
+- **Theren:** I think we know all of this. We know all the colors that Glimmer can turn now.
+- **GM:** And when Theren cast his conjuration spell, which was mage hand, her fins turned yellow. Or frills, not fins. Welcome. Alright. Her frills are going crazy. You do see her frills turn yellow. You also see them turn let's see. Yeah, kind of. It's like cycling through all the colors of the rainbow. You do see them turn red as well, which is odd to me, as well as green. And those are the main three that she's flickering through, plus the occasional flicker of enchantment pink as we're dealing with some magical items.
+- **Theren:** Live. What was red?
+- **Theren:** Makes sense. Just start writing I should start writing the symbols. Okay. Oh, is that what's going on? Oh, that's what's going on here. Hold on. Actually, I'm double checking. This might be an instance of. My character sheet may not be lining up with my. But I have to undo. I have tiny hut. I do not.
+- **Theren:** Sorry. No. It's because I'm like because in my because in my in my actual feats because the ritual cast of feat, like, I have a certain number of, like, ritual spells I have in my ritual book. And detect magic is in there, but it's not what I have in my card stack.
+- **Theren:** And that's because in my card stack, I have tiny HUD not detect magic.
+- **Theren:** Which makes sense?
+- **Theren:** I would need to level up to add detect magic. Anyhow, glad we got that worked out. Okay. This thing is embedded in the comp shell.
+- **Theren:** Just using my arcane trained eye, because I know this looks like a piece of godsbane because I've seen like we've seen like three or two of these three of these already. Does this cock shell also look like it's magical?
+- **Theren:** Okay. I thought that I thought that was a I thought that was low. It was high. Okay. 30. I think it's I see. It might still be. Yeah.
+- **Theren:** That doesn't give me any that doesn't give me hope. We have a magic item that's embedded in another magic item.
+- **Theren:** How did I do this? How did I do this last time? Because I know I shouldn't because we I don't think I've ever directly touched a shard of God's bane.
+- **Theren:** Last time I just, like, wrapped my cloak around, like, as a protective layer and then tried pulling. So I'm gonna try doing that, try and separate the piece from the conk.
+- **GM:** Theren, you wrap your gauntleted hand in your cloak, and you grab on to the shard of God's Bane. And as you do, there is a ferocious push of water from this conch shell that blasts all three of you backwards 15 feet.
+- **Theren:** Let's see. Cock shell, swirling warp pool, fish individual. Does this ring any bells?
+- **Theren:** Oh, okay. Well, I'll obviously be taking Arcana. 16. Was low.
+- **Theren:** Hello? Greetings.
+- **Theren:** Jeff, try saying something.
+- **Theren:** Okay. Hold on. I'm gonna try something. Third level spell slot tongues in Akwyn. I bid you greeting, dweller of the conch.
+- **Theren:** I can understand and speak. Yes.
+- **GM:** Okay. And, Vy, you would hear this as well. Jeff, you have no idea what these individuals are saying. You have no idea what Theren just said. A bit droll, but I suppose it should do after these very many years. Greetings to you as well.
+- **Theren:** Apo apo apology. Apo He I don't think he'll be able to understand this conversation.
+- **Theren:** Prevent myself from being rude, I must inquire as to what you call yourself.
+- **Theren:** Do any of those names ring a bell?
+- **Theren:** Not history.
+- **Theren:** Okay. This is not of this plane, is it? Okay. Well, well, unfortunately, I'm rolling both of those rolls were on the die with less than a 10, means that my total with history or archon, they're the same as a 19.
+- **Theren:** For me, I do not mean to be rude, but I must inquire. So are you are you a jinn?
+- **Theren:** I'm sorry. This I'm speaking a language I'm not super familiar with, and I'm I understand that there are different delineations of Jin and.
+- **Theren:** Commander of the enlightened what?
+- **Theren:** J o j a n. And what sorry. This is for my notes. The very last title was.
+- **Theren:** I will introduce I guess I shall I should introduce myself as well. I am Theren DeMartin, between realms, mover of mountains, and bearer of razor's edge.
+- **Theren:** Oh, slayer right. Slayer of cast right. That's right. Slayer well, Slayer of Cassadrix. That is correct. Thank you. Thank you, Jeff, for remembering my title.
+- **Theren:** Heir to the banished prince to the to banished prince to the throne of.
+- **Theren:** We have come seeking the shard embedded. In this in the shell.
+- **Theren:** Substance. Renown.
+- **Theren:** It's more it is a fragment of a larger relic of which evil entities are pursuing and we are out here acquiring to prevent it from falling into hands that would see it used for evil.
+- **Theren:** Jeff, that is incredibly rude.
+- **Theren:** It does still leave on. That would be wild.
+- **Theren:** And invite, Theren, and Jeff. Wake up.
+- **Theren:** No. No. You're trident. Was stolen. Do you know by whom?
+- **Theren:** Is the demon's name captain oh, so shoot.
+- **Theren:** Master.
+- **Theren:** Oh, so not Maz Terrell.
+- **Theren:** That is what it is. Sorry. Infernal bloodlines.
+- **Theren:** So you said near you said nearby as in this temple or.
+- **Theren:** Oh, no. The demon snatched him.
+- **Theren:** Abel, Adderall, invincible, fleeing bastard to the genie races, commander of the enlightened Jain. Jain invites her to the grand police. What a type what a series of titles. Oh, What happened, Jacob? What happened?
+- **Theren:** It's going. There's a oh, there it goes. A lot going on right now. We've had we had, like, our clinical coordinator leave, I'm taking up some of those responsibilities currently, which is just one more thing for that I needed to do and worry about.
+- **Theren:** Yeah. It's just a lot. I mean, it's a lot. It's not it's not unmanageable. I just need to develop better management skills. It's been fun. I'm enjoying it. We'll see how I feel about this time next year because then I'll be doing pretty sorry to prepare for the comprehensive exam. You have PhD students, you have PhD candidates. Because candidates are the ones that pass their comprehensive exams.
+- **Theren:** It's essentially you propose what your dissertation is going to be about and then they ask you all the questions on the sun about it to see if you actually understand what you're doing.
+- **Theren:** Not yet because I haven't figured out what my dissertation is gonna be about.
+- **Theren:** It's good to have ideas because that helps you, like, find PIs and whatnot. But my drawback has been that the PI that I ended the lab I ended up joining. Is it in the particular region of. Or feel that I have the most knowledge of and would probably like to be doing. It's just that the circumstances of this year limited options severely.
+- **Theren:** You are back.
+- **Theren:** Yep. If we're starting to talk about the demon, the trident, and location is somewhere in this trench. If I remember if I remember correctly, that's what we were talking about.
+- **Theren:** Right.
+- **Theren:** Might actually get to use the spell. Well then, I think our mission is clear. There then we shall vanquish this demon, retrieve your trident, and then you will be back. In the meantime, there is one I might have to warn you of an individual who may come through here. There is a Nilbog, goes by the name of Oddlwin who is also hunting for this shard.
+- **Theren:** Pisser of pissants, low lowliest of lows, deceiver, trickster, merchant of wearers.
+- **Theren:** Literally a goblin mirrored. Goblin backwards.
+- **Theren:** Oddlwin's better, but Oddlwin would be his name.
+- **Theren:** Thank you very much.
+- **Theren:** Well, Jeff, I think now would be a great time to take an hour.
+- **Theren:** Are there any items in this room that you think the wave mother would assist us would allow us to use to assist us in the vanquishing of this demon for the returning of the triune?
+- **Theren:** Okay. What do I have? I still have. Regain all of my Varnish inspiration. Oh, do I not oh, it song of rest is no longer a bard feature.
+- **Theren:** I that actually. That could be that could be useful. Because he said not to get close to this individual, which means I probably wouldn't be going into melee.
+- **Theren:** Yeah. I forgot. Song of Rest is no longer a barge feature.
+- **Theren:** Makes sense. It wasn't a very widely used ability. It's like, here's an extra d six. It should have been an extra hit die, I think. That would have been cool. But how many hit die do I want to spend? I have 12 and I 12 d eight. Will go ahead and expend six.
+- **Theren:** One two three twenty four hit points back. And I get all of my bardic inspirations back, which I only spent one. Oh, nothing else comes back, though. Okay. Nothing else comes back? This AMOLED gave gives a plus one to AC and. Can once per long rush, you can set it to 18. Is that right?
+- **Theren:** What's this what's the what's the item called? Okay. Let me look it up real quick.
+- **Theren:** Making some of the hammer of storms or of warning.
+- **Theren:** You know what? You know what, Jeff? I think I will if you're okay with that. Will go ahead and tune to that.
+- **Theren:** Well, I haven't really I haven't had a big need for it. It looks this is the that's the wrong character, Syllen.
+- **Theren:** If that's the case, I'll be unattuning from the gauntlets of ogre power to attune to the.
+- **Theren:** 2017. Okay. Cool. Alright. In that case, we have rested. Are we ready? Let's go then. Let's look at the look at the it's like, look at the amulet, and let's follow it. Let's follow it to the where it goes.
+- **Theren:** Dark vision. That's the best I got. Think. Also don't believe I have. I have is a torch, but torches don't light underwater.
+- **Theren:** Might have to be attuned to this to use it like that.
+- **Theren:** I'd if I had known it was gonna be this dark, I could have attuned to the sun blade instead.
+- **Theren:** I see the whole I see a whole map that's shaded gray. A já dám si ji aything ne? Oh, it's back. I I can still see it, the map. Yeah. I see nothing.
+- **Theren:** Sorry. Sorry. A fog of war is not working.
+- **Theren:** Odd question d m. Does the champion's pendant does the for the hammer of storms, are you considered proficient with it while you're attuned to the amulet?
+- **Theren:** Okay. I can see, but I can't I can only see some things.
+- **Theren:** I only see some things.
+- **Theren:** In it isn't it isn't color, but yeah. But there's also a duck. I see a big duck. I no longer see a big duck.
+- **GM:** And link to bulldozer. Alright. Vy, what's your initiative? 9. Alright. Jeff. 17. Theren. I gotta switch up my music real quick. Right. Starting at the top of the round. Neither of none of you. You hear almost like a chittering chomping sound. You see a rush of what seems to be water, in a very shark like form that comes into view. But it has used all of its movement to get to this point. So that is all that it can do is just look mean. Until another one also comes into view. Jeff, it is your turn.
+- **Theren:** That's what I was also what I was trying to tell you.
+- **Theren:** Right. You don't right. You don't you don't get the plus two shield AC. Yes.
+- **Theren:** You can over you can override your AC.
+- **Theren:** You know, I feel like I yeah.
+- **Theren:** Okay. You know, I thought about maybe using this on Jeff, I think I'm gonna use this on you instead. I am going to expend a charge to my Kenneth mandolin to cast protection from good and evil on Vy. Remember, I am concentrating. For the next ten minutes, Vy gains protection from aberrations, celestials, elemental fey, fiends, and undead such that attack rolls from those creatures against her have disadvantage. She cannot be possessed, gain the charmed or frightened conditions from them.
+- **Theren:** So that's that. I will bonus action also give her a bardic inspiration and then shoot. I need to move so that I can see Jeff. Oh, there's just five, ten, 15. Let's go ahead and take two steps. Oh my gosh.
+- **Theren:** Okay. Well, it's my turn.
+- **Theren:** Without using a spell slot, you still have to use a bonus action. Pretty sure it would it should say it should say in your features.
+- **Theren:** Would like to remind if it is any types of categories, has disadvantage.
+- **Theren:** You've got a barric, but I don't know if that would help.
+- **Theren:** Aren't you immune to poison as a poison as a dwarf? You have resistance? Oh, you just have a vantage against it.
+- **GM:** It is going to use its multi attack ability, and it's gonna send a geyser of water at you, Theren. I need you to give me a strength saving throw with disadvantage.
+- **Theren:** A strength? I just attuned from the unattuned from the thing that saved from that.
+- **Theren:** Dang. Are you serious? Dang. He's trying to save me throw a disadvantage. Holy cow. Why is it with disadvantage?
+- **Theren:** Strength saving throws have disadvantage underwater.
+- **Theren:** Oh, that's that is so messed up. That's a, yeah, that's a two.
+- **Theren:** Reaction shield.
+- **Theren:** That'll hit. Oh, wait. Nope. I can't. I used my reaction.
+- **Theren:** That's a fail.
+- **Theren:** OAC is 22.
+- **GM:** Okay. So that's second attack misses. It is gonna go ahead and, reintroduce its water as a bonus action. So within 60 feet of it, difficult terrain. That is the end of its turn. Theren, it is your go.
+- **Theren:** No. There is actually no. There is okay.
+- **Theren:** Theren has Theren also has ways of theren has ways of not getting hit too. But, okay, well, that protection didn't last long.
+- **GM:** Oh, actually, sorry. Theren, I need you since you entered the murky water, I need you to give me a constitution saving throw.
+- **Theren:** That's a five.
+- **Theren:** How many? 13?
+- **Theren:** It's a traditional feature. Man.
+- **Theren:** Oh, it I am just I'm up next to him with not a lot with not a ton of hit points.
+- **Theren:** Is that a change from how those used to be? Theren's on the getter. I have to go I'll have to double check this but there used to be a feature of the instrument of the bards. If I cast a spell that would charm the creature, they'd have disadvantage on it. They have removed that. Oh, I mean, it was busted. They're like, because, like, there's a couple of spells that are really broken because they do implement the charm condition. Oh, boy. Dude, poison doesn't help. I'm underwater, so melee really isn't an option. Spells lot to get away, though.
+- **Theren:** A disadvantage.
+- **Theren:** I think yours I think yours I thought the Wave Mother sword negates that.
+- **Theren:** My fireball's no good because things underwater have resistance to it. Okay. How big is this how big is this area?
+- **Theren:** We're just gonna do a thing that we tried before and hopefully, maybe this time it works again.
+- **Theren:** Alright. Well, we're up close, I might as well give myself a little bit of a buffer.
+- **Theren:** I'm gonna use my last fourth level spell slot, Polymorph. On myself, giant squid.
+- **Theren:** Probably not there, but I will gladly use my movement to get to here. Size is huge.
+- **Theren:** Alright. Well, while you're while you are looking for that, First attack against him, is going to be a bite attack. The 25 hit?
+- **Theren:** He takes 33 piercing damage.
+- **Theren:** And then I will make a then I will make my yep. And now I will make a tentacle attack.
+- **Theren:** No. No. The the attacks themselves are not the attacks themselves are not magical. I am I am just a creature. He is not a he is not a meh. That'd be up for interpretation whether or I'm a magic squid, but.
+- **Theren:** The tendrils is the tendrils is also a 25 to hit. That's 13 bludgeoning. If pee is huge or smaller. Oh, I'm be I'm poisoning. Need be rolling this to disadvantage, don't I?
+- **Theren:** 15. Want me to re want me to redo the byte?
+- **Theren:** That was alright. Oh, shoot. Forgot about that.
+- **GM:** I did too. Here, I'm gonna go ahead and mark your token with poisoned, and Vy is also poisoned. Way we remember. Alright. Anything else for you, Theren?
+- **Theren:** Best nest I got.
+- **Theren:** We're underwater. No. It's because we're underwater.
+- **Theren:** If there Theren turns into Theren, he's gonna give a suggestion, but he needs to become Theren to say that.
+- **Theren:** That misses actually. Do I gain the do I gain the benefit of the amulet?
+- **Theren:** Think I still do. I'm still attuned to it. Okay. I think so.
+- **Theren:** 20 hits.
+- **Theren:** In response to taking damage.
+- **Theren:** Reaction in Cloud. A 15 foot cube centered on it on myself. It is heavily obscured for one minute. Until a strong current or similar effect disperses the ink. I also. Get to move my squid's swim speed.
+- **Theren:** So I'll give you that I'll give you that concentration save in a second to see if it's the squid who ends up there or if Theren's the one who ends up there.
+- **Theren:** I'm, I'm the I'm the squid though. I get the squid stats. Squid the squid does the squid does fail that save, but Theren will appear at the end of this movement 80 feet away.
+- **Theren:** This will be easier to do with the mouse, isn't it? Uh-huh.
+- **GM:** Yeah. Just to measure. While you're doing that, the demon is going to whip back around and use its last attack on you, Vy. Is a 26 to hit. That'll be 23 points of slashing damage. And that is the end of its turn. Now human, Theren. It's your turn.
+- **Theren:** Okay. Hold on. I need to move my token over there because I moved my I moved the squid.
+- **Theren:** Okay. I not gonna lie. I just went straight back. I was not intending to get here.
+- **GM:** Yeah. Theren, yeah. You just hear a bunch of, like, big animal sounds and, I guess, ink. I don't know. Does ink have a sound? Like. Found the thing you came here for?
+- **Theren:** I am so thankful that I did the squid. I'm really bad I feel really bad for leaving everybody, but hey, I'm gonna go I'm gonna go pick up the trite.
+- **Theren:** Amazing. Picking up an item is always a free action. Okay. So I haven't tried it. Don't know if that's gonna help us against this guy. That's what we came here for but I'm he just wanted to try it. We don't need to kill the demon. We can't really run from this guy though. Okay. Five, ten, 15 feet. Half movement though because underwater. I know it was some speed. That is my entire movement.
+- **Theren:** Getting a bonus action. Also gonna use my Fate Touch ability to Misty Step.
+- **Theren:** Might have been one of that might have been one of my best plays. Okay. So I'm just gonna teleport over there. Stop. I gotta stop clicking.
+- **Theren:** That was my bonus action. Action. Play the mandolin.
+- **Theren:** I'm going to cast cure wounds on myself, which is a third level, so it's at 68 plus six.
+- **Theren:** When you reroll hit points for hit dice, do you add your con modifier? I did forget to do that. Did forget to do that. It for each hit I rolled?
+- **Theren:** Double check that. I'm gonna roll my I'll roll my initial gonna roll my initial healing here.
+- **Theren:** Alright. Jake, what were the rules of the rules for that? Is it commodifier for each hit die? Okay. I'm sorry despite full health, so I'm gonna add the eight hit points difference that I didn't add, if that's okay. Because I started this fight with a 100, but I would have had a 108 because I used six hit die. So I would have had an additional 18 hit points, would be capped at eight because one zero eight is my max. Okay. Cool. So I'm at.
+- **Theren:** Okay. So I'm at 93 hit points instead of 85. Good to know. Okay. Action. Bonus action. Movement. Free action all used. My turn's done.
+- **Theren:** Yep. My dice hit my dice just hate me.
+- **Theren:** That was I was looking at the, yeah, I was looking at the old rules, that was very weirdly worded.
+- **Theren:** It's a 14.
+- **Theren:** Therein comes swimming back. Jeff, Ben Jeff, can you Jeff, banish it. I caught the trident. Yeah. Yeah. He's got he already did. Hi. How'd you know? I was I'm hi. I'm glad you're on the how'd you know about the plan?
+- **Theren:** That was I was I was hoping you had banishment prepared, but.
+- **Theren:** No. Banishments, I think, an instant.
+- **Theren:** Was nice. That was clutch.
+
+## Session 2-18-26
+- **Theren:** Jeff is awesome.
+- **Theren:** Well, we found Nabor, admiral of the invisible of the invincible fleet ambassador to the genie races, commander of the Enlight in djinn and advice to the grand caliphate. And then yeah. Because he was in the conch shell that the piece of Gosvim is currently embedded in. But in order to help us out he needs his trident which a demon stole. So we went down said demon and it nearly killed us. I turned into a squid, got hit, ran away and then Jeff vanished it. Yeah, I think that's pretty accurate. I think that's a good summary of what happened. Guess somebody is attuned to the wave mother's sword now. Forgot who that was.
+- **GM:** You are still poisoned. At the end of the session, both you and Theren failed your constitution saving throws, and you are now currently poisoned until long rest.
+- **Theren:** I know. I didn't see. I wasn't lucky. I saw the train and grabbed it. I was trying to get back to you guys.
+- **Theren:** Okay. Well, there and being over here, is there anything, like, else over here? Cool. I'll make it with disadvantage because I'm poisoned.
+- **Theren:** Okay. All things considering, not terrible. Not terrible. 14.
+- **Theren:** The ancient roots.
+- **Theren:** You find anything? There's nothing over here.
+- **Theren:** Nothing over there's nothing over here.
+- **Theren:** Yeah. Jeff, that doesn't even look like a duck.
+- **Theren:** Only somebody around here did.
+- **Theren:** Because the piece of the blade is stuck in the conch shell, which is, which are both magical entities that can't be separated by normal mechanical means.
+- **Theren:** Well, I think the better question is what what is our what do we want our wishes to be? Like, our wish to be. Like, that would be it's not very often you get a wish. Theren's got a couple ideas, but those are mainly selfish.
+- **Theren:** Actually, you get it at level 17.
+- **Theren:** Well, I'm a lure bard, so yes.
+- **Theren:** First wish is obviously to get the sword out of the stone or sort out the shell. That's number one.
+- **Theren:** I'm on board with that. But that should be that's wish number three. So what's wish number two?
+- **Theren:** Forever. Forever.
+- **Theren:** There are a lot of spells, eighth level or lower, that are very strong. One that comes to mind is simulacrum, which basically just makes a copy of somebody. They're like but they have like all their spell casting capability unless they change. I have to double check because they they messed with that spell a lot between the additions because it was a little busted to say the least. I'm looking. I'm pulling up my twentieth level version. I'm pulling up the twentieth level version of my character so that I can see what all spells I'd have access to, the eighth level or lower.
+- **Theren:** Let's start with the eighth level. There's clone. Well, there's a the clone spell basically means if you die, It's essentially kind of like a way of being a more it's almost a way of being immoral. The issue is that the clone takes a hundred and twenty days to grow and you can't die within the hundred and twenty days. But if that happens, it's basically immortality. If you have clone is a spell that you can cast, then you can in theory live forever. Or if you have the wish spell like that, you could just continuously use wish to clone and basically be immortal. It's one way to one potential way to so that's something that's fun. Lusory drag. Lusory drag.
+- **Theren:** That is not a permanent, but I don't think duration. No. Telepathy. No. No. No. The simulacrum only a seventh level.
+- **Theren:** Resurrection, sequester, suit. Who are the some mobiles. Oh, that's from Forgotten House of Favor. That's a weird spell. Ah, yes. Similacral. Simulacrum is showing to you. Simulacrum, you finished casting. Both the creature in a pile of ice or snow the same and the pile of twisters, which is a creature uses the ink the original creature at the same time casting 50 is a construct. It's people maximum is half as much ink can't cast this spell. Right. That's how you don't get infinite simulacrum glitches. It's friendly to you and creatures use it designate. It obeyed your commands and acts on your turn combat. It can't gain levels. It can't take short or long rests. Oh, that's how I nerfed it. Gotcha. If it takes damage, it only of resources. It points to repair if you take a long rest during which you expand components to heal it. Last until it drops to zero hit points at which point it reverts. Cast spell again, you can instantly destroy it. So you can only have, you can only have one simulacrum. So that wouldn't be that useful. There's not a lot of spells like that are permanent.
+- **Theren:** 120 feet outside.
+- **Theren:** It's one of those spells you would need to cast it for once Oh, yeah.
+- **Theren:** It's what's the point?
+- **Theren:** Yeah. For adventures where people actually do downtime between adventures, then it becomes a little bit more reasonable. I don't know how I've been part of a campaign that has ever done that, like, that time frame kind of thing.
+- **Theren:** For twenty four hours or eight hours, I forget.
+- **Theren:** Twenty four hours. Also a fun spell, but yeah. Well, we can do resistance. We can do a really expensive non magical item, and then just, you know, have stonks. I mean, that's a I mean, that's a benefit I mean, that's if we want something that's gonna, like, benefit everybody. Yeah. There is like, Theren's got a couple of personal uses for it, but that wouldn't be fair for the group.
+- **Theren:** Permanent resistance.
+- **Theren:** Why would we why would we do that? What we could do, we could have him summon that devil pirate back to us so he can actually properly kick his butt.
+- **Theren:** There's also creatures that are resistant to bludgeoning. So lot like, or, like, I guess not bludgeoning, but, like, like slashing damage just so long as it's unless it's like with a silver blade or something like that. There's some weird there's some weird, like, edge cases. But in general, if you have the ability to just take bludgeoning, nonspecific, then it's any bludgeoning.
+- **Theren:** Alternately, we could wish for all of Oddlwin's pieces of God's vein.
+- **Theren:** More specifically, all the pieces that Oddlwin collected. Because he may not necessarily be in possession of, but if he's the one who got them, like,
+- **Theren:** Sure. We could do that, but then we'd never go on these adventures and have all the fun loop.
+- **Theren:** It's two. Technically, I think it's two or three because I think Alwyn has wall Alwyn has at least one.
+- **Theren:** Uh-huh. Because there's the hilt and then five fragments. Right?
+- **Theren:** Fragments. Maybe almost three.
+- **Theren:** Oh, so Oddlwin has one. We have the hilt and two shards. Oh, really?
+- **Theren:** Oh, yeah. No.
+- **Theren:** Yeah. You're right. It's the shark from Lady Moon. We don't have the other shark. That's right. Yep. So we're working on our third piece, third of five piece. So I don't know if you have one. We could ask him just to kill Oddlwin.
+- **Theren:** Resistance is good though. Like, resistance is good if we choose the right damage resistance, which is tricky. Like, fire is usually a good one. Well, fire is fire usually a good one? Most they a lot most I think fire is one of the most resisted. I can't remember if it's one of the most common.
+- **Theren:** Slashing would be good. The chronic would be good. I have to choose I think we have to choose a damage type. We have to see the damage.
+- **Theren:** Okay. So killing all the win is a no go. Oh, let's see.
+- **Theren:** We unmake him. What if we just put him in, like, perpetual pain and torture for all eternity?
+- **Theren:** I cast rock in your shoe.
+- **Theren:** Could wish for infinite genies.
+- **Theren:** Instead of wishing for more wishes, which is illegal, you wish for you just wish for more genies. Well, I feel like that one would go wrong very quickly. Oh. Yeah. We could we could add stipulations. We could have a very specific wish.
+- **Theren:** So I'm hearing steal. So the two candidates are get resistance to some sort of damage or yoink Oddlwin's peace from him slash put him in just eternal pain and misery.
+- **Theren:** Perfect the perfect voice to ask my.
+- **Theren:** Can all just wish to be twentieth level.
+- **Theren:** Had a steamroll we had a steamroll everything else that comes from relevance.
+- **Theren:** Okay. So the way I.
+- **Theren:** That would be I wonder if there's a way we can loop that in along with, like, say, like, perpetual sand in his pants or something like that. That would be funny. Is there a way we could get his piece. And or is that two issues? How do we make it so he always has a wrapping issue.
+- **Theren:** I think rocking the shoe would be better. Like a sharp rock, not like a like a smooth pedal. I mean like something jagged. Like it hurts. I don't want poc no. No. No. Not pocket sand. Not pocket sand. That is a good idea though. We wish so we would wish to we would wait so hold on what that means is we need to find a nice sharp pointy rock and then and then say we wish to swap this rock for Oddlwin's piece of Gospel on the condition that is always an issue no matter how many times or what methods he tries to get rid of it.
+- **Theren:** Whichever shoe he is wearing. Then that forces him to go barefoot.
+- **Theren:** That would work.
+- **Theren:** Where are we gonna find a pile of shit? Well, for if if we are replacing it, then we would have to have it.
+- **Theren:** We are we are wishing to replace the shard with this pile of shit.
+- **Theren:** Oh, a bootleg's gotta be.
+- **Theren:** Yes. This is what we were all days for.
+- **Theren:** That. Now that I think I think that would be a great use of the wish. We could we have resistance to a ton of damage for all time? Sure. But we could also have this piece. And.
+- **Theren:** Guys. Remember when we made that wish to replace a pile of shit for a piece of a sword?
+- **Theren:** How did you know it was for us?
+- **Theren:** I cast I cast defecate.
+- **Theren:** Okay. I'm on board with that idea.
+- **Theren:** Okay. I'm going to start I'm going to put in this in this session talk the wording and let's edit it before we actually ask it.
+- **Theren:** Okay. That's the working draft. What do we wanna change about that?
+- **Theren:** That's not how Odalyn spelled?
+- **Theren:** Oh, that really gross.
+- **Theren:** Did I see, I don't know if Darren kept that because he found out it was a rock.
+- **Theren:** Yes, I have. That came across my feet today.
+- **Theren:** Arkadaş, göz ardı.
+- **Theren:** Okay. So what about the new updated version?
+- **Theren:** Because that shouldn't because that shouldn't be the one that we have because we're because he because that's not the one he was in the most recent possession of.
+- **Theren:** Oh, that's right. Oh, we could just I mean, we just do that. Well, to replace with the piece of God's vein that was that used to reside in the temple of the eternal one.
+- **Theren:** Do we wanna update it? Do we wanna update it to that just to try and close a loophole potentially?
+- **Theren:** Okay. I went back to my notes because I found out it was we took it from the temple on the seventh of chess. So I added that to the clause.
+- **Theren:** So it's like, There is no there is no loophole if one of these pieces was there because we did not have another piece of God's vein at the time. That was the first piece of God's vein we found. That was when it was in the temple. So even if one of them you others used to reside there specifically on that day. That was the only one that was there.
+- **Theren:** Well, if it makes you feel better, I stopped keeping track of the dates because we did so much time skipping and time weird fluctuation that I stopped keeping track.
+- **Theren:** Okay. So I think that's the I think that's the wish. Unless anyone has anyone can leave another loophole. That's the wish.
+- **Theren:** It is.
+- **Theren:** Behold.
+- **Theren:** Jeff on his Jeff on his deathbed. The demon shows up. Jeff vanishes him one last time.
+- **Theren:** Our first wish is to have that shard right there and separated from that conch. Woah.
+- **Theren:** Heard that it was a rat.
+- **Theren:** Okay. Do so okay. Can am I gonna proceed, Jeff?
+- **Theren:** N able. We want them separate we want them separated without leaving this room.
+- **Theren:** Disadvantage. Okay. 16.
+- **GM:** Me see the wording here on this spell. Actually, I need to see if it's what level spell that is. Oh. Oh, okay. Even with a 16, this is not a spell that you recognize. It is of a higher level than you would be able to find. But from the casting of the spell, watch as the conch shell itself dims, as if, something has changed, within it. Neighbor walks forward and picks up the conch shell and, gestures for one of you to come forward. As you step forward, Theren, you feel your connection to the weave severed momentarily as you enter this aura that neighbor has cast. He will tip the shard towards you gesturing for you to catch it as he's gonna basically bonk the back of the shell to knock the shard towards you. He. Takes three taps, and it shakes free and slowly drifts down, to your hand. As it touches your hand, I need you. Have your Gong. Okay?
+- **Theren:** I specifically changed what I was doing because I said I because I initially went to catch your hand. I said I took up, like, I pulling out my claw.
+- **Theren:** Okay. I will, like, still, like, hold it like that. I'm gonna bag up holding and dump it.
+- **Theren:** Bulldoze. Vy, do you want Bulldozer to do his thing?
+- **GM:** Okay. It is a very you managed to get it in there, but it's a very unpleasant affair as you are underwater, which things moved a little bit more than they would be in air. So it's disgusting, and it is gonna be a great gift for your favorite little mill bog. But Vi is next to you now, Theren, with, the aftermath of some maybe not so fresh fish that bulldozer maybe nibbled on while you weren't paying attention.
+- **Theren:** Okay. Nabor, for our second wish, we wish to replace this pile of shit with the shard of god's bane that resided in the Temple Of The Eternal 1 in Petersboro on the 4999.
+- **Theren:** I will, like, tuck my arm up my sleeve, reach down, and pick it up.
+- **Theren:** And I place it in the back of all.
+- **Theren:** Let's see. What do you want this wording to be.
+- **Theren:** Don't listen to Jeff. Don't listen to my subordinate. He does not speak for us.
+- **Theren:** It is because as a as a trained bard, I know that there is a power in magic in words and therefore keeping to one is one of our utmost traditions.
+- **Theren:** Tell us how we should word this.
+- **Theren:** Wait. No. No. No. No. No. No. We crushed the we crushed the ceiling. That's right.
+- **Theren:** There was a light a glass lightning bolt above here and we crashed through it.
+- **Theren:** A chick like a big chamber and then we followed that into an air a cave that had a bunch of pools with an inscription about how to get here, sort of.
+- **Theren:** Jeff, no.
+- **Theren:** OK 。.
+- **Theren:** Naboor, we wish for you to raise this temple of Umbrli to the tide pools which led us to the abyss.
+- **Theren:** We came down to get here.
+- **Theren:** Know. That's what but that's why there's still water. We're at the level of the tide pool, which means that this chamber is underwater still.
+- **Theren:** Should have used that we should have used that wish to give us all a long rest.
+- **Theren:** I'll get it.
+- **Theren:** Everyone be ready.
+- **Theren:** You grabbed you grabbed you grabbed the yeah. There you go. That's what you did.
+- **Theren:** はい、 O p en the do or g 。 W hy s 。.
+- **Theren:** Yeah. Hi, Nimbus. Yeah. This is the Temple Of Amberley.
+- **Theren:** Wait. Do we need it wait. Wait. Wait. Wait. Do we need to have Nimbus do this?
+- **Theren:** Expecto Patrono, bud. Expecto Patrono.
+- **Theren:** How hours at the.
+- **Theren:** Alright. That's right. Yeah. It was deep.
+- **Theren:** The pike the Pirate Cove.
+- **Theren:** Well, lead on. I still got spell slots.
+- **Theren:** Is it no longer supported? We mean it's sand anchor.
+- **Theren:** I'll go look at the rope. Glorious. Alright. Investigation. 22 with a disadvantage.
+- **Theren:** What happens if we what happens if we don't give it to them?
+- **Theren:** Well, I've got a sixth level spell slot, two fifth level spell slots, and a couple of and I've got good spell slots. My health is the only thing I'm slightly concerned about but even that's okay for me. How are you all feeling?
+- **Theren:** Okay. So Vy is not looking great.
+- **Theren:** I'm I'm over half. So.
+- **Theren:** It's like we're hurt, but, like, like, half of, like, Vy I mean, Vy would get the most out of that, I think. It's only 11? Oh, you're 57 out of one thirty. That's right. 57, not one not right. Not 37.
+- **Theren:** I have a broom I'm not tuned to.
+- **Theren:** I can summon a dragon and get us out of here.
+- **Theren:** How does everyone gain 13 hit how does everyone gain 13 hit points? Oh, okay.
+- **Theren:** What type of dam what type of damage did he do? Did he mostly do fire? Monster at all from our last from our last encounter. Okay.
+- **Theren:** I've got a couple trick I have, like, two tricks up my sleeve, and one of them is a big drag and get us out of here.
+- **Theren:** Mean, I really don't wanna give up Luke. I worked hard for this loop. And there's even and there's no and there's even no guarantee that he's gonna let us come back up. Anyway. The problem we're both we're play we're poisoned though.
+- **Theren:** We could try breaking through one of the walls. Because I found I found some of that glass on the outside that was underwater. But even with that, we're not getting I don't know if we're gonna be able to get a long rest out of here. The only thing that does is potentially give us a better vantage point. Might be able to get to the ship first and then kind of pick our battle essentially. What we got. But then we have to find how to get out.
+- **Theren:** That's I said I have a dragon that could fly us up.
+- **Theren:** I can I can levitate somebody too, but I have a better use for I have a better case use for that, I think?
+- **Theren:** Hold on. What what about the new rules?
+- **Theren:** Guys, I needed to know our answer, like, a minute ago.
+- **Theren:** Well, the promise we could have started the fight on our terms and now he's ready for us. That's what that's a halt. That's what I'm saying. Because now we don't now we don't have real basically, I have to cast it and then everyone has to hop on and then we have to go, which might be a which is like a whole rounds worth of actions.
+
+## Session 3-5-26
+- **Theren:** It's always a bad option.
+- **GM:** That's fair. Theren. Nice. Alright. Let's get this thing started. So, up first in the initiative, we have Farron.
+- **Theren:** How is that how big is that hole we came through?
+- **Theren:** It's 15 feet. Is Maastro okay. Maastro is, like, standing in it.
+- **Theren:** He can he can he can fly. Right? We know he can fly.
+- **Theren:** I got I sorry. I gotta look, I gotta look up a rule question. Yeah. Look up a rule thing real quick. I can't remember if they chain I have to see what the wording is for what holding an action for a spell does and if that means I can double spell it or not, essentially.
+- **Theren:** Well, I'm just I'm a little confused on this too because if I do a whole in action to cast a spell upon condition being met, but I still wanna cast, a bonus action spell on my turret, am I allowed to do that?
+- **Theren:** This is where it's like I haven't cast a spell this turn. I think I can't remember if the rules of holding a spell technically you burn the slot. I can't remember.
+- **Theren:** I think I have a I'm trying to find the act I'm trying to find the actions in combat. There was communication.
+- **Theren:** Okay. So that so what so, basically, that means I couldn't, like, hold the spell and use bonus action healing words. Okay.
+- **Theren:** I cannot do that. I am not that gifted.
+- **Theren:** Here's what I'm gonna do. I'm whole I am readying an action to cast. Wall of force. If Maestro tries to come down the hole or attempts to cast a spell.
+- **Theren:** Right. I am centering it where the hole is. Because I believe it's a 10 foot I can't I have to look if it's a 10 foot I think it's a 10 foot radius.
+- **Theren:** It's a 10 foot radius, so it could it could block the thing is it will block it would at the very least, it will block the whole.
+- **Theren:** Both actually sparked inspiration to Vy. It's like, wow. Looks like we're cheating with violence again.
+- **Theren:** Yeah. But they do. The only thing the only other thing I will do is back up. That's the 25 feet to here.
+- **Theren:** The penta the defensive procedures.
+- **GM:** Until you have received a long rest, both Vy and Theren are in have the poison condition.
+- **Theren:** Okay. While the force activates,
+- **Theren:** Yeah. But he's caught in it.
+- **Theren:** So like so like if there's like the plane, it's centered like smack dab in the middle of it. It would be a 10 feet. Would go get in 10 feet. Boom.
+- **Theren:** That's just that's just usually how we sell it. It's technically not the rule.
+- **Theren:** Nothing can physically pass through it.
+- **Theren:** Nothing can physically pass through. Basically, yeah, nothing physically can pass through. A spell in theory could still go through it as long as it occurs at the origin of where he is because he's you can still see him. But no, I have essentially I've stopped him from taking damage. I have stopped him from damaging us. That that was the thing. That's the game I'm playing. I'm buying us time. Yep. And yep. And plug the hole.
+- **Theren:** I think if I remember right, the spiritual weapon doesn't take damage.
+- **Theren:** Virtual weapon is a sprite. It's not a weapon. It's a spell attack.
+- **Theren:** Why can I why can't why can't I see your roles? That's why.
+- **Theren:** I'm not used to I haven't I haven't I haven't been used to seeing it. Like, okay. That makes sense.
+- **GM:** Hey. It might be coming soon. As you make sure I have this. Oh, why didn't I make it? It's fine. You know, we're just gonna do that. Where is it? You do see one thing come into view right above. Where Miles Terrell is. You see an entity cloaked in chains with red fiery skin. Its eyes seem to cause an a nerving like, if you're much closer to it, you feel like you would be you'd be in trouble. But it's it has no effect on you right now, and there's literally nothing it can do except look angry. So top of the round, Theren, it's your go. I'm giving you. Slowly whittle away itself.
+- **Theren:** Alright. Cool. I did not plan much farther than that. It's a good plan. We've got them for ten we got them stuck there for ten minutes. Okay. So what actually what actual spells can I do? Okay. Well, sooner or later, this is probably gonna come up, so let's go ahead and do it now. I'll load this action healing word Vy. I think that's what I think it's two d four now if I'm not mistaken. Yeah. Okay. So Vy, you can regain 11. The points, I think? Yep. 11. Okay. For my action then. I'm gonna I am gonna it's just mockery. You know, for having to jump on us, does. It looks like the foot boots on the other foot now.
+- **Theren:** That fails. Is it I check. I don't use my cantrips very often. That's three d six because we're low we're low we're level 11. Amazing. He takes nine points of psychic damage and has disadvantage on his next attack.
+- **GM:** Anything else from you, Theren?
+- **Theren:** That's my bonus section in action. I am perfectly happy where I am. I'm not very excited about the guy that's there, but.
+- **GM:** Yep. Okay. Oh, I forgot though. It is Nimbus' turn, and Nimbus is gonna move his tentacle over towards that scary devil looking guy and is gonna attempt to make a strike. And on a 23, he's gonna hit. Alright. That is a cold damage on that individual. And anything else Nimbus can do? That's his bonus action. Any actions? Cannot. So that'll be it for Nimbus as he kinda looking around like, woah. Well, Roland, I want you what we're doing here? But we're gonna fight. Turn. He's gonna look at you, Theren, as you are just within range of this. And he watches his eyes glint, and he. Is gonna attempt to dominate person.
+- **Theren:** Third level counter spell.
+- **Theren:** I make this disadvantage, don't I?
+- **Theren:** Okay. Alright. Straight roll. This is Arcana? No. Spell it's spellcasting. It's not Arcana. It's spellcasting. Right? Natural 20 for 20 6.
+- **Theren:** He could still throw all the rings.
+- **Theren:** Oh, is Dominic a person I forget. Is Dominic a person with a charm condition? Okay. Okay. Well, it doesn't matter. I'm poisoned, but good news. I have advantage on that anyway.
+- **Theren:** The chain, demon.
+- **Theren:** How we can just do that?
+- **Theren:** Sorry. Sorry. We're playing Will It Blender.
+- **GM:** Theren, it's your go.
+- **Theren:** Okay. Well, they're truck they're they are trying to break through. That's gonna be really bad. If that happens, I'm gonna be in so much trouble.
+- **Theren:** Okay. Let's do it again then. Shit's mockery. It's like I think Vy's got a point. Captain Bubble is definitely a much more appropriate name.
+- **Theren:** 10 points of psychic.
+- **Theren:** Okay so that's 10 points of sidekick bonus actions like Vy they're trying to break through the roof over there you might have we might have company. I'm gonna hold this as long as I can but I'm gonna give you a bark inspiration.
+- **Theren:** Oh, I'm sorry your boredom is not I'm sorry. Your boredom worth more than our lives? Okay. I am very tempted to just keep retreating into the cave.
+- **Theren:** But if I wanna keep, like, pinging him oh, I guess I guess, actually, yeah, I will go 15 feet further than the cave. This is my friend has a range of 60 feet. I'm pretty sure, like, I'm right at the edge of.
+- **Theren:** Okay. I'm gonna I'm gonna retreat 15 feet further into the cave. That's my turn. Got I can hold this for another 98 rounds, guys.
+- **Theren:** You can still add it. No. You just you just roll it. And it's inspiration, you just add a d 10. It doesn't matter if it's advantage or disadvantage.
+- **Theren:** Quebrava o pau?
+- **Theren:** Was that saving oh, wait. I think he's out I think he's out of range of my cutting words. I think that's also 60 feet. It also doesn't work on saving throws. Never mind.
+- **Theren:** 15 feet in.
+- **Theren:** It does. It is not in well, at least from my interpretation in my interpretation of it, it doesn't it prevents anything from physically passing through. So I assume, like, voice, it doesn't.
+- **Theren:** Honestly, I thought you'd put more of a fight than last time. You hard buffoon.
+- **Theren:** I will say to everybody, if we start getting overrun, retreat behind me, and then I am going to move 15 feet back.
+- **Theren:** They could just fall.
+- **Theren:** I got something that would be really funny.
+- **Theren:** I think he just keep doing.
+- **Theren:** I almost I almost hate to bring this up. Jeff, is spiritual weapon a concentration spell? You only need me to.
+- **Theren:** 7 seventeen or eighteen. Yeah.
+- **GM:** Not the NPC. You watch as some more skeletons go on to the rope above fuvi. They can't go past the other dude here, but they're within different increments of it. Top of the round, Theren.
+- **Theren:** 96 rounds left. I'm sorry. I'm checking this I'm checking this out real quick. Okay. Nope. Nope. It's alphabetical. It means it should be really easy. Where are you? Jacob, Jack is no longer charmed. His allies did damage to him. Yes. I just looked it up. And I was I was trying to look to see if I needed it because I wasn't sure I wasn't I didn't think you guys saved the end of your turn, I thought there was a condition about you taking damage. For charm person. Oh, it's not?
+- **Theren:** Oh, oh, oh, shoot. Sorry, Jeff. I could have saved you, actually. Well, I could have given you the chance to reroll it with advantage. I I forgot that Counter Charm is no longer an action. It's a reaction. Because Cap Counter Charm got changed. Because it used to be like.
+- **Theren:** Yeah. Because it's like yeah. No. Okay. Sorry. It's not charm it's not charm person. Okay. That's.
+- **Theren:** It's just something this is something that just gives the charm condition. Okay.
+- **Theren:** Well, I'll walk into 15 feet. Yeah, I mean, that's still fine. He's not it's not like he's going anywhere. And I think I think I can kill him in a 100 rounds. So it's like it's like, I just want you to know, I think that coat is gonna look really good on me.
+- **Theren:** Yeah. Five days. Bonus action, second level cure wounds. Not cure. Sorry. Healing word. So it's 34. Sorry, Jeff. That's, that's only 12 points of healing.
+- **Theren:** I'll reiterate, if we need to retreat, you just need to get just need to get behind me. I'm gonna back up only 10 feet this time. That's my turn.
+- **GM:** Is 5d6 damage against him. So that's 5d6. 1014, 20 points of bludgeoning damage as he falls. He's gonna go ahead and give. It's gonna be real embarrassing, he's gonna land superhero landing on the ground. And he's going to look stare into your eyes, Jeff, and then he's going to avert them slightly towards you, Theren, as he's conjured a chain and sends it towards you. I need you to give me a dexterity saving throw, please. 19 does succeed as you are able to avoid it there. The entity will turn and look at you, Jeff. And he's gonna make two chain attacks against you. The first is a 17 to hit. The second is an 18 to hit. So both do not succeed as he tries to get you and just can't quite. But we have a very angry individual here. Top of the round or not top of the round. Sorry. Up next, you're still in view of them, Jeff. You've got a. Yeah. You're gonna have you watch as one very spiny boy. I'm gonna move this devil over a little bit, but he's still in that spot. Or sorry. Not devil. I don't know what I'm talking about. Forget what I'm saying. Entity. As this guy slides down, he's gonna stay 20 feet up. But his friend that's still up there is gonna send two fire bolts at you, Jeff. And that's 17. Both misses. Alright. We got another string of skeleton dudes coming down. 20 feet 30 feet. 40 feet and up top, but that's all they can do. Top of the round. There, and it's your turn. He's not there. He's right here. Okay.
+- **Theren:** That's not the issue. That's I was like, that's not the issue here. Because I have a way. Like I have a plan for how to contain the situation, but that relied on Jeff getting here. I said it. If I said I said if it looks bad, run.
+- **Theren:** You were down to the right and you thought it was fine? I saw the way for Davis too, but.
+- **Theren:** Here's the but here's the problem though, because the plan I have requires me dropping concentration on the bubble, which means Maestro would get a free turn. And I can't do that yet while not everyone's safe, and I don't know if everyone can get here in time.
+- **Theren:** If it's between saving our lives and killing this guy, I'm picking saving our lives. But the problem is that's not really an option right now.
+- **Theren:** That was kind of the that kind of it is kind of the plan of it. These are the hard these are the hard choices. I had something else I probably could have done earlier that might have helped. There's a couple of things I'm looking back, it's like I could have done. How is Maestro looking?
+- **Theren:** Group of group opinion here. I have a method. Like, I can either keep just doing chip damage on Lost Trail, wait for everyone to get over here, or I try and take out a large club of these guys. The issue is I am very quickly right now spell slots to do things. I'm trying to save a spell slot open for counterspell in case we really need it, but I can cast fireball and try to eliminate this group of guys over here.
+- **Theren:** À réserver.
+- **Theren:** I can get I can get I everyone can in that side on a firewall. It wouldn't touch, unfortunately, because there's a physical wall that separates it. And I can't do anything about the three of the guys that we should really be worried about. Can try and give you another I can try and give you another term for the chain demon. So those are the three so those are my three options. I can keep chipping in oh, okay. I can chip at Maestaril. I can try to like I can try to go for kill on Osturrell, but it would use my six level spell slot to do so. It's not guaranteed. Third option, I try to eliminate all the guys on the right side. Fourth, I try and take down the chain demon. Well, I try and prevent him from attacking Jeff for return.
+- **Theren:** So you're telling so if that chain demon hits you twice, you will go down. How many hit points? Did you use the first level keyword? I didn't catch the level keyword was that.
+- **Theren:** I have a feel I have a feeling he does a lot of damage.
+- **Theren:** Because 30 foot climb is a distance. It's not a width. Right? It goes out 30 feet.
+- **Theren:** Yeah. If you just draw a 30 foot cone, it would tell you how however many squares it would be to this. Yeah. Okay. Yeah. So it's 30 feet that would be up. Yep. So 15 foot. So, yeah, 15 foot high. You could you could get I mean, you could get up to 30 feet, but it'd be 50 feet. Well, okay.
+- **Theren:** Then I'm gonna go for action economy. Taking a risk. Let's do it. I'm gonna be able I will not be able to counterspell. I'd still be able to counterspell, but I really wouldn't wanna use my last 56 spell slot for it. So that would only be for life or death. But alright. Third level, fireball. Right side cluster.
+- **Theren:** DC is eighteen. I gotta get my phone real quick.
+- **Theren:** A little on the lower side. It's 28 fire.
+- **Theren:** Well, that I did, like, kinda I did kinda forget that they were being fired, but at least we got two less skeletons. So this is this is that part we're having shatter with and better.
+- **Theren:** I'm gonna give a bark inspiration to Jeff.
+- **Theren:** I'm gonna back up another fifth I'm gonna back up 15 feet.
+- **Theren:** We know we know you guys are overtaking.
+- **Theren:** Cry. Well, that's a free action.
+- **Theren:** Merhaba, teşekkür ederiz.
+- **Theren:** You have to take the attack action to engage with it?
+- **Theren:** Cutting words.
+- **GM:** He's gonna take five points of blood eating damage from being stomped on. They really don't want you getting away, and you're within range. Theren, get two firebolt attacks against you.
+- **Theren:** That is my reaction.
+- **GM:** Oh, is he still at the spell slot for it? Okay. Alright. He's gonna try it again. That's a natural 20. So it still hits, but it's not gonna be the crit. So, Theren, that is going to be. Low, well, low 13 points fire damage for that first step.
+- **Theren:** Right. Poison doesn't affect saving throws. Right? I thought it just a tackles and ability checks. I don't think it affected saving throws.
+- **Theren:** Have a very important question. How high is, like, this tunnel? The tunnel that we're standing in, where's my where's my pointer? Like, this area in here, how tall is it? It's 15 feet up. What I want it. That's what I wanted to hear. Alright. So.
+- **Theren:** Yeah. I'm gonna do because I got one more fifth level slot left. I'm using it because I am changing the wall. I can get 10 foot panels that need to be connected. So for certain, I need seven, ten, 21, two, five, eight. Okay. So alright. So I need oops. That that that that.
+- **Theren:** Ten, 20, 30. So that's six. So I have four more. So that would be two like that. And two like that. So when I cast the spell, and eventually it's caught in it, I get to choose what side of the wall they end up on. Jeff's gonna be on this side, that chain guy's gonna be on the other.
+- **Theren:** Reset the timer to a 100 rounds. Last hurrah, unfortunately, is free.
+- **Theren:** It's not enough. It's gonna ask me for smooth. It'd also be attacking through it'd also be attacking through a wall. Bonus action, I have one barbick left. Nine minutes. And I don't have enough left to kill anybody, so it's my.
+- **Theren:** Don't need to quite yet. Let's see let's see let's see how many because they can't get they can't get through that wall, and this area isn't glass. It's solid stones. They can't break through like they did before like they did the roof. Something I what I could have done, once I break it, that could have cast a long time ago and eventually held up the ceiling so they couldn't so they couldn't really break through but I didn't do that in time. But yeah, they can't they can't get through and also created this little funnel because I even wanted this wall to go through that wall.
+- **Theren:** How confident do you all feel about handling the people who are in the chamber right now?
+- **Theren:** What we need to do when that happen is to cut the other rope.
+- **Theren:** So they can't get up. Oh, disintegrated. Oh, I forgot about that. They have no way up. Oh.
+- **Theren:** Okay.
+- **Theren:** Now that might work. That'd be really funny though. That was the fire concentration though, and I don't know if I wanna risk keep dropping that just for that measly little effect. Drops concentrates then convinces his chain guy to fight everybody else. Not worth it. Okay. So the question is who do I okay. How cocky am I feeling? I need to be within 60 feet of this guy. Oh, I'm gonna share my intent, my insults to him. It's like, you know for a man with a flaming chain it doesn't really seem to do anything. Is that just you? Is this just a design flaw or is this just user error?
+- **Theren:** Oh, that was lower than I thought. Okay. Seven points of psychic damage. That's my that's my turn.
+- **Theren:** Unfortunately, I unfortunately, my words are not sharp enough to cut rope. The thing inanimate objects are generally immune to psychic damage if they don't have a brain.
+- **Theren:** Eight turns ago. This would be turn seven of it. Yeah. That's turns. Yeah. Yeah. Three turns of the scripture left and left.
+- **Theren:** Oh, no. Well, for the sake of the DM, if there is no way for them to get out, I have this wall for ten minutes. They there's nowhere they can hide in this cave that I can't have vicious mockery done. So and so, like, in Jeff Jeff will be able to tell the dead all of them. So, like, as long they're not immune to psychic or, like, for ten minutes, like, they're basic like, they're toast unless has another way to pay them out. But you.
+- **Theren:** See. Okay. Well, okay. Then we'll do this. Okay. If it's Macrae's skeleton with the least health,
+- **Theren:** Think I have to slash because I say think it says hurl.
+- **Theren:** Psychic. What?
+- **Theren:** What's the number of cups?
+- **Theren:** I could trap them in here.
+- **Theren:** Oh.
+
+## Session 3-12-26
+- **Theren:** Long rest has my highest priority.
+- **Theren:** Oh, yeah. I'm trying to think if these are five foot squares or 10 foot squares.
+- **Theren:** Okay.
+- **Theren:** Okay. So there might be one thing I might wanna do.
+- **GM:** Nimbus, the no longer wet seagull looking nude. It does bring up the question as per watch. But, Theren, you said there was something that you wanted to do.
+- **Theren:** I still I still I think I still have that spell. Like, I could set up the tiny hut that would at least give us, like, a guarantee hours of protection.
+- **Theren:** It's like if we need if we need to take watches, we can. Just the bubble. I would also press probably just in case for safety to put up the bubble.
+- **Theren:** Yes. And if an animation springs into existence around you and remains stationary in refrigeration, spell fails when you cast it or if its animation isn't big enough to fully encapsulate all creatures inside its area. Creatures and objects within the animation, when you cast a spell, can move through freely. All of the creatures and objects are barred from passing through it. Spells of third a level three or lower can't be cast through it, and the effects of such spells can't extend into it. Atmosphere inside, the emanation is comfortable and dry regardless of the weather outside until spell energy can command the interior to have dimmer or darkness. The emanation is opaque from the outside and of any color you choose, but it's transparent from the inside. Spell ends early if you leave the emanation or cast again.
+- **Theren:** We should. We really should just in case.
+- **Theren:** There thereon looks relatively fine. The only thing that's not with thereon is that he has very few cell slots. So if he ran into trouble, I have one thing to handle it. And if that fails, I'm screwed.
+- **Theren:** I can take I can take I can take the I can take the first watch. I'll I've got the most hit points, and I and my I have my six level spell slot, so I can summon a pretty big dragon if I run into something.
+- **Theren:** Oh, it wouldn't. They like, the dragon the dragon is like a last ditch effort. But funny but funny enough, since it would be a sixth level spell, it actually can pass through the hut. I can cast it outside of the hut.
+- **GM:** Okay. You can absolutely do that. They even will say there's some in the little flooded sections of the cave here that you can find some fish that are occasionally swimming around some various other. Entities, school site. Go ahead then, Theren. Since you're on our first watch there, go ahead and roll me a perception check to see how the night goes, how your shift goes.
+- **Theren:** Perception, no. I think that's a 21.
+- **Theren:** 11 is 16 for me now at 21.
+- **Theren:** Can I make an addendum to my watch? I want to I'm gonna unattune from the champion's pendant and attune to the broom of flying.
+- **Theren:** Right. Yes. There's actually there's something I wanna try with it because I'm yeah. Because I'm gonna I'm essentially gonna write a note that says, what was the name of the ship? What was the name of the boat we came in on? The salt dog. I'm gonna write a note that says, the salt dog, are you still alive? I'm going to I'm going to tie that to the broom and I'm gonna command the broom to go to the ship and then come back because it can as long as it's within a mile it can do that.
+- **Theren:** On the note, said, crew of the salt dog, are you still alive?
+- **Theren:** Okay. I opened the notes.
+- **Theren:** And I won't say no to support tense.
+- **Theren:** What kind of out of curiosity, what kind what kind of equipment are you running with?
+- **Theren:** Are you professional with long swords?
+- **Theren:** So no short sword, no long sword. Darn.
+- **Theren:** Okay. I'll ask him. I was gonna offer him my sun blade because that does bonus damage to undead. Okay. Do I wanna keep my attunement to the do I want to keep my attunement to that, or do I want the chance back? Feel like the broom might potentially be more useful. Ok. But we need to come up with a plan then. Because we know we're walking into a trap.
+- **Theren:** What did it well, now think about it this way, Jeff. If we're successful, it's good. If there's a deal to be struck, it could be good. So it's good and bad.
+- **Theren:** That would not be a term I will agree to.
+- **Theren:** It doesn't need to breathe,
+- **Theren:** There's, like, glass. Yeah. There's glass that's stopping it. Like, it's blocking it from going from us from entering it from that side.
+- **Theren:** Thought he said there was a lot of devils, a lot of undead.
+- **Theren:** Trying to think because we definitely wanna go into this prepared. We have a little bit of time.
+- **GM:** Came back to you would have seen that the room came back to him. It'd be up to Theren if you wanted to share what was on it or not.
+- **Theren:** No. I would oh, I mean, I would have had to. Otherwise, I don't think Jeff would have known about that information.
+- **Theren:** I guess the question is, I guess, I'm trying to figure out, because if we're perfect for a fight, there's a couple different ways we can attack it. And I'm basically debate whether I wanna take an hour to unattune from the broom to reattune to something else, like the pendant or, I don't know, maybe the gauntlets.
+- **Theren:** My worry is how do we come at that without being, like, spotted essentially. Because for all we know, he's for all we know, he sends that message, but he's got people waiting at the top to kill us as soon as we come out.
+- **Theren:** Well, that's what I think he is. It's like, I think he's learned that coming to us is not a good idea, so he's making us come to him.
+- **Theren:** How long do think it would be before he kills the crew?
+- **Theren:** The water why would make things very interesting.
+- **Theren:** Last for an it last for an hour. Would be very that could be interesting. Okay. I guess I need I need I need advice. Do we think that me on because, like, my theory right now for the game plan is trap him in a bubble, deal with all these mooks, and then maybe we negotiate or, honestly, we'll probably just kill him then. That's my plan. And the idea with having on a broom would then be make it a lot harder for things to get to me to break concentration.
+- **Theren:** That's that's my thought. It would mean that it would basically just be you and Nimbus, like, and Vy on the ground and I because it's like, I'll be very iffy to hang on what range I can be at to support.
+- **Theren:** Actually, Nimbus, I'm not gonna be u I am not I want these back, but I'm not gonna be using them for this engagement. I think you would benefit from them. I'll take off the gauntlets of overpower and give them to Nimbus.
+- **Theren:** We're getting all the help we can get. And if I'm not using it, you might as well. To that extent too, I'm not using the champions pending. Here you go.
+- **Theren:** Alright. So game plan. So let's talk about the game plan then.
+- **Theren:** We know there's gonna be a lot of devils and undead. So Jeff's ability to, like, turn them, I think, would be really good for handling undead. The devils are what I'm worried about worried about. They're usually the stronger guys. We've already seen one of the bone devils or spike devils, chain devils. The devil with a chain, I think. I'm guessing it's called I'm guessing it's called a chain devil.
+- **Theren:** Yes. Those were the chain those were the chain devils right now. Oh, were these the wait. Were these the spiky guys? The spike devils.
+- **Theren:** I'm gonna be honest. From what I know about devils, they're usually very appropriately named. Like, oh, is that what spikes? Is it spike devil? Is it a devil with chains? Oh, it's not. We're calling them spike devils. Unless everyone would actually know what it's called, it's a spike devil.
+- **Theren:** If there's no other one of those chain guys, I think that guy has gotta go first. We didn't get to see what they did, but actually to that extent, any form of mobility would be good, extra mobility.
+- **Theren:** I can that regard. I can summon I can summon a dragon I can fly on. Someone else could use the broom to fly, but, that would leave then two people on the ground to get overwhelmed. And I don't know that'd be a good idea.
+- **Theren:** I don't remember if you've asked, I said. I could ask Syllen.
+- **Theren:** Jeff, how does your management work?
+- **Theren:** It's a concentration spell. Okay. You have to maintain it for a minute then in order to banish them, so that wouldn't be that useful. That it wouldn't have been that it wouldn't be that useful anyway. It was just it would well, it could have been nice, though, I guess, getting something off the board for a little bit. Okay. So what do we know so what we know? Fire damage is no good against them. Have we seen have we seen any other resistances that they have?
+- **Theren:** Shoot. Do I have any other I don't have really any other good AOE spells.
+- **Theren:** Yeah. If I go the route of putting him in time out putting in time out again, I'm basically that a lot of the stuff that I can do would be heavily limited. And especially not being able to cast fireballs is really gonna hurt. So we'll figure out what we was we'll need figure out what kind of control we want, and then we have to see the situation to before we actually figure out exactly what's gonna happen, which is probably what's gonna happen anyway. But. Just we can either try and, start out, like, I almost wanna say we should start out with a bunch of AOE just to get whatever we can unless he's using the crew as hostage. That would make that would make things much more complicated.
+- **Theren:** We can do that. It's not it's not gonna cost you a spell slot. We can do it for aesthetics. Alright.
+- **Theren:** Okay. Actually, it's a good actually, it's a good thing I had tune to the broom then because we need a we need a way out, and the broom can give us a way out. Alright. Let's go back to the let's go back.
+- **Theren:** Have I not had a have I not had a cellmate this whole time?
+- **Theren:** Because we had a conversation about whether or I turned into a squid. I didn't want to do that.
+- **Theren:** That's the thing. So I I think that it's, like, it's only his diet. It's saying I just haven't had her token on the board. Sometimes I forget to put her on.
+- **Theren:** That's good. Alright. Well, we got some free rope here, I guess.
+- **Theren:** Okay. Okay. First things first, I'm gonna send a Sony up through the hole.
+- **Theren:** Een bedro.
+- **Theren:** Yes. What do like? Owl, see.
+- **Theren:** So I'm able to come back down. Like okay. He's taking our boat. He's taking our ship hostage. There's nobody on top there. So I say, let's get out while we have the chance. We know where we're going. We'll tie a couple ends of the rope together. I'll attach it to the broom, send the broom up, and then we just want it at a time to go up.
+- **Theren:** No. We're using the we're a I'm tying the rope to the broom and setting the broom up because they can just hover there.
+- **Theren:** I guess here's the question. Do we wanna go in guns blazing, or do we wanna talk first and then blow it or pick up?
+- **Theren:** Not at the moment. I'm walking. If I'm we're doing this with the aesthetic.
+- **GM:** It's considered creatures. So it's up to 10 creatures. So you've got Jeff, Theren. Oh, I would say yes, actually. I feel like he'd be he'd be quite scared of the water. I mean, he was just underwater for a while. It still makes him a little uneasy. And we'll say that he goes to, like, maybe, like, timidly take a few steps, but he seems to like this a lot better than when he was, like, having to swim under the water. Like, doggy paddling just isn't gonna get very far, but he can, you know, he can walk a whole lot. He's so good at walking. He's got four whole legs for it. But he does he does stick rather close to you so that he's a little afraid that he might fall into the water. Alright. As you round the bend to the mouth of the cove, which kinda looks like a skeleton skull opening its mouth wide, you proceed forward. Proceeding forward, you enter into Hell's Cove. You may place your tokens on the right side over here.
+- **Theren:** I hate it a little bit. This thing is perfectly fine after I blew a hole in it.
+- **Theren:** Used, like, three fireballs on it.
+- **Theren:** Like we went in stealthy.
+- **Theren:** But I want you to how useful do you think sharks would be?
+- **Theren:** Not saying they can't. I'm just I'm trying to figure out how a shark's gonna be helpful for a boat battle. Fight the bottom.
+- **Theren:** If I if you wanna find time to go find sharks, go for it. We're here right now.
+- **Theren:** Turn you into a shark.
+- **Theren:** I can turn bulldozer into a shark.
+- **Theren:** As we start climbing up the side to get to the Hellrider, so I want to take a look over and see what's going off the salt bog.
+- **Theren:** I wanna say I want to say I kicked down the door, but I I I don't okay.
+- **Theren:** Let's see. I believe we know that when devils are killed, they are sent back to the hells.
+- **Theren:** I'll kill you to come back eventually.
+- **Theren:** What would that be, Sarah? Intelligence check.
+- **Theren:** Okay. There we go. Oh, yeah. There it goes about the floodwall.
+- **GM:** 265 and. Okay. I will say that yeah. Vy, you heard blood and you're like, wait, what? And that's about as far as you get. Jeff, you do know just from your from your training as a cleric, and you would have some knowledge of the hells there, that there is some kind of war that devils are obsessed with called the blood war, but that's about as far as you get. So you know it's an ongoing conflict. Theren, you do know of this blood war, which is an ongoing war between the devils and the demons. Just a constant slaughter back and forth between them, between the two different factions, which they are different. Surprise. Surprise.
+- **Theren:** Yeah. That's what I that's what I was about to ask him. So if you are a lieutenant in the blood war, why are you here?
+- **Theren:** Is Ariel wants you here?
+- **Theren:** Well, from what I understand, you have been in this location for a very long time, which means there's which if you're just out and about here on the surface, I imagine you're here for a specific reason. I mean, this location has a temple over there, I don't think that's the reason why you're here. People would have had all the time in the world to go explore the temple.
+- **Theren:** We know that you attack ships that come in this area.
+- **Theren:** Sure Zaryl's gonna be happy about that.
+- **Theren:** Did I strike a nerve?
+- **Theren:** Ja, es ist Theren.
+- **Theren:** Well, I guess if we're gonna be civilized about this, I'll walk forward.
+- **Theren:** Bone books don't leave bruises.
+- **Theren:** वह थाईल ने.
+- **Theren:** Okay. You're totally playing me, but I am here for it. Second question, where is this book?
+- **Theren:** The house of now it just hasn't come in a fogma.
+- **Theren:** You want us to sell hold on. You want us to steal us steal this boat from, like, god.
+- **Theren:** So we have, like, god on our side. Ariel is not a god.
+- **Theren:** You're saying that even if we even if we manage this, let's say, send you back to the house, I think Zara would let you back up here.
+- **Theren:** Of course, he does.
+- **GM:** This contract will hold will bind the four of us. Into this deal. And there will be consequences, he lays it in front of them for any who break it. Feel free to look it over. I am a devil of my word and would not wish to keep information I did not absolutely need to from you. You. I know it is a terrible ordeal. So take time to discuss amongst yourselves. I will be waiting. I will be waiting. You will just kinda lean back in his chair. Yeah. He set it on the desk in front of you, Theren. Oh, do I have the contract? No. I don't have a.
+- **Theren:** What? So what's in this what are the main points we need to know about this contract.
+- **Theren:** And they're not in draconic works. I always know what you got happening. So.
+- **Theren:** I'll go ahead and use copy and some copy and languages for the day.
+- **Theren:** So let me get this straight. We have to go. To the domain of a god to retrieve an artifact of high importance that is most likely under very that's most likely very well protected. We're trying to you in exchange we get not be pursued by that we've eaten twice already.
+- **Theren:** You're a pirate. You've been looting ships for decades, if not hundreds of years. Surely, have some other and some other how should we say this? Items of extreme kyate.
+- **Theren:** Slow roll. It depends on items that you have that would be worth our time.
+- **Theren:** Somehow that's why it's called the fine print. It's not supposed to be fair.
+- **Theren:** I have that spread. I that spread. I can't remember. I always I keep asking if I have the spell prepared or not. I don't think I do.
+- **Theren:** Without asking any spells, I wanna take some time and study Ma's Terrell. Out of curiosity, is the coat that he wears magical? Does it have any sort of, like, arcane weavings to it that I natural 20 for a 31. Yeah.
+- **Theren:** From the devil's?
+- **Theren:** Niin sanoi oli käsiä. What was the wording on if we were if we return it, him and his crew will cease all hostilities. Like, we'll take no hostile actions against us, right, upon successfully.
+- **Theren:** Alright. Well, bye, Jeff. What do you want?
+- **Theren:** I believe by the letter of this contract, if we die and we don't deliver, that means we don't deliver that in each, which means we fail to use our soul to come forfeit.
+- **Theren:** Okay. Okay.
+- **Theren:** Well, sorry. We're devils. I'm very focused on words right now.
+- **Theren:** Let's see. Well, Jeff five, let's think for wards. So I understand that we're scared for souls, but let's but think about this. Right now, as it stands, we get this book, we bring it back, and we just get to walk away from this. Like, I like that's that seems fair for me. I just that we're entitled to some sort of compensation other than as I said,
+- **Theren:** I had to reply to something. So did Jeff make any leeway with whatever he was saying?
+- **Theren:** That's actually a pretty good negotiation, Jeff.
+- **Theren:** But that's only if Maestroel breaks his side. Okay.
+- **Theren:** Other like, but Jefffire, like, any other, like, rewards you want? Like, We're talk we're talking, like, magic items, favors,
+- **Theren:** So I want the loot of a thousand worlds.
+- **Theren:** That could be arranged. That could that's important to you.
+- **Theren:** A plus three shield.
+- **Theren:** I have two conditions. Upon returning the upon bringing the book to you, In return, I would like, one, your coat that you are currently wearing. Two, I want to see the three most powerful items that you have in your hoard. And upon handing the book to you, I will pick one of the items as my reward. Among those items that you have.
+- **Theren:** So that no. So note code. Upon bringing you, what was this called, the void book, you will show me your three most powerful items. I will pick one I one item one item from your possession as my reward.
+- **Theren:** You want me to type that wording, or did you type that wording? Okay. I'm going to okay. I'm going to type it.
+- **Theren:** Oh, jeez. That was a that was a nightmare.
+- **Theren:** Amend make an amendment to my wording. Before I hand over the book, you will provide permission of those three items that you have selected. When I hand the book over, I'll make my selection. Okay. I will.
+- **Theren:** I put I think I put my word in there. Let me know if that looks right from what I've said.
+- **Theren:** That's a good point, Jeff. It's time to turn nine. Tap seven. He's at 765.
+- **Theren:** Pretty good. Yeah. How much is top five? Dare you to get one of his top three.
+- **Theren:** That is such a good point. I will I will act on the vet.
+- **Theren:** Oh, that's cocked. Sorry. Sorry. Sorry. That's it's a plus 14, so 33.
+- **Theren:** That's why I said he gets to pick two of them and then and then I ran the.
+- **Theren:** Last question. How do we get there?
+- **Theren:** Okay. I see what you mean. I see what you mean.
+- **Theren:** No, that wording is very intentional.
+- **Theren:** Here's the thing, because here's so here's the well, here's the theory with that loophole, I could also select his coat. His loophole, there is this there loophole. Is this.
+- **Theren:** He could contest against my deception. Oh, man. I shouldn't have said anything. It's a it's a lot of sport team. I'm very confident with it.
+- **Theren:** Do you wanna know what your DC is? 32. I rolled it for my persuasion check, my for my arcana check, then my persuasion check, and then my deception check. It was 1918 on the die. A bola quer fechar. Chicken.
+- **Theren:** Wait a minute. There's a very there's a very specific library. We'd be going specifically to the Arcana area. We've been there before a while ago. A long time ago.
+- **Theren:** Okay. I guess that was the outline for this session. That way we don't spend time next session dialing about it. Yeah. I'm also coming out for a second to start.
+- **Theren:** Really attached to that coat.
+- **Theren:** Think he's I think he's more concerned with the fact that I'd be flaunting there and be flaunting about with it. At I'm fair. When where the code of lieutenant muster.
+
+## Session 4-30-26
+- **Theren:** Yo. Hi. So we've seen a while.
+- **Theren:** It's me. That's one.
+- **Theren:** Yes. I'm also happy with my word. I think I'm happy with I think I'm happy with his own. I also liked Jeff's edits.
+- **Theren:** The book within nine weeks.
+- **Theren:** We should test them for infernal herpes.
+- **Theren:** I'll just use my.
+- **Theren:** Does it have to be more?
+- **Theren:** Oops. I spelled my name wrong. Hold on.
+- **Theren:** Was there a better is there a better. What about Pacifico? I don't spend too long trying to find it. Oh, alright. Because, yeah, Google doesn't have very good. Don't have the best. Words got a lot more what about Quartziva? I like Quartziva. There you go.
+- **Theren:** It's Jeff's it's Jeff's blood. It's your blood. That's part that's why blood's part of the contract.
+- **Theren:** Oh, there's the book has rules.
+- **Theren:** Forget. Do we have the means to get to this place? I was I thought we talked last time about those being provided.
+- **Theren:** Right. We did talk about that. That's right.
+- **Theren:** No.
+- **Theren:** N a l c h a l? Z a h l or z a l. We'll find out. Oh, that's a weird way to spell that.
+- **Theren:** Alright. Well, in that case, I think it would be best if we take our crew and go back to our ship.
+- **Theren:** Actually, hold on. Was that nine hours? Weeks. Okay. I was pretty sure it was nine weeks. Don't teleport, aren't I?
+- **Theren:** Alright. Well,
+- **Theren:** Back to back to a boat.
+- **Theren:** Each one of them, we come back. Each one of these guys is an artifice or who infuses for a mini gun.
+- **Theren:** Before, I used, like, 250 gold pieces worth of materials for this or 450, whatever it is. It's a lot. Anything arcane that this might. Make me think about.
+- **Theren:** Have I read have I read about this?
+- **Theren:** Okay. Maybe I've heard about it. 27.
+- **Theren:** When I look at Masrell, I'd like to make an insight check to see if he's like smug confident as in this is something that he has bound or if he's hiding being on edge.
+- **Theren:** Unfortunately, this is not one of the skills that I'm super good at. That was a good role. So that's a 21 on my end. Waiting for the dice to load.
+- **Theren:** Probably high. Oh, wait. Oh, hey, now. I can't even achieve a plus 20.
+- **Theren:** My insight is a 21.
+- **Theren:** I have reason to be suspicious. Is he is he lying to me?
+- **Theren:** I'll try again. It's like there's a couple of things about this. I'm curious. I kinda I kinda believe I do kinda believe that story. I have I have two suspect I have two suspicions. Alright. Well, that was 17 on the inside. My dice are off to a hot start. Means this can go really bad releasing.
+- **Theren:** Alright. Well, Jeff, are we good to go? Yeah. We done sightseeing, burning hearts that may or may not belong to a current crew member of said ghost pirate ship.
+- **Theren:** Did. Yep. We did enter with water walking. We were being cool.
+- **Theren:** So we gotta walk quickly to still look cool. Of course not.
+- **Theren:** So we need to head towards Ariand.
+- **Theren:** Yeah. That's how we get into the Lord of Knowledge's domain. Also, we also have to refer to him as the Lord of Knowledge. Can't use his actual name.
+- **Theren:** I'm trying to fix. I don't have a means of faster travel, unfortunately.
+- **Theren:** We make it. We make it. Way down here.
+- **GM:** So you are currently way up here in the North, just Southeast of Revels End. Air End is where Theren is at on the map. So it is a good probably a good ten day journey.
+- **Theren:** In general, it would.
+- **Theren:** Because we get because we get we don't have to stop. Like, you can basically sail during the night rather than essentially.
+- **Theren:** Maelstrom market still gonna be there?
+- **Theren:** That's not what we said. But yes. Okay. Make way for Petersburg then.
+- **Theren:** Gonna get that coat.
+- **Theren:** I wouldn't I wouldn't risk anything. Insulting doesn't fall in any of those categories.
+- **Theren:** I know. I know. I am aware.
+- **Theren:** Can I get that? Can I get can I get gotta get his coat? Gonna get his coat. You don't know it yet, I'm gonna get his code.
+- **GM:** And he'll pop right down onto your hand and unanimate. Theren, you see an ornate golden owl that circles around and the lights on your shoulder.
+- **Theren:** So by master ticket, this is a one time use or am I is this like a I can use this whenever?
+- **Theren:** Bless.
+- **Theren:** It also means we can just go to Petersboro and go to Stedman and then fly to area. We don't have to take the river. That should cut off a significant amount of time flying.
+- **Theren:** Could take we could take him. We could we could take a oh, I can't remember his name.
+- **Theren:** Captain, what's his face? Cap captain waterlogged. Nimbus. Yeah. No. No. I can't take Nimbus or black. Okay. Cool.
+- **Theren:** Thank you, mom. That is awesome. Oh, do I have? Oh, just a little something that gives us a lifetime round trip between Stetvan and Aireen via airship. What's your mom's get you?
+- **Theren:** Отлично.
+- **GM:** Theren currently is the only one in the active party that has a living parent or at least that they know of.
+- **Theren:** Isn't like this ticket is this ticket magical at all, or is it mundane? Okay. Just wanna make sure so you write that on my card here so I know this is a mundane thing.
+- **Theren:** She did mention this project at some point, didn't she? And I just it's been that long that I've forgotten about it.
+- **Theren:** That's right. That's right.
+- **Theren:** Looks like we got some business computers we'll take care of then. Do we wanna go ahead and sleep on this coin now or do we wanna wait?
+- **Theren:** I was imagining everyone's heads towards middle like it's like wagon wheel spokes.
+- **Theren:** How I imagine. Something like that or more or less, man.
+- **Theren:** Okay. That okay. I see. That's what that was about. Okay.
+- **Theren:** Ok,
+- **Theren:** Let's go meet this now some.
+- **Theren:** I rolled a 17.
+- **GM:** Twelve. Okay. Well, As you drift off to sleep, Vy, you were overcome by nightmares. They, however, are not nightmares of your own. A horde of glowing eyes across a burning backscape. Landscape, background landscape, charging at you. You or yourself are gauntleted with a large sword and a shield on your hand as you cut your way through swabs of enemies. As they begin to overpower you, you watch as they carry off faceless individuals. And while you don't get a glimpse of your face, you feel like these were ones who you were close to. And you fight these creatures for hours and hours and hours and hours. Meanwhile, Jeff and Theren. I was like, I'll have you roll. We'll make we'll make the chance really low. Natural one only.
+- **GM:** Ben o zaman iyiyim. Jeff and Theren, as you drift off into sleep, you start seeing. Merchandise and shelves as slowly but surely out of the fog of sleep, you see a shop materialize. Hunched over some books, you see a horned individual with red skin muttering and waving. The deep sigh.
+- **Theren:** Don't have to keep up the customer service voice with us.
+- **Theren:** Okay. Well,
+- **Theren:** I'm dreaming of items that would protect us, protect our intentions from that of a deity within their domain. Maas Terrell has sent us.
+- **Theren:** Three will be making this journey.
+- **Theren:** Didn't some magic do anything?
+- **Theren:** If I had a goal to spend, am I would love to look through things. Unfortunately, I do not.
+- **Theren:** Your name, merchant.
+- **Theren:** Don't know why I asked. I was thinking of Vy. Did you get that ring of protection?
+- **Theren:** Yeah. Yeah. Welcome to the fun spot. If you want a time that does cool things, you gotta do it too and do it. Alright. Well, might have to check back in here in a little bit then, but, Darren will step out.
+- **Theren:** Nalsam. Nalsam.
+- **Theren:** We got these three brass amulets that also looks like probably a young child's project, but I am assuming that these are gonna be what protect us from the intent of the. Lord of knowledge. So Everyone takes one.
+- **Theren:** No. I'm aware. Yeah. No. Take whatever you want. Take it's like it doesn't matter to me. Yeah. I didn't notice you weren't there.
+- **Theren:** Are you in a particular place?
+- **Theren:** How would you like to fly on an airship?
+- **Theren:** Instead of going to take because instead of taking the whole river all the way down to Aireon, we can instead take a short trip to Stetvan, get on an airship, and then go to Aireon. And I've got a free ticket for all of us.
+- **Theren:** Ciao.
+- **Theren:** And I know low people in high places.
+- **Theren:** I probably did, but I was also in the impression I was coming back with Luke to exchange, sell, have gold to buy with. That's why I wanted to go to the Pirate Cove first to plunder it and then come back. That didn't happen. So now I still have empty pockets. Knew what oh, you won't yeah. But that's not that's not, you know, for grabs.
+- **Theren:** I can't see I can't see the map. That's mild.
+- **Theren:** Jag väl sitta med här på just bara att är 2 halvt.
+- **Theren:** No. I'd probably find a local tavern and just host up there, maybe play some tunes, just.
+- **Theren:** Not necessarily. Just being around.
+- **Theren:** Just how would you describe this figure?
+- **Theren:** No. None. So it's not a gnome. So a goblin or a no log?
+- **Theren:** Oh, does this does that sound does this sound like. The gnome. I can't remember his name.
+- **Theren:** Lolth. Yes. So well, I can't remember his name. Yeah. Okay. Well, I'll go I'll go with Bunce then.
+- **Theren:** Give the door a knock.
+- **GM:** Are you here familiar with your Come in. Come in. Come in. Door's x door's over here, but we'll there you go. As you walk in, you see Jivin's sitting on the ground surrounded by various scrolls. And he's like seems to be, like, pouring over these, writing various things. Oh, Theren, it's very good to see you. I we've had a slight bit of trouble on the way out. We had these. And don't know what else to call them, but creatures made of glass that tried to attack. They. Were able to fend most of them off, but they were very keen on capturing James. We were able to get him out, and we were able to get most of the group to Stefan. But I worry it's the work of that what was his name? The the short.
+- **Theren:** No bog in Oddlwin.
+- **Theren:** Interesting. He doesn't know. He doesn't have his anymore. Doesn't have his doesn't used to have a shard. He doesn't have it. So if he's looking, he's wasting time there. But it's the longer he's looking, thinking that it's there, guess, maybe the better. But I don't want anyone else getting attacked over it.
+- **Theren:** I forget? I always forget if this is a spell I have or not. I don't think I don't think it's on this character sheet. Hold on. Let me double check. This is under right. Because it's not in our spells. It's in your future's interest. I do. Okay. Right. Oh, right. Because that's not right. That's what's wrong. Okay. I'm gonna cast the tech magic real quick. Specifically looking for illusion.
+- **Theren:** Bygg I fröken.
+- **Theren:** In Syllen, I'm gonna say. I see through your disguise, Millbog.
+- **Theren:** Now as much as I want to say the very typical question of who is we, Oh, what's the fun? Who is we?
+- **Theren:** Think somebody has forgotten that there was another option.
+- **Theren:** I'm thinking about which spell is getting cast here. I can see out of, the broken windows. Right? Let's buy myself some time. I'm just gonna misty step out.
+- **Theren:** Okay. That's my free casting. That was my free casting. Oh, missy step gone. Alright. Well, this will be interesting. Alright. That's where I roll low. Right? Nope. This is a good day for me, guys. It's a 21 on initiative. Surging right for not picking up thunder step. I have major armor to spell? I don't have a major. Do you know? I thought I got rid of that spell a long time ago. Or did I pick it up more recently? It is possible I picked it up recently. Nope. I don't know a major. Just have it for some reason. Okay. Okay.
+- **Theren:** Is gonna hit me. That was like, what am I currently attuned to? Gotcha. Okay. Wait. Really?
+- **Theren:** 11.
+- **GM:** That is a failure. You. You become restrained as the spot on your leg where the spear stabbed you and most of the bottom of that leg begins to turn into glass. That is its turn. That's Theren.
+- **Theren:** I am not attuned. I don't think I'm attuned to anything that's gonna help me. Alright. Let me double check. I gotta double check my attunements here. Don't remember what I'm currently attuned to. I'm not attuned to the okay. I'm not attuned to the pendant. I'm attuned to the broom of flying still, apparently.
+- **Theren:** Try this again. I'm gonna try bonus action Misty Step. I burned second level spells out for that one. Ouais, ça, de la culture. Bonus action. I'm doing some messy stuff again.
+- **Theren:** Okay. Then that's a 30 foot teleport.
+- **Theren:** Right there. I'm restrained. So speed is currently zero. Check another spell. Holding weighs three pounds. Right? I believe that is a weight that someone could carry. Correct?
+- **Theren:** Istilme has a she's got a strength of three. I forget what the mod what the scaling is. She's a tiny creature. Tiny creature? Yeah. She's a tiny fae. I don't know what the scaling mod is for what she can carry, I think she can carry three pack. Maximum lift push or drag capacity is strength times 30. For tiny creatures, that's halved.
+- **Theren:** Yep. So. Vi får ungefär paus här.
+- **Theren:** That's 45 pounds is a is def would definitely be a lot. So, like, yeah, half. But, like, that would make sense to your carrier. Okay. I mean, yeah, I guess she's a yeah. Okay. So I'm gonna unhook the bag of holding from me. I would still may take it from the loot. I'm gonna cast some visibility on her.
+- **Theren:** And as part of that, I am going to command her to fly to Jeff. But she will take her full action, dash, and fly. So that is her going that should be her going a 120 feet, I think. Yeah. That's a 120 feet. She's flying that direction, which she's now she's now outside my telepathic range. But okay. Need another Kansai from me?
+- **Theren:** Oh,
+- **Theren:** Yeah. That hits.
+- **Theren:** Wait. You said you saw wait. You said it was a what hit? I will save my reaction that would hit even with shield because I don't have the amulets in my AC. Not increased by one that hits.
+- **Theren:** And I'm not currently wearing the gauntlets either that would have helped with that. That's a 6.
+- **Theren:** What you call what do you call a three foot tall pile of shit?
+- **GM:** Don't know what you call it, but I call it little Theren, and he's gonna cast Tasha's hideous laughter on you.
+- **Theren:** Okay. I I trust my ability to make that safe.
+- **Theren:** Please. It's wisdom. Alright. The roles aren't going well. Nine.
+- **Theren:** Should've counterspell it. That's a that's a save at end of each round, isn't that?
+- **Theren:** I hate to tell you this. I do get a bonus action. Incapacitated. I just don't have actions or reactions.
+- **Theren:** Good question. Did they change that? Once the computer fails prone incapacity conditions,
+- **Theren:** Yeah. Because the incapacitation does not remove your bonus action.
+- **Theren:** Oh, really? Oh, hold on. Let me look.
+- **Theren:** I'm just I'm double checking. Incapacity. Oh, they did they did add the bonus action. Okay.
+- **Theren:** Okay. Wait. Hold on a minute.
+- **Theren:** Wisdom save 16.
+- **Theren:** Six.
+- **GM:** Six is a failure. Both of your wounds begin to creep up. You get the feeling that if you don't either find a way to get rid of this, you are gonna become a glass statue. All this action. Gonna look at you. Oh, poor, theren. I know what'll cheer you up. How many tentacles does it take to make an octopus laugh? None. They can't laugh. He's gonna cast Tasha's hideous laughter on you again.
+- **Theren:** Okay. Oh, you know, I forget I have cutting words. That's unfortunate. Okay. I should've used that on that last hit. Do I chance I can't chance that again. Counterspell this one.
+- **Theren:** Okay. Where's one? I could tell.
+- **Theren:** I am prone. 19 hits. I have no reaction. Which dice am I on? This one. 21.
+- **Theren:** Yeah. 12 or high. That's a fail. Fifth yeah. That's a fail. Yep. Because I I know I know I need a 12 on the die, and I got a die. So less than 50% chance to save it.
+- **Theren:** That this would be the third attack. Right?
+- **Theren:** Okay. I am I think I'm seeing three ticks. I am seeing three ticks in damage here, so I think you might be.
+- **GM:** Okay. Alright. So that is him. Theren, it's your turn.
+- **Theren:** Restrained. Getting worse. I need to get out of here.
+- **Theren:** I'm feeling like I'm like a like a save away from being turned into a statue. Right? All my modes of escape are bad. Right. Because I don't have the free oh, restraint. I don't have the free casting of Misty Step anymore. Shoot. Would've been my one get around for that. So that means I either need to run. Or buy time and then pray that I can make all these saves. Try. I need to I can't move. If I go unconscious, I lose concentration. Dead if I don't. Dead if I don't. Dead if I do. So we buy time or we try to. Fifth level spell slot, casting wall of force.
+- **Theren:** Bird my reaction to counterspell that.
+- **Theren:** One's post that for Jared. Okay. Is an ability check from him. Yes.
+- **Theren:** Just need know if it I just need to know it's an ability check now. Constitution save. That's saving through. Alright. Once again,
+- **Theren:** Alright. This is a five foot radius sphere centered on myself. Actually, you know, we'll go full 10 foot radius centered on myself. What? No. It does. If it cuts through a creature's space, it put I can choose which side of the wall they're on. So I'm pushing I'm pushing them outside the wall. Yes. Where is this part of the drawing tool? Hexagon Circle. How is this how is this one draw? Oh, it draws it like that. Okay. I can't see that. Yep. There it is. So he's got those two guys didn't get pushed outside of it. Alright. That's my action. That is a spell slot. So bonus action, do I carry any do I have any potions on me? That'd be wild if I don't. Of course, I don't. Okay. No. Why would I like, I've got healing on me. Don't have any healing potions.
+- **Theren:** Oh, what day was I on?
+- **Theren:** Hi. I think I made the right call, and that's good.
+- **Theren:** Of course, is a concentration spell.
+- **Theren:** You said the November 14.
+
+## Session 5-21-26
+- **GM:** I had I don't know. Sorry. I had the whole thing planned out. Here we go. This little dastardly. None other than Oddlwin who had some backup and ended up turning Theren into a statue of glass laying on the ground in an attempt to get the shards of god's bane from Theren. However, with some quick thinking, Theren sent a off with his bag of holding to go and find Jeff before he was transformed into a statue, which is where we lead off. Yeah.
+- **GM:** I'm so glad you asked because I did some reading on this. So everything on Theren that is non magical, that includes himself and his clothes, is currently glass. The rest of him that is magical is technically still in its base form. I had to read some, read up on that effect a little bit. I was like, wait a minute. I feel like I forgot something. Ah, yes. That is it. And so that is where we will pick up. Jeff, as you are finishing your conversation with little Maggie here, I was gonna say you hear a flapping, but you don't hear a flapping so much as you see a shape, cresting over the horizon. That's fair. And go ahead and upload your, your character token you'll be using for the day.
+- **Theren:** I mean, I mean, this is Cherry. I'm all be like Cherry.
+- **GM:** Yeah. I would say that if it had just been if it had just been an owl, it'd be like, oh, this is a weird owl. But you and maybe you have that thought initially. But then you see his kick the owl's carrying a bag that looks mighty familiar as you've seen Theren rooting through this thing a little bit.
+- **Theren:** It's kinda funny. The exact command I gave was to find Jeff, and Jeff is now found.
+- **Theren:** She's gonna she's gonna go perch on whatever the heck this is.
+- **Theren:** It's like, fine, Jeff. Stick with Jeff.
+- **Theren:** Yes. Technically, yes. Intoxicated is considered having a poison condition according to D and D rules.
+- **Theren:** Well, I'm you're the idiot, so I'll let you rule because technically, think she's considered a fae, not a beast.
+- **Theren:** So by that by that rule, would I still be allowed to so sorry. So by that rule, would I be able to turn into a giant owl? Technically, it's a celestial now.
+- **Theren:** I understand I understand it. I understand it. This is a familiar. I understand this is different.
+- **Theren:** Oh, sorry. Sorry. I have an update. I've been I've been doing some housekeeping work while my character's been.
+- **Theren:** Do not know. He told me to fly with this and to find Jeff. You did not say anything else. I do not know what to come.
+- **GM:** We are updating the scene. There we go. Sorry. Had to put the guards in. Alright. You may place your tokens next to Zerak. As you follow Istusme, you stumble upon a very interesting site as there is. We're gonna use the stand in for him. I thought it had, like, a statue. I didn't have time to do, like, a perfect glass statue in Theren's likeness, so we're gonna have to do this, like, Aristotle da Vinci looking guy instead. Bless you.
+- **GM:** You see a prone figure that seems to be made of glass. Various parts of this entity have regular things on it. There's a strange, like, hat that's like a brown grayish matter that sits right on the side of his head there, and you see kinda looking around warily, you see Roxy. I had someone who was threatening me. A small, babinoid individual when I was out who was threatening to take me in and hold me hostage if you didn't listen to what he had to say. I was able to get away. I found this. She, like, pokes at it with the like, points to, Theren's form. As you get closer, you can see it. को कोई डांटा है.
+- **Theren:** Actually, can you describe what the statue is there? Theren does not wear a hat of that color.
+- **GM:** You're right. As you get closer, you realize that well, various elements like the sword on Theren's back, which is razor's edge, is not made of glass. The rest of them is made of glass. This strange hat, as you get closer, you realize it's not a hat at all. It is old by a few days, so it has been dried out, but you recognize this object that go for it. You recognize this object as you once held it in your hands, begrudgingly, back when you were underwater. It is something that actually a bulldozer recognizes and goes up to the sniff as, oh, this is something that I already oops. Goodness. My computer is like, hey, do you want to make changes to your hard drive while you're in the. Middle of this? No. The, do you recognize it as the pile of dung that you sent to, Oddlwin in place of the shard? Seems that Oddlwin was not very happy with this.
+- **Theren:** No. I'll fight. No. I'll fight.
+- **Theren:** Would like to point out that Theren's face on the statue is like a really smug smile.
+- **Theren:** That's a great use of the medicine scale.
+- **GM:** Mhmm. Theren is currently petrified.
+- **GM:** Alright. You go to cast this spell, and Roxy looks at you and snaps her fingers to counterspell it. I wouldn't wanna spoil all the fun. As Roxy's form shifts and diminishes to that of Oddlwin holding his staff, I would recommend that he gently taps his, scepter on Theren's body, and you watch as part of it begins to crack. I would suggest you all take a step back unless you want to be putting together your friend, if you're able to use that spell. Oh, wait a minute. It's fifth level. Sorry. Sorry. Let's do that correctly.
+- **Theren:** Yeah. I was like, okay. Well, maybe he's kinda spelling it at fifth level, but.
+- **Theren:** We're doing we're doing old rules because that makes more sense than these new rules do.
+- **Theren:** Yep. I learned that lesson.
+- **GM:** Against all odds, yeah, you are able to frick. I thought for sure that greater restoration was third level, but it's not. You're right. Alright. Yeah. You go to counterspell this and he begins his evil villain monologue and you silvery barbs him and Theren is on the floor in front of you, prompting Oddlwin to swear colorfully. Before shouting out. And I need everybody. Ahead and roll some initiative.
+- **Theren:** Not hearing anything.
+- **Theren:** I'd have to sign in.
+- **Theren:** Heard something, I think.
+- **Theren:** By Camp Run.
+- **Theren:** Oh, I never thought about that.
+- **Theren:** No. Up upcasting just mean, the deal with upcasting is to just to not have to make a role for it. It doesn't give you a bonus.
+- **Theren:** Modifier. It's a modifier.
+- **GM:** Alright. A) is gonna move forward to you, Theren. Three attacks. Is it 20 6 to hit? That is a 22 to hit. That's a 17 to hit. 22. 17 last one. 22 is the second one.
+- **Theren:** I'll I'll see oh, this is 20 2, you said? 17 the last 17 the last one? Alright. I'll just email only that. I'll only get the furthest the last one.
+- **Theren:** Il est admiré de tout rompre.
+- **Theren:** Only the theory still only works on only got only blocked the last one.
+- **Theren:** Can't believe I can't believe it stacks. Stax and there's no additional immunity after being under its effect.
+- **GM:** Are under one of those effects. DMG, page two fifty two. When two or more game features have the same name, which this does, only the effects of one of them, the most potent, apply. So that is my fault. So I am taking that one away, Theren. You also I'm gonna give you because mistake, and I made that mistake in the last session, you have a failure but also a success. Vy, you're gonna go from one failure, one success to one failure, two successes. That is a my bad. So you can only be under one of these effects. You don't get immunity to it, but you're only under one of these effects at a time. That is my bad. I apologize. It a lot easier for me to keep track as well. Guard c is gonna go. Five, ten, fifteen, twenty. It's gonna make a couple of attacks against. Glass person, that is a 13, so that misses. Six points of damage. Last but not least, Theren, at the beginning of your turn, please go ahead and give me.
+- **Theren:** At the beginning of my turn.
+- **Theren:** That's my continue on.
+- **Theren:** There's okay. There's I don't know I don't know what you're looking up. There's none of these effects here are gonna. I'm unconscious making god's saving throws. I can't command to steal me. I can't do anything.
+- **Theren:** I am unconscious. I can't make sense. I don't think I'm I don't think I can make saves. If anything, I have disadvantage on them. Oh, well, I automatically failed strength and dexterity saving throws.
+- **Theren:** I've only had two successes. Unless that has special clause in there.
+- **Theren:** 39.
+- **Theren:** Kan een persbericht?
+- **Theren:** Default is a really good word.
+- **GM:** This is fair. They have very similar names. So Theren is up, and everyone else is healed except for the bad guys, I assume.
+- **Theren:** What's the limitations on divine intervention?
+- **Theren:** What are the specific like, you can cast a spell up to fifth level. Correct?
+- **Theren:** So there is a spell called freedom of movement. I don't think you can I don't think you can upcast it to fifth with divine intervention though maybe, but you've touched a willing creature? For the duration, target movement is unaffected by difficult terrain and other magical effects can either reduce the target speed nor cause the target to have the paralyzed or restrained conditions.
+- **Theren:** The the spells effect says I cannot it cannot let it cannot reduce my speed or cause me to have paralyzed or restraint conditions.
+- **Theren:** I think I think I have to make the save unless well, I guess that's an interesting point.
+- **Theren:** Spells and other magical effects cannot well, okay. I'm technically still under the effect of the spell, but it can't cause me to reduce it can't change my speed or movement. It can't impact my movement. Paralyzed. Can't have my can't have my speed reduced. Yes. If I'm correct. That that is still correct. That is still correct. Yes. Correct.
+- **Theren:** Okay, tank. Leave me to get hit again. Why don't you?
+- **GM:** Okay. Alright. Glass warrior. Didn't like getting hit by that guard. Is gonna deal with him real quick. That's not gonna hit. That is gonna hit, which is gonna deal. More damage than he has hit points. So you once again watch as this guard turns the glass, and he's gonna attempt the shield bash on him. And miss. That's embarrassing. So he is petrified. You have a statue of a cat of a guard, and he just whiffs. The shield bash. That's embarrassing. Alright. Theren, it's your turn now.
+- **Theren:** Alright. I'm gonna just tap my movement to stand up.
+- **Theren:** Ok.
+- **GM:** Theren's line.
+- **Theren:** And I'm going to go 30 feet straight up.
+- **Theren:** Från de men, katten är från de men och level.
+- **Theren:** Disengaging and running for me, Jeff, doesn't save me because he can just catch up to me with his 30 feet and then hit me. I need to get out of range. Okay. That was my reaction. Bonus action. Barnak inspiration to Vy. Yeah. She is.
+- **Theren:** To be fair, I never told her to give it to her. I just said I just said I just said go find Jeff. Okay. But speaking of a soul mate, now that I am conscious, I'm going to come I am going to using my telepathic ability to command her. It's like I'm going to tell her to the city now. So let's go see the end of my turn. I'll give you a constitution saving throw and pray. Need to pray a little harder.
+- **Theren:** Okay. The cellmate is being used for action and dash to move a 120 feet due south. Or wherever Cheboy Town is. I think it was south.
+- **Theren:** Yeah. Have a bardic inspiration with you? You do have a bardic inspiration if you need it.
+- **Theren:** We can take potshots at him as we go. We don't have to stay here.
+- **Theren:** Just have a picture. It's not higher than mine.
+- **Theren:** Have two attack actions?
+- **Theren:** Not ability not ability checks though, just attack rolls and saves.
+- **Theren:** Ik genaat. Hier is het weer als ik ga naar spel.
+- **Theren:** Sorry. Should I should I draw a actually where a cellmate is?
+- **Theren:** I mean, how I mean, I get it, but it's like, how the heck do you extend the map? Okay.
+- **Theren:** Yeah. That's what our cellmate is.
+- **Theren:** Oh my gosh.
+- **Theren:** Oh, that's cool. Oh, holy cow. That works.
+- **Theren:** Jeff, I think you're asking for a lot right now.
+- **Theren:** Sainte-Over. O espetáculo o legal.
+- **Theren:** Which you all walked into knowing full well, Roxy was not in town.
+- **Theren:** Know, but Raxi was here and Raxi wasn't in town. That's what she left a letter for you saying that she wasn't here.
+- **Theren:** Know. I'm just saying I was getting made a pun of forgetting got, and then you all came in here and got.
+- **Theren:** Erve para ligar?
+- **GM:** No. He is going to use one of his attacks, and he's going to flip his spear around, and he's gonna throw it at you, Theren. It's a spear. He's got reach and range on this thing, but you are outside of his bounds for normal range. So it is a disadvantage, but he can still attempt to hit you.
+- **Theren:** I was, yeah, I was about to say. I was like, I'm pretty sure. Okay. That's fine, I guess.
+- **Theren:** ¿Quién?
+- **Theren:** Okay. It's okay. I need to I need to go grab a drink at some point too.
+- **Theren:** Okay, guys. We have to we have to save this guy and give him a promotion.
+- **GM:** Okay. That's his turn there. C is the petrified guy. He's petrified. Theren, it's your turn.
+- **Theren:** Okay. For the love of I'm gonna get I'm gonna give myself two chances. I'm gonna take a note from Jeff because I didn't think about this as a possibility last time because I had a lot of other things on my mind. Now that I'm out of harm's way, I'm going to dispel magic targeting my pet my pet my glass turning a magical effect.
+- **Theren:** Would counterspell it. Counterspell is counterspell. This is a this is a mandolin ability. Gone. Yes. Uh-huh. Yep. Have to roll for it, don't I?
+- **GM:** Yeah. Oh, then also his, he can't because his reaction's gone. Okay. Theren, you are no longer under this effect. It is gone. Oh, yes, you do. God damn. I'm forgetting everything today. Yep. D c 16. Pięćdziesiąt/pięćdziesiąt, teraz coin. Okay. Toss a coin and then wiggle it a little bit.
+- **Theren:** Okay. I I have a 50% chance of doing this. Actually, it's a 50 actually, it's a 55% chance. Dirty 20, let's go dirty 20, but let's go. Okay. It's gone. It's successes don't matter.
+- **Theren:** Go to section. Varnik inspiration to buy. Oh, I forgot to have my d four to hold on. I forgot to have my d four to that row. 21. Okay. Sorry. That was nope. Nope. Nope. Nope. It's a double check. Never mind. Sorry.
+- **Theren:** Okay. Yes. Because I'm like, I could target a creature. I should target myself because that would end every effect that was on me currently. But I can I can I can target the magical it does say I can target the magical effect?
+- **Theren:** I that's why I very carefully because it says creature object or magical effect. So I'm too.
+- **Theren:** Alright. Okay. Action. Bonus action.
+- **Theren:** I is still in trouble.
+- **GM:** Love the houses you've added. Oh, it's a sideways ass. I see. I thought it was a tent at first. Come on, Theren. You know you want to. Come take a shot at me. If you shoot for the king, you better not miss.
+- **Theren:** I am going to fly. Spirit has a throw range of, like, 20, and, like, I don't actually know what the max range is to be safe.
+- **Theren:** Is true. He would have to go and pick it up. He would have to go pick it up if he wanted to do that.
+- **Theren:** Yeah. Okay. I am going to fly up until I am at 55 feet. Just gonna try and be safe from any from a well, it's gonna be safe from some projectiles, but a lot. Gonna move a little bit this way. Despite every instinct in me right now, but I'm not gonna leave Vy behind.
+- **Theren:** Oh, yeah. Oh, I'm gonna go no. I'm just gonna move a cell mate.
+- **GM:** Okay. 51015202530. Alright. Glassware is going there. Glassware c. You're right. Right there, Vy. He's gonna go after you again. Three attacks. So that misses. 20 6. Both at, yeah, twenty six and eighteen. Okay. Alright. So 10 piercing. 9 फिर से. Otherwise, no additional effects. Just can't read is all. Apologies for that again. I was like waiting for someone else to do something, but that's truly me. Guard b. He's gonna how far is he? He's within range. He's gonna take a couple shots of that glass warrior to try to support Vy a little bit before he turns tail. 6. That's a natural one. So both shots go wide. He and then he's gonna turn. Match up with Zerac. Oddlwin. Gonna look up at you, Theren. And he's gonna pull out some cards, and he's gonna poof them up to you. So you have cards surrounding you right now. You do this is not a spell.
+- **Theren:** This is not a spell.
+- **Theren:** Is about the same thing.
+- **Theren:** You. Okay. Okay. I was about to counter that.
+- **Theren:** This isn't this isn't okay. Okay. What do okay. What do I need to do?
+- **Theren:** Is not the same effect. Sounds exactly like the thing you just described. Thing that happened to me last time, that's the exact same thing, guys.
+- **Theren:** Okay. It's not the spell version. This is his enantric version.
+- **Theren:** Okay.
+- **Theren:** Bless is a concentration spell is not. Do they change bless?
+- **Theren:** Mean, yeah. Yeah. Yeah. But it it's for.
+- **Theren:** Yeah. It should be whenever. Yeah.
+- **Theren:** You do have to eat all your tackles, which almost discounts disadvantage. Oh, I see that.
+- **Theren:** One's definitely gonna hit.
+- **Theren:** That'd be that'd be terrible.
+- **Theren:** Your saving throws comes from your ability score.
+- **Theren:** Your phage tricks do not work on her.
+- **Theren:** Passed the window of one minute.
+- **GM:** Yeah. That's fair. Yeah. Yeah. I was like, if you're gonna stay there, then you just done a bunch of damage to this guy. He's gonna be looking for some revenge, but if you're running out of range alright. Anything else from you, Jeff? Alright. Vy, give me a number. Odds are evens. Alright. So on even, he will not attack you and instead will attempt for a third round to shatter this guy because always coming forth. On odds, he's gonna go pick up his spear and come after you. He will grab his spear. You got three attacks coming at you, Vy. Don't believe an 11 is going to hit. Then a nine definitely won't hit. So we found who the worst of all of them is. Not landed a hit in two rounds. Okay. That's it for him. That guard's got down. Theren, it's your turn now. At the beginning of your turn.
+- **Theren:** Oh, concentrations saved. Get a d four. I get a D four. Just gotta get a 10.
+- **Theren:** 10 on the nose.
+- **Theren:** Okay. Bonus action. Fourth level, I'll get a reward on myself. That is it's gonna be 84.
+- **Theren:** Got to counterspell it. Go for it.
+- **Theren:** Do I add my ability modifier to this? Okay. I do. So that's twelve fifteen. No. Oh, no. I miscounted. 16. Seven is 23. Plus six is 29 healing.
+- **Theren:** Far away is that guy? I am going to descend about 10 let's say 10 feet. As I'm coming down, I'm gonna starry wisp at a. Alright. Dear. It's been a while since I used this bill. Ok.
+- **Theren:** So d a and d a and a d a. This is a spell attack role. I think I get blessed on that.
+- **Theren:** Okay. 19 to hit.
+- **Theren:** He takes 13 points of radiant damage.
+- **Theren:** I'm gonna I'm gonna do, like, the slow turn back to Oddlwin.
+- **Theren:** There won't be anything left of you if I get my hands on you. Okay. That's my turn. It's Syllen's turn. JL, I need more map.
+- **Theren:** I think we over I think we all I think we also overestimate actually how far a 100 feet is.
+- **GM:** Oddlwin's turn. He's gonna look up at you, Theren. Get a nice toothpick there. I thought I got some stuff stuck in my teeth. Touchless hideous laughter. Wisdom saving throw. Not my best joke, but.
+- **Theren:** Catterspell.
+- **Theren:** Хівати, сейнлєо!
+- **Theren:** He hasn't lost. I don't think he's lost hit points. So.
+- **Theren:** Oh, really? Oh, sorry. I didn't notice that.
+- **GM:** He was a wow. Even there even Theren was, oh, that's fair. That's fair. So he will look at you. Basically, you shoot this guiding bolt out of it and he inhales it through his mouth. That was tasty. That felt very powerful too. I hope it didn't cost you too much to cast at me. Anything else for you? So we got a bonus action. You still have movement.
+- **GM:** Alright. Guard's dead. Theren, it's your turn.
+- **Theren:** Bonus action. Fourth level healing word. A lot of hit points to make up.
+- **Theren:** Got dunked last session, and I got dunked this session. I cannot win. Last two.
+- **Theren:** Okay. Hey. That's another 29.
+- **Theren:** Okay. And for and for.
+- **Theren:** Okay. And just for fun, that was my bonus action. For my action, I am going to spend, I'm gonna cast from my mandolin, cure wounds on myself at third level.
+- **Theren:** It was 38 points. I am back at full.
+- **Theren:** I will descend all the way down. 60 with fly.
+- **Theren:** Gonna be nice for you for very long. That's my turn.
+- **Theren:** Sorry. Syllen:0.5's sorry. Syllen:0.5's gotta move.
+- **Theren:** Müsste ich's kritisieren? Müsste ich's da?
+- **GM:** Gonna look at you. He's gonna throw some cards at you, Theren. That's all you can do. Ten, fifteen, twenty, twenty five feet. This is gonna run. That's it for him. Bye. It's your turn.
+- **Theren:** Everybody's checking justices.
+- **Theren:** I was gonna I thought about using Syllen to do that. I'm like, oh, right. He's Faye.
+- **Theren:** From what? Oh, it's an it's an next it's an next attack against Oddlwin that gets advantage.
+- **Theren:** You hit him with guiding bolt. The next attack against Oddlwin has advantage. Doesn't matter. Doesn't matter who.
+- **Theren:** Oh. Oh. Oh, sorry. I thought I hit him again this time.
+- **Theren:** Out of curiosity, I've been under the effect of this condition twice now. Do I get do I get an affiliate? It's a property of the weapon. The property of the creature.
+- **Theren:** Actually, is any of it still around because they got shattered because when they destroyed? That's probably a good question to ask.
+- **Theren:** I see. Okay. I figured. But okay.
+- **Theren:** Yeah. But. I see the sucker the sucker's come back before, but I don't if he would come back if he was a glass statue. Screw it. He's looking bad. He's running. He's got no way to get away from me. Going to use 45 feet of my movement. I'm going to true strike. Both swing. With Advantage. Okay. Is he cow is does he cow is an evil aligned creature?
+- **Theren:** Then silent like, I'll make sure I'll add that to the dash and True Strike also deals. Okay.
+- **Theren:** I have my eyes loaded. I am ready.
+- **Theren:** Draispan gewoon een keer.
+- **Theren:** Is, I guess, a charmed effect.
+- **Theren:** I have advantage because I'm a half elf, and it's a saving throw, so I get a d four. And it's charisma. And it's charisma. O Java pode ser o Java pode ser.
+- **Theren:** How do we hand I forget. How do we handle crits?
+- **Theren:** Are we do we just do we double it, roll all the dice, or do we do the Perkins credit? I forget.
+- **Theren:** Okay. So double the so double the dice.
+- **Theren:** Okay. Let's make this one a search. Okay. And.
+- **Theren:** Okay. Psych. It'll it'll just.
+- **Theren:** So it's gonna be all so it's gonna be all of that plus six. Okay. Wait. Hold on. Math is fun. Okay. Here we go. Alright. Here's the alright. Here's the breakdown. Oh, wait. It's a charisma modifier. It's plus nine. Right. The attack is just my spellcasting ability for the attack and damage instead. So it's nine total. Okay. 20 slashing from the sword, seven sidekick from the ward, 20 radiant from truestrike.
+- **Theren:** 202747. Yeah. 47 is correct. Yeah.
+- **Theren:** Fly. I'm fly. Yeah. Like, fly in Icarus style reverse the rib and wipe it through his, like, entire spine.
+- **Theren:** Tell your mistress I'll be there soon.
+
+## Session 6-11-26
+- **Theren:** Hey. Guess what session this is, at least since I've been here. 6 7.
+- **Theren:** I'm really available.
+- **GM:** Oh, yeah. I still may. I had to spend a long time looking for it. Alright. So you pick up right there, Theren. You've just driven your sword through the body of Oddlwin as it gasps lifeless. You watch as the spirit floats away. The threat seems to have been neutralized.
+- **Theren:** I am just gonna, like, fall back on my back on the ground.
+- **Theren:** Let's see.
+- **Theren:** This was the natural yeah. It's like, why wouldn't we stop here? Nothing ever nothing bad ever happens in.
+- **Theren:** That object here?
+- **Theren:** No. It's a concentration spell in ten minutes anyway. But, like, if I quit but yeah. If I okay. Right. Right. Right.
+- **Theren:** Okay. So wait. Does he have is there something on him? It's like.
+- **Theren:** Oh, no. No. I can I can sit here and virtually detect tech cast mat detect magic if we wanna take ten minutes?
+- **Theren:** Feel like touching that stuff would be bad.
+- **Theren:** Doesn't mean the magic stops.
+- **Theren:** First level. Okay. Do I have a first I do. Yeah. I'll bring the first level spell slash a cast to detect magic.
+- **Theren:** Sure. All the way a little bit.
+- **Theren:** No. But as in it is one of the okay. I'm gonna take I'm gonna, like, take his role off.
+- **Theren:** I will use that to grow to wait. Is the shard the shard's in, like, a loop here? Okay. I see.
+- **Theren:** Okay. Well, I'm gonna go ahead and throw the code on real quick then. Wait. Wait. Wait. Hold up. Gonna press the digit tape and clean the coat first.
+- **Theren:** I'm get okay then. Right. Right. Sling it over shoulder. We're coming, especially you, Town Guard. Yes. Right. Generic MPC. Okay. Well, we need go back to town because that's where a cellmate's gonna be because a cellmate is was well outside of my telepathy range before. Could tell her to come back. So, anyway, we got all of his coat. Fun fact, he was stupid enough to bring the shard.
+- **GM:** Yeah. I've really thought about it, and I was like, I could just do that. The chances of anyone remembering that little tidbit of information would be very low, but that would be you guys not being able to remember it. However, for Theren, I feel like he would remember having seen something like that.
+- **Theren:** My perspective, all this happened from less than a minute ago.
+- **Theren:** Like, I was petrified for I mean, I was petrified for a while, but I think my perception of things stops.
+- **Theren:** Don't know if that's something we call stone sickness where it's like people go crazy because they get petrified or is it or basilisk something or basically, the condition of where you're petrified by something and then you are un petrified and, like, oh, what years have passed.
+- **Theren:** The musings. I'm pretty sure they're gonna hear about something about this. This guy have happened at some point in time. Actually, that gives me a great idea for a song. Song about an entire village. If you'll find a new unpetrified if an entire village got petrified, unpetrified all of them. Be interesting. Any anyhoo. Let's add that to the storybook. Ugh. Alright. To town. Figure out what exactly his Coke does at some point. But. Yeah. I am so beat up, and I'm pretty sure my hair has shit in it.
+- **Theren:** It's the same shit.
+- **Theren:** Of course it. Of course it. Of course he would keep that. Okay. The Petersburg police. I'm hurdy. I think we're all hurdy.
+- **Theren:** Actually, like, health la actually, health actually, health wise, I'm actually I forgot I'm at full.
+- **Theren:** Spell slots are doing bad. I forgot I'm at full health because I burped literally the rest of my spell also the rest of my spell slots to get back to full health.
+- **Theren:** Longress is definitely in our future. I need it certainly.
+- **Theren:** You said same, not sane.
+- **Theren:** Once I get close-up, like, the sunlight will just come to me. I will get my bag of holding back. She is a and she deserves the most scratches. She did such a good job.
+- **Theren:** Saved everyone. She saved the thing.
+- **Theren:** Oh my gosh.
+- **Theren:** You know the story of Clipper. Right?
+- **Theren:** I'm glad I'm glad we found we found that amazing.
+- **Theren:** Yeah. But now the but the actual story of Flipboard, he probably go back to.
+- **Theren:** My most amazing bird. Okay. Now that it's here, I will and what am I gonna do? I'm tired by donuts, such as. I'm gonna take the gauntlets of overpower, and I'm gonna use those to manipulate the shard into the bag of holder.
+- **Theren:** Spend some time looking at notes. Keep progressing. I'm just trying to figure out who which entity is in charge of this shard.
+- **Theren:** I guess that leaves Room 3.
+- **Theren:** I'm not picking. Time's taking three.
+- **GM:** Okay. Sounds good. While he's doing that, Theren, is there anything you would like to do before your long rest? And then we'll hop over to Vy.
+- **Theren:** Yeah. Before yeah. Right as Jeff is about to send that sending, I'm gonna knock on his door.
+- **Theren:** I'm assuming. Hey.
+- **Theren:** I'm pretty sure Jeff's the one who has that.
+- **Theren:** Why I have it.
+- **Theren:** That's right. That's right. Sorry to disturb you, Jeff. I don't know what I must I'm out of it. Walk over to Vy's door. Don't don't buy.
+- **Theren:** Hello. Do you have that coin for, like, the dream demon that Lost World gave us? Is it okay if I borrow it for this evening? That well, in that case, we can share a pillow again. Sure. Absolutely.
+- **Theren:** Ne güzel güzel güzel güzel güzel.
+- **Theren:** Okay. Are we, sorry. Are we okay.
+- **Theren:** Woah. I didn't know they made bag of holdings like that.
+- **Theren:** Love Check.
+- **Theren:** Is a full interdimensional space.
+- **Theren:** Grant access, request access granted.
+- **Theren:** This is a cool briefcase.
+- **Theren:** Monstrous entity. Know what? I'm not even gonna ask who you got this from. That seems about right.
+- **Theren:** Oh, I am sure those all will exist perfectly happily in here and not slaughter each other.
+- **Theren:** Wow. This is a holy wow. That this must be a real complex piece of magic word. Cool.
+- **Theren:** Yeah. You know, I gotta figure out what the heck Jiffin's robe does. Not Jiffin's. Ugh. I don't I'm gonna murder that nilbog again. Third hey. Third hey. Third time's the charm.
+- **Theren:** Because in order to access his realm, you have to be in a place that has a, basically, a door to it. And the nearest place is Arian because Arian has one of the largest libraries on this continent.
+- **Theren:** Know, god knowledge.
+- **Theren:** I would like to identify Oddlwin's robe.
+- **Theren:** Requires attunement? There's no pocket. He took he's he has taken it off, though. There is no pockets. So oh, I don't wanna hid something here. Shit. What was the what was that spell professor Rickman said? It was, Revealio. That was what.
+- **Theren:** I don't I would I would be okay either way. The line makes sense with me is, like, it says it becomes visible again when you're no longer wearing the robe. Dönüş için seyreder.
+- **Theren:** Wait. Hold on. Didn't it? Wait. Hold on. Didn't it? Just like oh, right. Magic has lag sometimes. Well, that's a whole that's whole fey magic too, I think. That'd be a whole branch of fey magic, wouldn't it? Oh, yeah. No. This magic doesn't exist unless you believe it exists. So many of you stop believing it and it stops. It'll be wild. It's like gravity sometimes. Okay. So this function is like a normal bag of folding. I'm gonna reach my hand in and turn it inside out.
+- **Theren:** Vystus:0.20202. I'll go ahead and use my last my last first level spell slot to cast detect magic again just to see if any of these new things are magical. Probably the glass vial. I know about the packet cards.
+- **Theren:** That looks like a that's like a closet.
+- **Theren:** I poke my head in. Hey, Vy. Do you want another little guy? Here. It's usually a glass vial. Don't know I don't know if I'd open it yet, but I don't wanna deal with this right now. Yeah. But I'd rather let them out as special extra dimensional space meant to contain monstrous entities than open them up here in the sand. Oh, okay. Okay. Yeah. Sure. We're climbing to.
+- **Theren:** Here is vial. Just open them in here if you're going to a different space? I don't know what to do.
+- **Theren:** No. No. No. Sorry. No. I yeah. No. I just went mhmm.
+- **Theren:** Know, I am gonna ignore the fact that he said that, yeah, him it's crap that charge grants, you know, magic powers. But, yeah, sure. You know, let's release the closet or whatever this little guy is. Little guy. Probably he's probably he's probably named Fork or something.
+- **Theren:** Anything in the city.
+- **Theren:** Anyone or anything in the city? This city. This city. The city of the city of Petersburg and what?
+- **Theren:** Well, I don't know if you have to know in order to, you know, break the infracturing and end up back as a, I don't know, whatever you get turned back into.
+- **Theren:** We can definitely help with that in the morning. Jeff could step away.
+- **Theren:** Might have to wait till tomorrow to send back, but I guess we could release them from the confines. You can be on whatever behavior as long as you don't damage anybody or anything. 45.
+- **Theren:** Know, tell you what, outside of this, just like to the north side of this town, there's like this ruined area. There is a corpse of a mill log out there that you are more than welcome to go destroy.
+- **Theren:** Yeah. No. This one sounds fine. I'm also I'm also too exhausted to give this too much thought. It's just a he's just a little guy who I'm like, wow, back at this meeting.
+- **Theren:** Look. Look. Hey. Look. Look. You're agreeing to this. You're bound to this too.
+- **Theren:** You take me to some of the strangest places. We just let a small devil out of a glass jar to go desecrate the corpse of a nobog that trapped him there. We're sealing his power.
+- **Theren:** Yeah. But all that happened inside of a briefcase of extra dimensional space meant to contain monstrosities.
+- **Theren:** Gonna probably take a bath first. Climb back up the ladder.
+- **GM:** Okay. You both are able to enter into. The dream catcher. You as you fade into sleep, you see a shop that materializes or materializes around you. Various objects fill, the shelves, and they seem to be in and out of existence, almost too fuzzy to really focus on. It's make out what it is. And before you, it's the same red skinned individual devilish individual that you met before. Theren, Vy, this is all new to you. Welcome back to the dream catcher. Oh, and welcome, your small companion mother, I should say.
+- **Theren:** Actually, I did ask him, but because I knew Vy would ask, and I felt stupid because we were told beforehand what his name was.
+- **Theren:** No. I'm just I did not know what to expect last time. We were just we were given very limited instructions. 0.
+- **Theren:** I have recently been through a situation in which I realized that my defenses seem to be lacking. Now I am not a particularly strong individual, so conventional armor is usually of no use to me. So I'm looking for something. Offers protection, primarily from magical means. But it's also rather something fashionable. I don't know. Something flowy,
+- **Theren:** That would be an excellent bargain. Once again, I got bored.
+- **Theren:** Financial steps. Are you open to barters and trades?
+- **Theren:** No. No. No. That is a good point. That is a good point, though. So how do you acquire. Well, I guess then we would have to buy new items once someone provides them.
+- **Theren:** Sorry. It was at 999999. Now it's at 5.
+- **Theren:** Do the values seem to go down by single digits or multiples?
+- **Theren:** Out of curiosity, near the very bottom of this board now, Is the number seven fifty? Does the number decrease by 750?
+- **Theren:** You're trapped here until you pay off a million gold.
+- **Theren:** That explains why you want to call. Doesn't it go to? You basically only so you would only buy an item that, you know, you could sell higher.
+- **Theren:** As with mouse, yes. Yes. That is normal. I under I under I can see now. Zo'n fatage. And time really isn't of. Yeah. Let me double check something. Let me double check something. Think Dean Deviant does something a little weird with this particular item that I'm thinking about.
+- **Theren:** Interesting. Interesting. Interesting. Interesting. Mulling some things over.
+- **Theren:** I have a proposition. Currently, I'm not carrying a ton of coins. I'd be willing to give. A thousand gold pieces. And I pull out a book, an old tome. This is a magical tome. Well, this magic is recharging. This particular tome, when read, increases the ease and nature in which one is able to negotiate reason, essentially command a room with just their aura and charm. Currently, it's from my understanding, it takes a hundred years for its magic to return, of which is currently at ninety eight that needs to be or ninety eight years it still has to go.
+- **Theren:** This is this is the tone of leadership and influence. When red, it increases the CRISPR score by plus two.
+- **Theren:** Is it oh, shit. Was this shoot. Hold on. I might be complaining my game. Because Theran's had this for a had this for a very long time. Did I really get it from there? Is that what we said?
+- **Theren:** It was because there was an item that I had read correct. That is correct. Erin would have been where it would have been shoot. You're right. That would have been a book from.
+- **Theren:** Who would who one, who would know I have this book? Two, who would care that I have this book?
+- **Theren:** The the was a great I mean, so I'm trying to think character wise. With there and she Yeah. She my god. Yes. Yes. That's that's the arch. And she would remember that I have this. She would definitely remember that I still have it. Well, I'm like, oh, that I'm like, ah. It's like, yes. This is just a free giveaway.
+- **Theren:** Okay. Well, shoot. Well, if that's the case, then no. So I can't I can't talk with that. Yeah. No. That me alright. Yeah. Scratch that. I wouldn't even I wouldn't have brought that up.
+- **Theren:** That was the case. How much do we Actually, I actually, let me ask Vy real quick. Vy, how much do we care about this champion's pendant? Well, I mean, yeah, was thinking I mean, yeah, the thing he wanted, the thing he forgot that he had.
+- **Theren:** You know what? Give me some time. I'm I'll have to I'll have to come back. There's some other considerations.
+- **Theren:** You know, I have heard of other items like this. Well, kinda like the like this item they have here that are supposedly stronger. But I'm wondering if there's any way I might be able to negotiate a way for you to either reduce your sentence or pass it off to somebody else.
+- **Theren:** And why is that? Only by only in name only.
+- **Theren:** You know, if this is a if you if you manage to find an item like this, it's a little bit of a strong amount, I will start looking I can start looking for ways to try to find an angle to weasel you out of this. I don't know if I said my name before, but I have but I have moved mountains in the Fae.
+- **Theren:** I understand. And I'm not looking for a discount on promises. I'm saying because for I would say for this for problems like that, I wouldn't expect something so meager in return. It may not be now, but I'll start flicking.
+- **Theren:** Because we are because we are heading into the Lord of Knowledge's domain who might have some information that could get you out.
+- **Theren:** For me, this is for me, this is purely a transaction. This is purely a transactional arrangement. Like, it doesn't it doesn't impact me whether you're stuck here for another why did this at this point two millennia?
+- **Theren:** I'm just saying that I might be able to help you. You might be able to help me. If not, so be it. I'm just telling you what's going on because you've already given us instruments to assist in this endeavor. But until the next time then.
+- **GM:** I will be here. Farewell, Theren. Farewell, Vy. And the door behind you opens into a darker gray mist, not a shining bright light.
+- **Theren:** Yes. I believe that is the plan.
+- **Theren:** I had a feeling he was bound.
+
+## Session 6-25-26
+- **Theren:** So that also might be why the pinnacle thing is just a detang. Because even if you have 100 mark outs, like, that's four to actually make an a turn or five at that point. So it is actually damaged, I agree. Kinda weak.
+- **Theren:** Oh, good session. Let's go. So I mean, does anyone know what session number this is?
+- **Theren:** No. It's 669.
+- **Theren:** National 20 on session 69, Amy and the Queen. I think things are gonna go very well.
+- **Theren:** Locate object.
+- **Theren:** Micah, Miranda. Hello. They're buffering.
+- **Theren:** Wait a minute. There's a queen. Wait a minute. There's a queen. Okay. What do you mean a what do you mean a queen is living in my house?
+- **Theren:** Não, et cetera stering's house.
+- **Theren:** Do you have is your yeah. Is your computer a Mac?
+- **Theren:** I was just asking a question. Sometimes they they don't.
+- **Theren:** Yeah. It's up to that that is the way to go.
+- **Theren:** Theren's gonna change out his traveling clothes into, like, one of his nice fancy clothes.
+- **Theren:** Сла!
+- **Theren:** Know about how big the city? Do you know about how big the city is?
+- **Theren:** Here, pick pick, like, a, like, a popular American city that you think is close in size to it.
+- **Theren:** Is a really bad way.
+- **Theren:** Theren. Oh, oh, you meant you meant oh, you oh, gee. You meant, like, as a group.
+- **Theren:** Probably four ravens and a horse.
+- **Theren:** Oh, that's where it that's where it comes from.
+- **Theren:** Your Highness, you are too kind. Of course, I am yours to command.
+- **Theren:** Jeff, did you didn't say that. Right?
+- **Theren:** Wait. Well, maybe I don't know if Oddlwin is. Said, did you tell her anything about Oddlwin?
+- **Theren:** Jeff, you open your mouth. You should explain it then.
+- **Theren:** Why you're the perfect person to explain.
+- **Theren:** Ви затягували.
+- **Theren:** Appears to be not not much older than we are in appearance. Right?
+- **Theren:** Jeff's that way Jeff's that young. I didn't realize Jeff was that young.
+- **Theren:** Bradley Mulligan has a great comment about that.
+- **Theren:** Forgive me, my queen. I was I my confusion lies in the wording of the law being within the city of Stefan of which I was not. So the fault is mine for not interpreting it as the great the area that is under the reign of Stefan.
+- **Theren:** Is that does my clean does my clean Jess?
+- **Theren:** Didn't I didn't keep any of the pieces of Oddlwin to prove otherwise.
+- **Theren:** I'm not I wasn't touching that.
+- **Theren:** Well, the easy out is just to is just to say that our dad can explain in greater detail about the threat.
+- **Theren:** We don't we don't have to explain that to her. We're not we don't rule anything.
+- **Theren:** Well. I am sure you and Lord Arthur have much to discuss then.
+- **Theren:** That name of that place was.
+- **Theren:** That's almost name of game of Thrones. It's.
+- **Theren:** Would be a city guard question.
+- **Theren:** What like, how big is this chest? Just like is it a normal chest size, or is it like.
+- **Theren:** Just take it I'll just take it up like a normal person.
+- **Theren:** I'm not struggling with it. It's heavy, but I'm not struggling with it. If an average person can carry this, I'm not struggling with it.
+- **Theren:** It is not good to it is not good to quarrel to belittle your friends in front of royalty by.
+- **Theren:** You are insinuating that I am weak in front of the queen.
+- **Theren:** Hi. It's time for us to go.
+- **Theren:** Okay. But it's mainly platinum pieces. Could you give me, like, a split? Or is it just 30 thousand platinum p like, 3,000 platinum pieces?
+- **Theren:** A new thousand platinum. Holy cow.
+- **Theren:** Yeah. But why would I write miss the opportunity to write it? I have 3,005 platinum.
+- **Theren:** That's that's that Southern Indiana education.
+- **Theren:** Это, это, нормально.
+- **Theren:** Magic isn't allowed in the city unless you are authorized to do so, or is it only specific types of magic are allowed or, like because, like, if there are magic shops, then that means somebody is doing magic in the city.
+- **Theren:** See. I see. I see. Okay. Good to know.
+- **Theren:** Definitely would like to check out probably the Quillen Cypher. Therein's kind of an explore mood. He'll probably stop in some, like I mean, he's gonna definitely stop in a couple different magic shops just trying to get a general idea of who's what they what's here and what people have. He's kind of open to whatever but Yeah. He's there I would also be curious in a city this size. If this city does bardic challenges, There's like yeah. There's like yeah. Yeah. There's like there's a couple there's a couple of different ways those go. It's either like a duel between two bards or sometimes it's you play and try to win approval of the crowd kind of thing.
+- **Theren:** That's just that's just something that there would be interesting because it's only something that they could really be found in a place that is large enough to have enough other musicians to warrant it.
+- **Theren:** Need to figure out, well, maybe we should find a place to stay so we can drop leg off the chest. I like her as Carrie and Chester.
+- **Theren:** Iracnaises of Mealth.
+- **Theren:** Oh, yeah. I recognize that.
+- **Theren:** And we were recommended here by the.
+- **Theren:** No. No. The first it's open to the public in month. Are not the public.
+- **Theren:** Do you do lodging for bards?
+- **Theren:** Yes. Okay. I assume it's I would assume the chest weight is more than 10 pounds.
+- **Theren:** Okay. I also was I also was gonna ask a clarification for if I had if I get to spell unseen survey, that would be a violation.
+- **Theren:** Okay. But the other thing is here, it can't fully affect anyone else.
+- **Theren:** Okay. But he couldn't he couldn't but he couldn't carry the chest, which would be the important part. Here's there here's there here's there in his floating chest.
+- **GM:** Alright. Theren. How can I help you?
+- **Theren:** Hi. If you maybe you noticed, I show with my instrument case. I am a traveling bard, and I was wondering if this establishment does lodging for bards.
+- **Theren:** Oh, you're third week. Well, I bet you I can drum up quite the business.
+- **Theren:** 15 standard.
+- **Theren:** Oh, let's talk. Okay. Okay. Okay. A milling roll. A milling roll.
+- **Theren:** We're still in the twenties with that.
+- **Theren:** Persuasion 27.
+- **Theren:** My, persuasion mode is, yeah, my persuasion mode is a plus 16 now.
+- **Theren:** I do. So, typically, I would do two I would do two evening shows for each night. We may be able to work in a lunch potentially. That is something you're interested in.
+- **Theren:** Oh, it's performances. So the lunch for farmers tends just to be well, it depends on the day. It depends on day of the week depending on how the lunch performs. Wouldn't know I wouldn't know if we're in the middle of the week or the end of the week.
+- **Theren:** I'm sorry. That's actually in that case, it didn't if it would've been, a Friday or if it would've been, like, a Saturday lunch, that would've been better. So let's not let's not then let's not let's not do the let's not do the apple juice. See what they're talking about.
+- **Theren:** Well, I will I will say in Elvish. Oh, I'm blanked on that. It was something really sweet. Alma sobre o. Dank je voor hospitality.
+- **Theren:** Wait. You're talking about, like, making the great sword lighter instead of the shield?
+- **Theren:** And that's why I filter by ratings a lot of the time.
+- **Theren:** It takes fifteen minutes to get Jeff out of his armor. Yeah. Yeah. You know.
+- **Theren:** Going to three there. The attach. Two here. I was walking in.
+- **Theren:** I'm near the city, and I'm just perusing the wares. Saw it on the box office in this. I believe I saw you mentioned in the today's issue or in the in the most recent issue of Stepan Press, was it? Stepan no. It's the Stepan issue.
+- **Theren:** Yes. The very Syllen looking owl.
+- **Theren:** An itemized list would be great, actually.
+- **Theren:** And your name sorry. My your name is friend?
+- **Theren:** Sorry. One more time. That rate was.
+- **Theren:** När man betitage sa offy.
+- **Theren:** That kitchen's on fire.
+- **Theren:** Wait. Oh, wait. That voice is the not the.
+- **Theren:** There were a of items that struck my fancy. The spherical shaped scarlet stone. The glove with tightly wound scrolls on it. And then all three of those old tomes. Well, I guess there's the old tome and there's two of them that are ancient. I'm more curious if the two ancient ones look very similar to a tome that I have.
+- **Theren:** Yep. Interesting.
+- **Theren:** Two, one, two,
+- **Theren:** That is a really cool item.
+- **Theren:** There's three tomes.
+- **Theren:** There's the one that I'm mainly interested in is the old one with the silver chain. I am curious if the two ancient tomes have a very similar binding to a tone that I already carry.
+- **Theren:** Okay. Does this also require a two minute? Okay. Just line it.
+- **Theren:** Another curse look. Elder change.
+- **Theren:** Better yet. I can ask a storekeeper. Actually, the first thing I would ask Lorten about are those two ancient tones there. These two here, how did you acquire those?
+- **Theren:** Okay. So I assume the same thing with this, this other tone with this silver chain.
+- **Theren:** Interesting. Because you are aware that Tone Silver Chain is eldritch magic. Right?
+- **Theren:** Wise words. Well, I think I have a couple of things I need to talk to your mother about.
+- **Theren:** Yes. Well, let's start off with the other the the two. You have two very old homes that I am very curious on how you've acquired.
+- **Theren:** You know, that southern country was a what?
+- **Theren:** I happen to have I happen to have a copy. I can. I can. I'll show you. So I'll go ahead I'll pull out and pull up the tone of leadership and influence.
+- **Theren:** I'm surprised the other two haven't been.
+- **Theren:** What kind of sentence?
+- **Theren:** But it's not necessarily but it's definitely not, like, not an adult. Pode ser cíclico.
+- **Theren:** Would you would you mind if I take a more arcane look at it?
+- **Theren:** I am going to test identify on this. Give me more information about the sentience or if that's it's something that's hard for me. Do you have to touch the book? But if it was dangerous to touch, they probably wouldn't have kept it around.
+- **GM:** Right. And also, Lorten. They just bring physically grab and move the book up to you, and nothing seems to have happened to him. You press you or you press identify. You just press the button on your spell sheet. You cast identify into it, and you get the same kind of spiel to your head that Morton gave you just of, like, how the book works. And you do pick up on the fact that there is a sentience to it. As you're casting it casting that spell, the book kind of flips open, and you see appearing on one of the pages a la Tom Riddle's diary. Just, hello, Theren. She kinda look surprised, and, like, she's, like, leaning back rocking in her chair, she stopped rocking and is, like, leaning forward a little bit watching you curiously, but she kinda nods and offers you a quill.
+- **Theren:** Okay. How does she know how to get after that?
+- **Theren:** I will write greetings. To whom do I speak?
+- **Theren:** Oh, not mystics, as in, like, mystics, but m y s t I x, like a person. And, I can't help you to realize it. And who are you, mistakes?
+- **Theren:** I'm actually gonna do something a little maybe different. I'm gonna. Did you know of an archmage called mystics?
+- **Theren:** Before or after his time?
+- **Theren:** Okay. So more.
+- **Theren:** Are you here in the book by choice or by force?
+- **Theren:** I will ask him. And what do you seek?
+- **Theren:** Knowledge for knowledge sake or knowledge for a goal?
+- **Theren:** So he's. Well, I'm a stranger to sentient items and especially accursed tomes. I have encountered a few in my adventuring. Something about it's not it's as you said, it's not malevolent, but it seeks something that it is not comfortable with us knowing. And then archmage, you know, let's see here. Oh, shoot. The battle of the eternal one was how many century? How many? How long ago?
+- **Theren:** That was right around when that would have been around the time silent fought them. Right? So it's a powerful archmage from the last thousand years. Well, Well, madam let's see here. Well, Martin, madam Tame. Much more would you like to learn about this entity?
+- **Theren:** As I start setting up things for the spell I'm about to do, before I do that, I want to try search my memory. If an archmage mystics rings any bells, if he's an archmage within the last thousand years, there is a chance that somebody in Erian may have spoke of him.
+- **Theren:** Statistic, but milling 24.
+- **Theren:** So it's somebody so you're essentially, you're telling me it's probably someone from the under dark. Interesting.
+- **Theren:** Okay. I'll take it. It's a little bit of something more specific that what you can use. Speaking of ten minutes later.
+- **Theren:** 50 gold peas worth of incense. Legend lore is a ritual spell, I believe. So I don't need a spell slot, luckily. Right. No. Wait. It's not no. Wait. Hold on. Legend lore is not a ritual spell, is it? It's not. I have to actually cast it. Right. It's one of things that should be a ritual spell, but then alright. Well, that's okay. Was spell slot. That's fine. Okay. Legend lore.
+- **Theren:** You seem to be in possession of a book that has the soul of a dark elven archmage. That was forcefully put into this dome.
+- **Theren:** I think I might have to take this to the ward. Dark Elven Mages. Trapped in a tunnel? Against their will? You don't think that's dangerous magic to be keeping in the city?
+- **Theren:** And you're selling it, man. It's not a good look.
+- **Theren:** Oh my god. What can I say? Anyway, is there any way I can weasel something out of here?
+- **Theren:** I didn't I didn't say it's deal. Let me try one more. Let me try something. Alright. Let's see if I can get them to how would I get them to open again? Feel like a like a little slight, like, knocking on the book. Hello, mystics, archmage of the Underdark.
+- **Theren:** I'm gonna write it. I'm gonna write it. So when you said by choice, you're we're not being entirely truthful. It seems arrival has trapped you here.
+- **Theren:** You need to get out.
+- **Theren:** I'm doing the answer. Good. Ain't good. So you seek knowledge and power.
+- **Theren:** Being very vague about what you want. Might loosen his tongue a little.
+- **Theren:** I do believe a tongue is what you call a little thing that goes in between the pages.
+- **Theren:** Annat för dessa elever.
+- **Theren:** Yeah. No. I know how much the tome is. I wasn't asking about it. I wasn't gonna I wasn't looking at the tome. I'm not paying $10,000 for an eldritch horror tome that may contain an evil entity. I'm trying to convince this guy to sell it to me cheaper than 10,000 gold. Talked to his mother because he doesn't know what to do. So the mom knows a little bit of magic. Already terrifying enough. Yeah. But she's all. How about you? How about you? No. Help. No. Help. I could sleep. That's bad. It's not a good line of thinking. But.
+- **Theren:** And you and you're certain this isn't something worth waking her up about?
+- **Theren:** Lauren, this tone is looking for a host. Does that sound something that's safe to be here?
+- **Theren:** Breathing curses.
+- **Theren:** The soul that is in this book was forcibly trapped here. Yeah. And do it. Some other disagreement with another dark with another dark elf. Or maybe not a disagreement, but then another dark elf thought, the other dark elf ripped his soul from his body and put it in this book. At the very least, I was and this is just an assumption. I can't speak for I can't I can't I can't speak for him. Some vengeful. I would imagine there's a little bit of vengeance in there. This book did not open up to your mother who was a good aligned individual. Right? You would say it's like in general she tried to do good?
+- **Theren:** Okay. Didn't it oh, didn't speak to her for as long as she's had this tone. So if this was some so using that logic there, if this was an entity who didn't have any malintent, Do you think that if his intentions were good, he wouldn't have opened up to your mother?
+- **Theren:** Well, if you need, I'll wake your mother up and talk to her about this.
+- **Theren:** Alright. Uh-oh. Do take out do take out the stoning glove. Those two, I'm definitely interested in.
+- **Theren:** Okay. So, anyway, we're about to knock on the door of an old grumpy wizard.
+- **Theren:** Dra, dra, dra.
+- **Theren:** It's about mystics.
+- **Theren:** Okay. You have a possessed tome that is looking to is looking to possess somebody else.
+- **Theren:** Eradicating maybe.
+- **Theren:** Yeah. See okay. You know, I'm gonna drop the cell thing here. I'm guessing that selling possessed tomes is something that isn't strictly legal.
+- **Theren:** Did you hear about a conflict with the cult of the eternal one in Petersboro? Do you know the names of those who were involved in that?
+- **Theren:** We were we were we were literally invited to see the queen. Like, how is that not news?
+- **Theren:** I mean, I would certainly like to think so. The maternal one, fighting a nilbog that's causing trouble. What else is that? Oh, right. Yeah. I go see the Lord of Knowledge about another thing. Adam, this is don't I don't I know. Don't. I see my true intention doesn't go above 5,000 gold pieces for that.
+- **Theren:** Alright. This guy killed our kid. Send a message. Well, hey. It's his fault for telling me that in a magic shop, he's not the magic one. You can't use you just let a stranger walk in investigating eldritch book, and that doesn't raise any red flags.
+- **Theren:** Well, by definition, I'm cast or castor or castor for that matter. So what's what are my options? I spend 18,000 gold for a cursed tome, a stone that makes me smart, and a really cool glove.
+- **Theren:** Our eighth down go for a stone and a glove. Syllen, what do you what do you think and what do you know about the dark elves?
+- **Theren:** Okay. You know what, Syllen? We'll try and make this work by a not painful price for a for a cursed tone. Maybe I can maybe I can yeah. I think I can I don't know? Maybe Morgan will be a little easier convinced. Alright. What's the charm? Okay. Let's see. So right now, I'm looking at 18, which is over half of the goal that I just got.
+- **Theren:** I would love to try and get that down to 15,000. Thousand gold discount for buying multiple items. Right. Or we could say 2,000 from the book and 1,000 from the, what you call, the iron stone. Not the iron stone. Love. It's like, do I even need this one?
+- **Theren:** Do I need this now? I have a whole other day I can think about this. Lauren, do holds? Put a hold on it. Your mother is very your mother is definitely very upbeat. Yeah. It's yeah. It's and not a lot not a lot of people I know who have cursed tomes. Let me tell you. Yeah. I know. That's that's coming from a guy who owns two now. So yep. I should just leave.
+
+## Session 7-9-26
+- **GM:** Yes. I that is a work in progress. I am figuring out how to tie it into the general narrative, but we'll find we'll find it. Alright. So last time you guys got to hang out in Stetvin. Jeff, you have some items that are being enchanted currently, your shield as well as your armor. Vy, you helped out with some food going back to your days of rescuing prisoner thirteen from so, so long ago. And Theren is in a battle with an old lady over a cursed book. As of right now, Jeff and Vy are heading off with Plinth, Mika, and the guy whose name I to find a monster that has been terrorizing part of the city, while Fairn is returning to the Mountain and the Bandit Inn, in order to have a bardic performance so that he doesn't have to pay the 2 measly gold a knight. And so we will go ahead and load into our scene here of the city. Alright. Vy and Jeff, we're gonna be starting with you today. You have headed off with Plinth and Arnak and Mika, and this is the section where a lot of the attacks have been focused on. You can kind of place your tokens wherever you would like to stand kind of guard. Flint and Mika and Arnak, we'll all put them down once you've kinda found a spot. Yeah. You could be you're gonna be on the roof. I love that. It's just like say, alright. Let's go keep guard. Jeff's like, alright. Tails of roof. It's a little early for I don't know what the this world's equipped.
+- **GM:** Need to make a spell. We'll make a spell. Theren can help you. You two can work together and make a speak with monstrosity spell. I do have I think what I ended up saying in the past for that is that I will allow you to use speak with beasts, but it's not so much like you're talking to them as much as you can, like, send and receive, like, a general, like, emotion kind of for it. So you can't be like, hey, how are you? And they'd be like, hi, I'm fine. But it's more like friend, and it can be like friend, or it can be like lunch. Something like that. Thanks for the rufus. It's great. So if I you've noticed the creature. Jeff, you've noticed the creature and the crouched individual.
+- **GM:** We go. Alright. We're gonna pause on the initiative. Hold your numbers for me. As we hop over to the mountain and the bandits. Mr. Theren. End Initiative.
+- **Theren:** Stop.
+- **Theren:** I'd be away in the corner.
+- **Theren:** Let's just keep it simple.
+- **GM:** Hi. Oh, you're not asleep. Hi. You're very cute. Can I borrow a desk, please? Un autre complet. Isn't even the right book. I'm so sorry, Hazel. I need I need you move for nothing. Okay. So as you were saying, Theren?
+- **Theren:** Yeah. I'm just gonna, you know, put the case down, click open the latch, and we'll apply mandolin.
+- **Theren:** Can't fire them all. There you go through, like, my you know, your normal tuning sequences, making sure everything's up just enough, and we start playing. Here's an oldie but a goodie. The ring, late one night before the tavern keeper shot his dog. One of my favorites.
+- **Theren:** Alright. Let's see. How are the dice gonna be today? Okay. We're continuing to be milling. I'm gonna look at what my new what my new number is. 22.
+- **Theren:** Molandro. Quick show of hands in this room. Does anyone know a Molandro?
+- **Theren:** Okay. Now in all seriousness, in my memory, have I ever heard of a dark house bar named Mulandro?
+- **Theren:** I see. I see. It's like.
+- **Theren:** I'm just gonna, like, lean in and whisper his ears. Like, you know, it's bad manners to encroach on another artist's performance.
+- **Theren:** Well, let's see that.
+- **Theren:** Like, I come on. I guess I should I should say a new no introduction, but apparently, I am Theren the bar.
+- **GM:** We have the battle of the bards between Melandro the great and Theren the bard. And he, like, he emphasizes and doesn't really say the r very much as he says. The bard. And he will string his he will prepare his loot, and you will prepare for a battle of bards. Have you go ahead and roll initiative as. Hebben 2.0 m fight.
+- **Theren:** Oh.
+- **Theren:** There's yeah. There's nothing I really need to see for this. I know how I know how I don't need to see how big the room is to cast.
+- **GM:** Fiftying seudo. And I should have done this earlier, but I forgot. You will also see her afterwards seemingly surprised by the whole ordeal, so they forgot to do this beforehand, which should be fairly familiar to you. She's gonna reach her hand out to you, and you feel a tether almost connecting the two of you as you are now hunters marked. That is it for the individual there. Theren, Go ahead and give me a performance check. Malandra will be going right after you. With a seven, you are next. Yes.
+- **Theren:** Okay. Well, we're gonna upstage a bar. We're gonna upstage a bar, I think. Yeah. Maybe not that role. 19.
+- **Theren:** You don't I know you don't reroll it with advantage.
+- **GM:** Okay. Alright. It is gonna go ahead and there or they're gonna go ahead and try to break free at the end of their turn. That is a 13, though, even with advantage. So they are still held. Very nice. Theren, it's your turn. You were upstaged a little bit, and he's kinda glaring at you as you're playing. Go ahead and give me another performance check.
+- **Theren:** Let's not set. We must set we must set the trap. That needs to be set. Looking good. The roles are helping this. 18.
+- **Theren:** 11. Oh, wow.
+- **Theren:** OK.
+- **Theren:** Yeah. So if I'm a hapry, that makes you what? The earth's taint. Start off with d 20. You roll a d 10.
+- **Theren:** Subtracting the read from that.
+- **Theren:** $30.30 for an AC is ridiculous. But to be there, still $12.30 on something. Yeah. But you know you're right.
+- **Theren:** The pilot one's 40.
+- **GM:** Silvery barbs is gonna roll their save again. That is a 24. So I think they still succeed. So they are no longer paralyzed and are very mad, but can't really do much about it because it's the end of their turn. Back at the tavern. Oh, yeah. You can give advantage to someone. I'll let you decide that there. Back at the tavern, Theren, it is your go.
+- **Theren:** We all baby. She almost as high as I can roll. Oh, right. Wrong model. Right. Right. Not the plus. Right.
+- **Theren:** I'll get I'll give him this I'll give him the tie. I'll give him the tie right now. It's like, well, that is that is quite odd that you can have a tie. I'm literally carrying a sword. You didn't happen to know of a mage named Mystics, would you?
+- **Theren:** So this book.
+- **GM:** Anything else from you, Vy? Alright. She's unconscious. Let me see real quick. Yeah. Okay. Didn't die immediately. Theren, it's back to you. Back to you already. As you're performing, you're just tied with Malondro, and you feel like the end of the performance is drawing near.
+- **Theren:** Okay okay, tá 1 57.
+- **Theren:** 27.
+- **Theren:** Is this the last batter to have another round?
+- **Theren:** Okay. It's like, what price you say? Well, let's see. Normally, when I beat another bard, I take their strings. I think I might make an exception for you if you tell me what you know.
+- **Theren:** No. I don't need any cutting words. I'm just I am there's a reason that Theren doesn't introduce himself with any grandeur. He is there in the bar. I let my performance speak for my work rather than say, you know, something like, like, the extraordinary.
+- **Theren:** Italy. Not like a middle. Oh, but lucky.
+- **Theren:** It's like you guys are professionals or something.
+- **Theren:** 26.
+- **Theren:** Okay. I've got something. I've been working on this. You come in here to steal my show and say it's all for fun. You lost this about the moment you picked up your lute to strum. You may be famous around these parts up and down these streets and ends, but calling yourself a magnetism don't you think is stretching the drum a bit thin. Maybe next time you'll think twice before you try to upstage your fellow man. I'll tell you now you son of a no, I'm the best that's ever been.
+- **Theren:** Will take I will take my mouse.
+- **Theren:** What do hear me?
+- **Theren:** I wrote it I did write that down.
+- **Theren:** Euro neutraal.
+- **Theren:** One moment, sir.
+- **Theren:** Did you do you not know someone who has a pretty gross?
+- **Theren:** Jag behöver inte göra allt, säg kanske.
+- **Theren:** So what would a rate for pay per view? I'll hand them 20 gold. It's like, I want flyers. Yeah. Make them I can't remember this guy's name. One night one night only. Here at this tavern tomorrow night, I want flowers. Can you take care of that for me, Marge?
+- **Theren:** Let's see. I've gotten one assignment. Well, I have information to acquire four strings to get.
+- **Theren:** Where this is all I get.
+- **GM:** He just had an epic bard battle with Oddlwin. Alright. So we're gonna jump back and forth between Theren and Vy. And then, Jeff, if you think of anything you wanna do, feel free to speak up, and we'll pop over to you as well. But we'll start with Theren heading to Mulundro. We'll say he's in this room here. Oh, come on. Sorry. My Discord's being weird.
+- **Theren:** I guess as I walk in the aisle, I'll drop the 15 goal. I was like, should've had me in the bigger room. Keep going.
+- **Theren:** I'm the magnificent parts these days. It's all the show all the show all about the show. It's always about the show, which is true. It is about it is about the show, but if you're gonna it's like if you're gonna call yourself the magnificent, you better live up to it. Why I am just simply the large.
+- **Theren:** Maybe I could work on the branding a little bit.
+- **Theren:** Yeah. That's what I was saying. Like,
+- **Theren:** I'm knocking first. I am knocking first.
+- **Theren:** I'll insert the key. I swear. You know, if I swear. All his clothes aren't on. I'm gonna I'll open the door. How the heck did you get behind me?
+- **Theren:** So I've recently come across an individual by the name of mystics of some import there seems to be of some importance of some importance, but alas, I know very little about this individual. The only things that I know is that he was a he was a drow archmage who got trapped. Yes. I am.
+- **Theren:** Never said that. I never mentioned anything about the tone.
+- **Theren:** Oh, so your typical witch story? Now I think about this, really how many how many ways other lit stories go. Why there's not that.
+- **Theren:** That's Caroline individual. Hellen ni en present nu?
+- **Theren:** Sounds as above so below then.
+- **Theren:** Oh, I was reading a I came across so my my mother is an archmage herself over in. So I had special like, had special access to items and tomes, which on a recent trip home, came across an individual came across the mention of this individual's name. And not knowing much about it, and I, being privy to certain magical gifts myself, was able to uncover a little bit of information about. But alas, I can only like, magic can only show me so much. So I thought, hey, here's a drow bard. Don't see too many of those. If this is a drowish individual, surely they would know a story about an arch a great archmage with perhaps a tragic end. Take an opportunity.
+- **Theren:** That's fair. What time am I on this one?
+- **Theren:** Oh, I'm sorry. Why?
+- **Theren:** Yeah. I feel like I feel like we've let the genie out of the bottle here.
+- **Theren:** It's cute. It can be wanton destruction.
+- **Theren:** The intelligent creature body.
+- **GM:** I love that. So you you tap on it, you activate it, and you see a little it transforms into a little mechanical teddy bear. It walks around and will assist with feeding and caring. Alright. So you're heading up with the baby to go find Theren. Just wanna check-in with you, Jeff. Is there anything that you were doing at this time?
+- **Theren:** That's why I think he was so low. I forgot. I forgot. That's what was trying to was like, wow. 19 hit? That's wild.
+- **GM:** Yeah. He he gave his shield to get enchanted. His armor went to get enchanted. I thought this. I was like I was like, this is an inter this is gonna be an interesting combat. Alright. Theren, we're back, with you, Malandra, I will say. I like the cut of your. I do have some various items for sale. I'll just leave this with you, and he'll hand you over a little slip of paper. Feel free to look at the oval, and I'll give you just I have descriptions of what I can acquire for you. I do not say this on me, but I can acquire it for you. If you have any other do you have any other questions?
+- **Theren:** I've other only requests. Well, maybe no request. But if you happen to know of. Other performers who perhaps could be taken down a peg. Send them my way.
+- **Theren:** That, we have an important.
+- **Theren:** How much would I know about? Would there know about drow.
+- **Theren:** Then I will say in Elvish as I am leaving, may the moon dancer bless you.
+- **GM:** And then he will respond. Do you speak under common? Okay. He'll respond in under common, but you get the gist of, like, it end with you or something along those lines. It has that kind of feel to it. Those aren't the exact words he says, but he will close the door on your way out. And as you turn around, Theren, you see Vy holding something big in her arms.
+- **Theren:** Didn't know you were a mom.
+- **Theren:** I'm sorry. Come again?
+- **Theren:** Install its kit?
+- **Theren:** Var cut you have.
+- **Theren:** Unlike me who needs a mom a lot.
+- **Theren:** Well, sounds like you've had an exciting trip. Somehow, somehow, some ragged off and decided to try and ups upstage me on my own show and, well, Not well, they left with what literally had their dignity still.
+- **Theren:** But the oh, I mean, I mean, yeah, can ask almost anyone down the tavern. They'll tell you. I did find an interesting magic shop. Might have some interesting items if you guys are interested.
+- **Theren:** One of the items I actually thought might be really good for either you or Jeff is they have this glove that allows you to store spells in them, which you can release when you hit something.
+- **Theren:** They have a whole bunch of other cool stuff too, but I thought that might be worth checking out.
+- **Theren:** We'll be we'll be back here at the same time then.
+- **Theren:** Is my a morning person?
+- **Theren:** It's a trauma.
+- **Theren:** Oh, actually, let me check this. Actually, I'm gonna look at the guy's business card. Actually, I forgot to take a look at that.
+- **Theren:** That's fun. Man, man. Okay. I think he probably did a very magnificent. There at least is an enchanter.
+- **Theren:** Yeah, crap muffin. Because I so, Vy, there's a code when you are a performer. When you are booked for an event, that is your event. Other performers are not supposed to hop in on your event, and he tried to hop in while I was performing to I mean, he looked at the what kind of thing. That's not how that worked. This was my gig, and he tried to hijack it.
+- **Theren:** That's just called crowd work.
+- **Theren:** You can comprehend it. He's so smart.
+- **Theren:** Hey. So, basically, oh, man. Shoot. I think that's the cutoff for the last spells.
+- **Theren:** 3 or what?
+- **Theren:** Oh, is that why you hang up all of us?
+- **Theren:** Death grass gloves. He's got a dancing rapier. What if he's a fly? Spider's kiss? You still have a wand of wonder?
+- **Theren:** Oh my gosh. That's hilarious. That's a great interview.
+
+## Session 8-6-26
+- **Theren:** A great speed should be UI. Great render. Oh, okay.
+- **GM:** That is true. You did say that you would help for the dinner or lunch rush, one of the two. So we can we'll have you do we can have you make some more of those rolls. And Theren. What you wanna head back to the. A lot of things you wanna do. How about. That's fair.
+- **Theren:** A lot. I mean, there's a I mean, there's a there's a lot I'm trying to there has got a lot of well, I don't have a lot of things I want to do. I have a very specific goal, but the way to get there, don't think it's feasible in, like, sixteen like, in, like, eight you know, like, ten hours. Does this place have a bank? I can take out a loan?
+- **Theren:** Gaat u de trein?
+- **GM:** Theren's an epo baby. Jeff is kind of a prince, and Vy.
+- **Theren:** Actually, the first person I wanna talk to would be Malandro. There was one item I wanted to get from him.
+- **Theren:** Just don't know what the heck there would offer as collateral.
+- **Theren:** The blacksmith?
+- **Theren:** No. Now the thing is sometimes I make sometimes I take notes of that, but there it wasn't present. So I probably didn't put down the specifics.
+- **Theren:** This would've been session this would've been this would've been two sessions ago.
+- **Theren:** It's called Old Man Smokes.
+- **Theren:** Name of the place if you wanna search.
+- **Theren:** You think we don't think that's we think that was that was that the cost of it, or is that the down payment?
+- **Theren:** Looking as plate mail on this.
+- **Theren:** Ridiculous. Just like immediate death. Let's see. That will be that will take me days. Well, probably do develop normally 1,500 until 3,500 will be will do deals. So it sends multiple items. 3,000 gold pieces for both.
+- **Theren:** Just I just searched for old man smoke and that and that got me to the right spot. It's online. It's hold on. Can actually tell you. It is on line 3 zero 6.
+- **Theren:** It's wind 3 6 jag har timestamps servitysex.
+- **Theren:** Excuse you. Don't the AI will not take away my searching power.
+- **Theren:** I think it was a was it a bonus, like, a bonus action flip.
+- **Theren:** On date de la vérité de l'employeur, monsieur.
+- **Theren:** But you're talk okay. But okay. I see I see what you're talking about.
+- **Theren:** It means you can't you can't use healing words to try to use it.
+- **GM:** Yeah. Looks like what the thing you bonk. The big bonk. The spiritual bonk as it were. Alright. So you are hanging out now, perusing, and waiting. And we will head over to. Set over to Theren and then Vy. If you're thinking about if you wanna go to the library, if you wanna go to Sill and Cypher. Mr. Theren. That's oronting you're chynne speak with. Lolth:, Lolth:, thank you. Okay. You do still have a key to his room.
+- **Theren:** I definitely knock very loud. Like, not like, not super loud, but politely.
+- **Theren:** Yes. I was going through your catalog, and there was an item that piqued my interest. I believe the mic I believe my card called them dancers boots.
+- **Theren:** It's a first century. It's a common item worth a 100 gold pieces. Can't I can't tell you the page anymore because it's not in the image.
+- **Theren:** Yep. That's what I'm interested in.
+- **Theren:** Correct.
+- **Theren:** Sounds good to me. I also have an other site. Let's say, profound patrons of the arts here who might be looking to sponsor a Varn.
+- **Theren:** Unfortunately, we are out town, but probably early tomorrow, not end of today.
+- **Theren:** I just find, unfortunately, find myself strapped for cash looking and hit things well on my. So, unfortunately, I don't think I can get everything I want while I'm in town, so I might have to wait for another trip.
+- **Theren:** Perhaps we will. And as I mentioned before, as I mentioned, yes, I if I if you ever encounter somebody who needs to be taken down on Pike, send them my way.
+- **Theren:** You know what's nice? I haven't paid them yet.
+- **Theren:** We'll see if he forgets.
+- **Theren:** It's mounting the bandit.
+- **GM:** Yeah. I'm gonna say at this point, don't I believe Theren would have already spoken to Malandro, and it's probably on his way to spell or cipher and scribes. I think that Vy you might catch Vy as she's walking, also on the way to Cypher And Scribe, but she's coming from a place that's kinda closer to the town. So you'll hear it just very faintly into your earpiece by.
+- **Theren:** Kinks and topless.
+- **Theren:** That's right. That's the island.
+- **Theren:** Fancy running into you here.
+- **Theren:** Well, you know, just outright errands.
+- **Theren:** Duetting is a strong word. It was a competitive performance.
+- **Theren:** Okay.
+- **Theren:** Hold on. Hold on. Hold on. What so you have been putting those posters up or you have not been putting those posters up?
+- **Theren:** Okay. Okay. Well, I appreciate I appreciate that. I appreciate it. Oh, yeah. Yeah. Absolutely.
+- **Theren:** More to that. Right? I only want Hall Of Herman.
+- **Theren:** Yeah. Well, hi. This is more this is Vai.
+- **Theren:** Had a lovely discussion yesterday.
+- **Theren:** I had to put another barge in this place, try to steal my show.
+- **Theren:** We call we'll be calling him Lolth:0.5 mediocre from now on.
+- **Theren:** You should come to the performance night then and see how mediocre I am.
+- **Theren:** No.
+- **GM:** I think how old is Theren?
+- **Theren:** Editie.
+- **Theren:** Martin doesn't know magic.
+- **Theren:** Oh, he does all. Well, he didn't show it.
+- **Theren:** There it is. Some session talks. Scroll up until you find the pictures. Yep.
+- **GM:** Let's see. And she'll, like, stand herself up and pull out a wizard staff, basically, that she's using as, like, a walking stick and kind of shuffle her way over. Let's see. She'll almost like think about hip checking Theren, but then decide, it's not worth breaking a hip. He's so bony. And she'll, kinda walk over to the main center where you saw that book, and we'll pick up, the tome. This is a wondrous bestiary. This is in a different book. Lovely. But I have that book right here. Gotta love I truly do love these books. Like, the shops in this are just fantastic. Okay. Okay. Wondrous Beastier. And she'll say this in character, but I say it out of character so we don't have to guess at what it is. This magic book contains descriptions of a seemingly infinite assortment of creatures. You can reference the book whenever you make an intelligence check recall information about a type or subtype of creatures, such as elf, a dragon, or zombie. When you do so, double your proficiency bonus for that check. Instant recollection. The book has three charges and regains all expended charges daily at dawn. As a bonus action, you can speak its command word to magically recall information about a creature you can see within 30 feet. Choose one of the following pieces of information to learn. Number one, the creature's AC, maximum hit points, and speed. Option two, the creature's ability scores and saving throw proficiencies. Three, the creature's damage vulnerabilities, damage resistances, magic immunity or damage immunities, and. Condition immunities, if it has any. Next one, which actions the creature has, though not the exact details of those actions. And finally, any special qualities and defenses, such as legendary resistance or magic resistance. If the creature has statistics beyond what is typical for its race type or subtype, such as a goblin with special actions and additional hit points, you may not be able to learn those unique statistics at the DM discretion. Is this maybe something that you would be interested in, dear? It is quite an interesting thing. I will say as well, this item does require attunement, and she will say that.
+- **Theren:** It's hard it's hard to say. It's not really overhearing when I'm in the room when it's happened.
+- **Theren:** No. I told her to put things on hold because I was coming back.
+- **Theren:** Это полное.
+- **Theren:** I can cast power. Not yet.
+- **Theren:** Why can't we have just a nice relaxing trip in town?
+- **Theren:** Okay. Well, that's maybe something worth investigating then. That's a lot. That's a lot. Okay. Okay. There are a couple of items that I know for certain ongoing people this time. I think that Ruby. I am the stone of intellect.
+- **Theren:** Oh, sorry, Sarah. The redstone. I am really interested. I'm all I'm really interested in those old books. I, unfortunately, don't have the funds, but maybe we can make some more retry.
+- **Theren:** Isn't that, like, hold on. Isn't that what we got celebrated for?
+- **Theren:** Only two.
+- **Theren:** Understood.
+- **Theren:** Okay. Yeah. Yeah. 200 yeah. Yeah. Absolutely. 200 gold. There you go. That's what's $202,100 platinum. Okay.
+- **Theren:** Yeah. We might we might do some quick investigative work while we're here. But we have a we have a we have a shit catch. Oh, I will say, perhaps we can come to storm. We acquired this coin from a pirate. Inside of it well, the coin when you sleep on with the coin under your pillow, it puts you to an extra mental space with an individual name. I'll hand over to an individual named Nalsam. From what I understand, he is some he's a devil or he's devil or he's gonna get trapped there because he may rant off or something with one of his daughter. So he's trying to pay off the debt essentially. But the only way he can do that is by selling items through his store that can only be accessed through drinks. Help this guy out, and maybe I might be able to get maybe get a favor from him later. I'd be curious if you'd be able to implement some sort of like rental system or something to help him. Achieve his goal.
+- **Theren:** I may or may not want 5% of its take.
+- **Theren:** It's fine. I can work some I might be able to work something out with them.
+- **Theren:** This isn't my first time I've dealt with devils.
+- **Theren:** Not in a not in a bad way.
+- **Theren:** Will do. Do you know where I could get a large quantity of incense, like magical incense?
+- **Theren:** I'll need to stop. I will definitely need to stop by there and pick up something. Do they also do, like, self driving?
+- **Theren:** Scroll of quickening.
+- **Theren:** Okay. So, essentially, it allows you to cast the spell skills of bonus action or allows you to read really fast.
+- **Theren:** See. It's cracking a spell onto it. I see.
+- **Theren:** Oh, sure. I'll take that.
+- **GM:** Alright. So let me write down really quick some items that have been purchased. First of all, Jeff's shield. I'm not gonna make a new thing for your armor. Just know it is, I believe, half of its normal weight. Or have the armor requirement for it. So Jeff Shield, I need to make a new one just to clarify the bonus action. We'll know, but just to have it on in writing. Theren has picked up the tome of mystics. Have fun with that voice in your head. Sorry. Yeah. Go for it.
+- **Theren:** Well, okay. One last note. I will make sure that right now that I still have the coin for Nelson.
+- **Theren:** Jawel, log je hulp uit.
+- **Theren:** Where did you where did you where did Jeff say where he encountered this? Of course, he didn't.
+- **Theren:** I would assume he'd be heading back. He didn't say he was going anywhere else.
+- **Theren:** Nope. Just there.
+- **Theren:** Ja, aber.
+- **Theren:** I'm going to acquire a thousand gold pieces worth of spelling and 2,150 gold pieces worth of incense.
+- **Theren:** It's a good looking bird.
+- **Theren:** Gotcha. Well, since he did since he did say where he didn't say he was doing anything else, would assume back to the tavern. But as we go, I'll take out my loot. I am going to advertise.
+- **Theren:** Hello. Can you send me can you send me the text for the tome of mystics when you get a chance to?
+- **Theren:** Day two? Okay. Four assets. What's my performance modifier? It's not the super high one. It's the other high one.
+- **Theren:** Oh, it's hot. First one's a 22. Other one's a nat 20.
+
