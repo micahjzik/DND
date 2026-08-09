@@ -1,849 +1,173 @@
-﻿# Vy - Chronological Events  > Events are organized by session date. Transcript wording is lightly cleaned; entries preserve the chronological order of the source transcripts. 
-## Session 5-15-25
-- **Jeff:** We're muted. Hazelnut latte's getting in trouble.
-- **Jeff:** Was trying to tell you and then I realized I was muted.
-- **Jeff:** I can very easily.
-- **Jeff:** We do have one
-- **Jeff:** You say that? To my ear.
-- **Jeff:** Yeah. Will in a second. Sorry.
-- **Jeff:** Get paranoid with tornado watches.
-- **Jeff:** So,
-- **Jeff:** Okay. Last time, we were we started at the I'm sorry. We started with the place with the drinks that were really good that Vy loved and wanted to take more of, but ultimately didn't. We went to the garden that was there, and we went through the chapel, which had a former sergeant who now is, like, a worker for the temple of the god of war that I can't remember his name. Doesn't rhyme.
-- **Jeff:** And he sold potion things that we could buy that were, like, higher quality because of the stuff grown in the garden there. And we couldn't steal because that's the thing still in the city. So we went outside, and we were like, how are we gonna go inside the place that we need to go into? And then, I was guilted Zane, like, we've never seen you play. Are you really a good player? And or Theron. And Theron had to go prove himself in city center's area and make a few pieces of gold. And then Theron came up with some great ideas on how to sneak into the city hall area. And Vi and Jeff were like, but Jeff was invited in, so let's just walk through the front doors. And so we walked through the front doors, and Baron Mayer guy was trying to be all serious. Like, I've never drank. But
-- **Jeff:** Soldiers gave him away because they were laughing, and we convinced him or we were telling him our, like, things. And at some point, we were like, well, would it hurt to just tell him the truth? And so we basically told him the whole truth. Like, we're there to look at this old temple that was here, and he was like, the temple's gone. And he brought up brought up this, like, really old stone guy. And the stone guy was like, the relics are somewhere, and we were like, we'd like to go see them. And Baron Merrude was like, what if you go track down the piece of things that are haunting the city at night with stone duty? We were like, cool. So we went, found hiding spots where they show up, and then I put a hunter's mark on one of them, and we're following them to see where they come from. So we can try to close that portal thing off. And stone guy hit himself into the ground during the battle and came back out at the opportune time to follow the guy.
-- **Jeff:** Thank you. I don't know at all. Okay. She's, like, stuck. I don't know the names of anybody at all.
-- **Jeff:** It was what it happened to say? That is just they say ready to pair. I'm in He's saying it's
-- **Jeff:** Wants the PIN number, but
-- **Jeff:** I mean, really, like, really far away.
-- **Jeff:** Only a little, very far. I would like to go up over the bridge to slowly follow from a distance and try to, like, sneakily follow it.
-- **Jeff:** Vy
-- **Jeff:** Moderate distance.
-- **GM:** Alright. Acros will kind of bring up the rear following Theren then moving at his slow little old man pace. As you're walking, Vy, you hear a voice kind of in your head.
-- **Jeff:** Yes. All knowing.
-- **Jeff:** Did I use did I use blades of gray? I don't know. Okay. Well, I wanted to hit twice and or multiple times. And so with my two swords, I can go multiple times.
-- **Jeff:** Got five.
-- **Jeff:** I would never forget you.
-- **Jeff:** A good question. Is it?
-- **Jeff:** All of us give a perception check?
-- **Jeff:** 19.
-- **Jeff:** I'm in the front. So
-- **Jeff:** Yes. Cool. Dozer is with me.
-- **Jeff:** Oh, is he four feet, three feet?
-- **Jeff:** I know you said art, and I was like, man, that's a new character.
-- **Jeff:** It looks bad.
-- **Jeff:** I'm so That's so funny. Alright. Well, let's see. What are my ranger senses telling me?
-- **Jeff:** Wanna look I would still Vy is looking straight at this wall and going, we gotta go through this somehow.
-- **Jeff:** Enough. I guess we've I'm gonna follow this track.
-- **Jeff:** Down? Yeah. Okay. Down. Hopefully, it comes around and burns.
-- **Jeff:** This is, like, entering a ton more of a tunnel.
-- **Jeff:** As I'm following, do I can I roll do some kind of roll to make sure I'm still, like, not being super loud and just kinda not sure or anything?
-- **Jeff:** 17.
-- **Jeff:** We're gonna just go down this way. And as it gets in here, I kinda just wanna, like, glance back and forth.
-- **Jeff:** 18.
-- **Jeff:** Okay. Buying it's distracted by shiny.
-- **Jeff:** Go see what shiny is.
-- **Jeff:** The Acros.
-- **Jeff:** What are the lost property laws in this town?
-- **Jeff:** Wait. Do I do we hear that?
-- **GM:** You're nearby, yeah. So if you followed, absolutely. I mean, if you just stood there, probably not. But if you followed Vy and Akros when they went through.
-- **Jeff:** Did not. I'm allowed it. So to be clear, if I take this, I can't be turned into stone and wait for trial.
-- **Jeff:** Okay. I take it.
-- **Jeff:** He said roll strength saving throw.
-- **Jeff:** That a thing?
-- **Jeff:** Alright. So if it's I have plus nine.
-- **Jeff:** I auto passed. What be nice?
-- **Jeff:** Okay. So I go back to going down and around.
-- **Jeff:** So I thought you said these were abandoned.
-- **Jeff:** Over these years forward.
-- **Jeff:** K. I'm gonna keep going forward, but I'm going slower now, more cautiously of the, like, recently overturned rock.
-- **Jeff:** Do I feel
-- **Jeff:** Would does my Ranger senses tingle?
-- **Jeff:** Like, do where do I what do I You still wanna go this way, don't you? Yeah. Am I still wanting to go the same direction?
-- **Jeff:** Can we
-- **Jeff:** Get to a stopping point. I'm assuming we're gonna next, like, ten minutes just kinda exploring a little bit, which
-- **Jeff:** Okay. That's my fault. I don't wanna make the call.
-- **Jeff:** Parents concentrating really hard on it.
-- **Jeff:** Okay. So these circular tunnels, are they big enough that I can walk through, or do I still have to follow the track?
-- **Jeff:** Okay. Are they big enough for Jeff to walk through? That's me.
-- **Jeff:** Okay. Well, then I'm gonna just follow my spidey my ranger senses. Alright.
-- **Jeff:** So, like, as I'm still following Miranda or Vi. As I get to hear what is green stuff?
+﻿# Vy - Chronological Events
 
-## Session 5-25-25
-- **Jeff:** Dane's character was there the whole time. You should know.
-- **Jeff:** Spot. No. %. No inaccuracies at all. No. Honestly, so we tried to keep it very short after you left because we didn't really wanna do much. And the bot died. And the bot died, so we're messing with that. So, yeah, we went into the mines. We were following the tunnel, and then you left, And then we just dicked around in the tunnel touching rocks for, like, twenty minutes. We came to a sand garden that was, controlled by Big rock. A big rock. And the big rock said, don't touch my sand. And so Theron turned into an owl and flew us all over the sand, and we didn't interact with it at all. And then we entered this room and ended the session. Did they give somebody No. Maybe? I don't know.
-- **Jeff:** I'm sorry. I took the marble elephant. Apparently, we got a marble elephant, and then we so I guess we could technically turn around and see the rock monster technically from where we're standing, if I understand geography correctly. But then we came into this room and then immediately ended the session. We know nothing about this room. You named all of the symbols, and I am blown away.
-- **Jeff:** He's like, yeah. That's the symbol for this. And I was like, is it? Which one? I still don't know.
-- **GM:** Okay. So you just see this symbol there. Vy, I'll say you do remember because Vi, I think, was the one who had the ring. But you do recognize that the ring the individ the old man wore that you saved from being stolen, appears on the shrine there. The shrine itself is made completely out of stone, and you can see various gemstones embedded within, the shrine itself. Directly to your right, just over a crumbling wall, you can see a, simple stone shrine with purple, candles and various cobwebs kind of strewn about it.
-- **Jeff:** This one you're talking about?
-- **Jeff:** I was gonna honor instance wish taker to match cider symbol, I presume.
-- **Jeff:** It not the spider queen that Instance serves?
-- **Jeff:** Would like to look to check to see.
-- **Jeff:** Well, I will pick is Theren.
-- **Jeff:** I do a stay active.
-- **Jeff:** I think I will need more deals before saying yes.
-- **Jeff:** You want me to vanquish the eternal one?
-- **Jeff:** That was on our hit list. If the rest of the group is in, we can do it.
-- **Jeff:** Oh, oh, I take the sword.
-- **Jeff:** You're not switching it? Nope.
-- **Jeff:** You're not touching it. No. I'm good. Jeff learned a lesson.
-- **Jeff:** Just said neat, and he walks away.
-- **Jeff:** Muted somehow.
-- **Jeff:** See. I thought you were talking. Slice.
-- **Jeff:** He would. But he didn't have to see other alternate. I'm not noticing.
-- **Jeff:** Was saving his death.
-- **Jeff:** K. But what don't you I was gonna say, it's like all of them.
-- **Jeff:** So you said we had almost all of these except or.
-- **Jeff:** So we got change stuff to other stuff, and then we make that stuff be like different stuff. And then we do a thing to that stuff, and then it protects the stuff. Somehow it also knows all the stuff.
-- **Jeff:** They are. They are.
-- **Jeff:** Ellipse wants to come out at this point. Same thing. Well, let's see. Once you say that symbol is familiar, Was on the ring, and then also say that Istan wants us to kill, the eternal one.
-- **Jeff:** Internal one. Yep. Houston would like that to happen so she can be reunited with her god. Mean, he was kind of on our shit list anyway. Right?
-- **Jeff:** Well, we're already part of the way to God faith, so. Oh, shoot. Hey. I forgot to tell you. We got a new piece of God's Bane. Can I pull that out for him, Jacob, and hand it to him?
-- **Jeff:** Is Detect Magic still up right now? Right?
-- **Jeff:** We kinda just found it in the cave system. We did weird, like, searching spells, and it and it found that.
-- **Jeff:** No. It is. You should hold on to it. It's very important.
-- **Jeff:** Add it to the other ones we have.
-- **Jeff:** Because you have a bag of holding. It's technically a stone, I think.
-- **Jeff:** We're just playing with.
-- **Jeff:** I understand.
-- **Jeff:** I got a rock.
-- **Jeff:** Wait. Are we Varn we positive that the other piece of God's being gives off all of the schools?
-- **Jeff:** They weren't stone.
-- **Jeff:** It is official.
-- **Jeff:** Rock has derailed two sessions.
-- **Jeff:** I'm still on the fun train to do.
-- **Jeff:** I didn't hear that. I'm so sorry. Yeah. That was on the ring from the guy that Micah stopped the thief grabbing. This one. The Yes. The reason we got into the Baron's place I bet you.
-- **Jeff:** He stole the ring with this symbol.
-- **Jeff:** It is a stone shrine with pieces of metal sticking through it and gems inlaid in it. It looks very pretty.
-- **Jeff:** Do we know what that is? Yeah. We sure do. We do. That's when we stole the thing that I keep thinking is part of God's thing but wasn't. It was my ex's treasure kept in a cave.
-- **Jeff:** Lightsaber.
-- **Jeff:** As long as it isn't there, we're fine to go over. Wait.
-- **Jeff:** Oh, so we wanna go we don't wanna go over here with this. We're all gonna poke this queue.
-- **Jeff:** It's poking a cube. I'm hiding that. There's four of us and four sides of cube. Honestly, we all could poke.
-- **Jeff:** Well, technically, one of them isn't showing. We can't poke it. How tall is this, I guess?
-- **Jeff:** Oh my god. It's taller than.
-- **GM:** It is taller than new Vy. There's a pedestal that kinda boosts you up there a little bit or stairs.
-- **Jeff:** I mean,
-- **Jeff:** Gonna say, can I take out my, like what is it called? Javelin of lightning and just poke the cube from, like, a small distance?
-- **Jeff:** Silence. Wait. Is Jeff smart enough to know that?
-- **Jeff:** Yeah. Silent.
-- **Jeff:** Yes. Just say it out loud.
-- **Jeff:** Sure. I'll say that out loud.
-- **Jeff:** Theron, the cube is evil.
-- **Jeff:** The cube asked me a question when I poked it and I answered the question and then it tried to kill me. Or something mentally disable me.
-- **Jeff:** Vaccines can't, dude.
-- **Jeff:** Theren it's going up to him. I was like, okay. Maybe it's not that bad.
-- **Jeff:** Your bill. The viability.
-- **Jeff:** I'm just saying random things over here. It's fine. I said what was the first thing I said? Inflation. That is a good one.
-- **Jeff:** What is so fragile that it breaks at the mention of its name?
-- **Jeff:** It I got the feeling that it just didn't like my answer, not that it was wrong.
-- **Jeff:** We hear the Jeopardy music during this time?
-- **Jeff:** Go check out the other shrine?
-- **Jeff:** Hey. Fred. You know about that thingy, and why did it make our friend disappear?
-- **Jeff:** In Harry Potter universe.
-- **Jeff:** By saying inflation? I wonder what he was asked. You wanna say hi? She didn't know. She's gonna run that, like, Hubby. Can I see what this TriNet is?
-- **Jeff:** I poke this shrine?
-- **Jeff:** Vy is going to come up to this and touch it.
-- **Jeff:** Oh. I know the correct answer. Do you I know the correct answer for not this puzzle. A creepy doll,
-- **Jeff:** Okay. Wait. What's the answer to that one for you? Saw. That's right. Can I can I walk right here and hold Akrose hand and then touch this?
-- **Jeff:** Oh, okay. I guess I'll retouch it.
-- **Jeff:** It didn't load.
-- **Jeff:** Not gonna lie. I'm not gonna lie. That was a very happy accident, but I'm so happy it happened.
-- **Jeff:** I wanted to put the duck on the other map as it was changing. And as it changed scenes, it was in that loading thing, and the duck was still there. And then as we came to this new map, the duck just stayed where I had to accidentally place it, and it just happened to be in the one spot that wasn't blacked out.
-- **Jeff:** And also my COVID just happened to be big enough to be seen.
-- **Jeff:** That Lies to be?
-- **Jeff:** Didn't think lying was gonna be the thing I had to do today.
-- **Jeff:** Way do we go from here, guys? Oh, where's here, guys? It's a temple within a temple I was sold.
-- **Jeff:** No. After you disappeared, I asked our friend where you went, and he said it was a temple in a temple.
-- **Jeff:** Called it, You didn't ask. Key pop or something else.
-- **Jeff:** A whole lot of things. I don't know why you would ask that question.
-- **Jeff:** Isn't that kinda what happened with the form and.
-- **Jeff:** The school year killed you, man. I guess, can I, like, walk over here and try and peek, like, down the hallway but from, like, the stairs, if that makes sense?
-- **Jeff:** Is it green? Does that ring a bell from someone?
-- **Jeff:** May I go up the stairs? They turn into a slide. Athletic.
-- **Jeff:** Down the stairs or up the stairs?
-- **Jeff:** You walk the stairs. I guess I gotta go over here.
-- **Jeff:** Not can I see if the door has opened or closed or pushes or pulls or.
-- **Jeff:** Group next. Try and pull on it a little bit. Lies coming up the stairs.
-- **Jeff:** Hey, Theren. Jeff's touching things.
-- **Jeff:** Hello? No. What is Happened? Just got a phone call, and apparently, it's the most important thing in the world because she booked it. Wouldn't tell. Go over to the other door? What does this door do look like?
-- **Jeff:** Can I try pulling on this one? Fuck you, pets.
-- **Jeff:** Don't wanna open it too much. Okay. Okay. Got it. Aaron, things are happening, and I don't know where to go.
-- **Jeff:** It's there.
-- **Jeff:** I love my dragon essence, and somehow that's in a dungeon.
-- **Jeff:** Walk back go one to the right.
-- **Jeff:** I would like to look down the hallway.
-- **Jeff:** Is there anything to directly to the West?
-- **Jeff:** Alright, friends. Let's go toward dragons.
-- **Jeff:** Oh, let's go see the dragon.
-- **Jeff:** What color are the gemstones?
-- **Jeff:** Darren looks excited.
-- **Jeff:** There anything on the little pedestal thing?
-- **Jeff:** Are the runes something I can read?
-- **Jeff:** Do they have meaning?
-- **Jeff:** Oh, if we figure this out, we can summon something.
-- **Jeff:** Wait. What's your mind, Claire? Yes. Be fair, I only recently watched, What's the new TV show that came out? Extra Lies. I didn't know I mean, I don't I think I know what this is hinting at, but I, as a person, do not know what this is hinting at.
-- **Jeff:** In a shrine to the Dragon Queen. An unnamed forgotten Xinglobob. Dragon Queen sounds cool.
-- **Jeff:** Yes. Two pieces of sword and health.
-- **Jeff:** Yes. But they're okay. Yes.
-- **Jeff:** Oh, did we lose one? The other one. We lost one to Adam.
-- **Jeff:** What if the summoning circle summons the peace?
-- **Jeff:** The roots don't make it out like it's summoning a being.
-- **Jeff:** The helmet I have a helmet.
-- **Jeff:** If I it can read it.
-- **Jeff:** Learned Vy me. I'm up to it.
-- **Jeff:** What are you doing now, Stephanie?
-- **Jeff:** Not what she signed up for.
-- **Jeff:** If it summons it to us, though, and then we have more pieces?
-- **Jeff:** Stakes are pretty low at this exact moment.
-- **Jeff:** Where are you going? Where are you going?
-- **Jeff:** I just, like, follow behind him. I ask a question before I leave this room?
-- **Jeff:** Can I give you a check? The book have any words on it?
-- **Jeff:** Means it's not a statue of the He is the owner of the dungeon.
-- **Jeff:** Like, four times Vi's height.
-- **Jeff:** You.
-- **Jeff:** Seventy nine point five pounds. A hundred 30 nine point five.
-- **Jeff:** It's just the word cloud.
-- **Jeff:** Not me. Not me. No.
-- **Jeff:** Well, I probably can lift you up, Darren.
-- **Jeff:** I'm so glad to hear that. Are you ready to be picked up to read the book? Alright. On my count of three. One, two, three.
-- **Jeff:** Okay. 32.
-- **Jeff:** Are we supposed to ask you? Vy says directly towards the statue.
-- **Jeff:** Everybody hear the reply? Supposed to ask you nothing. Tell me what to ask.
-- **Jeff:** Can we ask more than yes or no questions? Will you answer more than yes or no questions? You answer more than one word questions?
-- **Jeff:** Your favorite color? I'm sorry. But that's okay. Right.
-- **Jeff:** What's not your favorite color? Like that one better.
-- **Jeff:** Isn't here?
-- **Jeff:** Who is here.
-- **Jeff:** Confused by this game now.
-- **Jeff:** Have friends.
-- **Jeff:** Should we try and keep this serious?
-- **Jeff:** That's what I said, and I thought me. You said me. Then Miranda asked who is here, and that was your response, which is kinda confusing me because I would have thought those would have been reversed. But here we are.
-- **Jeff:** Pretend his locker.
-- **Jeff:** Wasn't the same question.
-- **Jeff:** This, this, I have to go hard.
-- **Jeff:** This recording software is about to come in clutch for post doc.
-- **Jeff:** Hi. Leans over to Jeff. No idea. Okay.
-- **Jeff:** I ask a question now?
-- **Jeff:** Your favorite object here?
-- **Jeff:** What's your least favorite object here? One you're holding? Izzdyn this in order? Is it north of here? Tired of asking question.
-- **Jeff:** Fire field mocked.
-- **Jeff:** You think about this?
-- **Jeff:** You enjoy being here?
-- **Jeff:** Did you send the worm monsters? Still gotta figure that out too, guys.
-- **Jeff:** I gotta figure out where they came from. Do you know Ottawan?
-- **Jeff:** Lies, those two Ottowa in here now?
-- **Jeff:** Where are we going now?
-- **Jeff:** We're missing pieces.
-- **Jeff:** Well, I mean, that just means that the forge is in the center. You know what Ottawa's goal is?
-- **Jeff:** Not the whitest. Wait. Is that you answering your.
-- **Jeff:** But he was around doing stuff before that.
-- **Jeff:** Yes.
-- **Jeff:** There, like, a pebble on the ground somewhere?
-- **Jeff:** By passing it up and down and, like, hitting the wall every now and then.
-- **Jeff:** Please do a play with rocks.
-- **Jeff:** Okay. I'm in the Gem Room. Are the gems and sizes?
-- **Jeff:** I pick up the one that is here?
-- **Jeff:** What about this one?
-- **Jeff:** Wanna pick that one up too.
-- **Jeff:** Put the blue one down and try to pick up the red one? They feel about the same weight? Wanna put the red one back down. Gonna pick up the green one. Same here. Like to put the green one on. Vees Perså.
-- **Jeff:** Thank you. I put green here. Because I thought I was going in order from smallest to biggest head.
-- **GM:** I am moving I am moving out of the way or not, Vy. You move out of the way as a cone of coldness erupts from that dragon's mouth. You watch as frost covers the green gem and the gem shatters. As it shatters, the remains of the gem dissipate and you notice the sigil here begins to glow and pulse.
-- **Jeff:** Hey, Fred. I don't know what I'm doing anymore. I put the green one here.
-- **Jeff:** Because it was going in size order.
-- **Jeff:** A lot. Apparently, this k is confusing.
-- **Jeff:** The white dragon blew out cold air, and it shattered, and it fizzled, and now the thing in the center is glowing.
-- **Jeff:** My wrap roll of perception on that. You didn't even know about the sizes of the gems. I do tell.
-- **Jeff:** You know, something in this cave makes that much sense. That seemed too simple.
-- **GM:** That's fair. Vy, what was that perception check? A five. Even on a five, you would have to have failed this not c. It's glowing and you notice the spot where the, green gemstone was? There's a number 10 sitting there in golden letter in golden numbers that's pulsing.
-- **Jeff:** Oh, I can do with Theren guys.
-- **Jeff:** Okay. Well, if it's Vy color, I'm gonna put the white one on the white one.
-- **Jeff:** I'll put the rest by their color. Red, blue, black.
-- **GM:** Yes. All by themselves. I should say yes Vy themselves.
-- **Jeff:** I just put colors with the color, and now the red dragon blew all of them away.
-- **Jeff:** Well, I, apparently, am not smart enough to do this puzzle correctly, so how would I know?
-- **Jeff:** Add to me or to was that a or.
-- **Jeff:** Can I take out no? I don't wanna do that.
-- **Jeff:** Can I tap where it says ten and just tap it?
-- **Jeff:** This will be a hint.
-- **Jeff:** I feel like I'm being mocked again.
-- **Jeff:** You're telling me. For 30 more gold we can just brute force this bad boy.
-- **Jeff:** Some reply. Apology.
-- **Jeff:** Only if you have you tell me we're best of friends.
-- **Jeff:** Okay. I'll forgive it.
-- **Jeff:** Right. Vy is gonna put the green one here.
-- **Jeff:** He's not putting the green.
-- **Jeff:** Is gonna pick up the green one. I'll walk over here and put it here.
-- **Jeff:** I rang very quickly back.
-- **Jeff:** I mean, I would go see what the other colors do before we start rebuying everything. Because I would love to see what the black one does. I run very far away.
-- **Jeff:** We can we can we see what the blue one does now?
-- **Jeff:** X3.
-- **Jeff:** For oh, okay. It has to be. Yeah. So I'm pretty sure it has to be. Red, blue, white, green. No. Unless you're gonna pay 40. Why? Because red disintegrated everything on the ground. Is the black one back?
-- **Jeff:** I can I put the black one here?
-- **Jeff:** I try and pick up the white one?
-- **Jeff:** The white one does not move? K.
-- **Jeff:** You. I keep grabbing the green one.
-- **Jeff:** Mean, I so, obviously so I guess the rules that we have so far is that blue needs to go before white and black. Black's restriction is needs to go. Next. Third. Okay. It needs to go not first or second. Right. Blue's restriction is hypothetically something to do with red.
-- **Jeff:** Well, we don't know for a fact it's one hit in general. We but we do know for a fact they can risk they can survive three.
-- **Jeff:** I mean, realistically, we could just.
-- **Jeff:** Oh, I see what the thing hold on. If you place.
-- **Jeff:** You could theoretically, you could play screen.
-- **Jeff:** Then this is impossible. The house really, really.
-- **Jeff:** I mean, in this case.
-- **Jeff:** It just it could just be green, white or not. Sorry. It could be blue, white. Green, black, red.
-- **Jeff:** I was trying to think of how to, like, place a couple and then place red and then rebuy the ones that red broke that were on the pedestal. And I was getting I was getting stuck. Oh, I was I feel like it could have been possible, but holy moly, was it hard. Blue, white, green, black, red.
-- **Jeff:** We grab the green one and put it back?
-- **Jeff:** Here's, like, 10 gold.
-- **Jeff:** Yes. Sorry. Yes.
-- **Jeff:** Let's see what is color matching. What does the voice mean?
-- **Jeff:** Now we have a notetaker this session.
-- **Jeff:** Do we all hear this?
-- **Jeff:** We already paid, like, 60 gold.
-- **Jeff:** I can't buy and ask if she knows how much emerald. As a, it's four. I feel like I can scout that information off.
-- **Jeff:** Hi. Spout the information off.
-- **Jeff:** They're really big stones, guys.
-- **Jeff:** I only have 8,000 gold. I don't know if I can expense that.
-- **Jeff:** Why? Why what? What's that? I have 4,000. Oh, and where'd you advertise?
-- **Jeff:** Honest to god, the only thing I've bought so far this entire campaign has been food and rope.
-- **Jeff:** Jeff would like to pay the gold.
-- **Jeff:** What's a boot?
-- **Jeff:** Thank you.
-- **Jeff:** So we have to forge it now.
-- **Jeff:** Oh. Would that kinda come from, like, a breath attack that could deal fire damage?
-- **Jeff:** How long do you wanna go tonight? We have nothing tomorrow, but it is technically time. I don't want anyone to stay up like they don't want.
-- **Jeff:** Is it with you and driving, like, hours upon hours for dance events?
-- **Jeff:** Okay. Because, yeah, you drove five hours to come to Miranda's, which was really fun. But.
-- **Jeff:** It's fair. No. It's fair.
-- **Jeff:** Just want I just, like, want a quick interjection. We're doing stuff that didn't make it into our campaign.
-- **Jeff:** So theoretically, there was a natural way we were gonna get to this dungeon in session or, like, in campaign.
-- **Jeff:** Holy hell. This session's gonna go for ten years or this campaign's ten years. Is that a complaint, Jeff? No. It's. Just an observation from Micah.
-- **Jeff:** Just need that all done.
-- **Jeff:** You the He sounds disappointed.
-- **Jeff:** Oh, hi. Are you going into room? You were going first in the secret door. Yeah.
-- **Jeff:** Does it look like there's, like, a stone that hides something in the wall?
-- **Jeff:** I stepped on it. Nothing happened.
-- **Jeff:** She gave it a good echo.
-- **Jeff:** What place the principalized Lies?
-- **Jeff:** What's in your book? A title.
-- **Jeff:** What a line.
-- **Jeff:** And I go, what's to our left here, West?
-- **Jeff:** I remember there being or, Oh, I thought Theren not pets. What was it? A stable. Stable. Are they, like, prisoner cages or stable cages?
-- **Jeff:** Okay. There is a prison, he said. What is South?
-- **Jeff:** I'm gonna commit one. I wanna go down this and then go right. Sorry. West.
-- **Jeff:** I found out it's great. Technically, I think that is south and then west. I'm going down. Okay. Holy shit. Darkest mild friend. Okay. So now.
-- **Jeff:** Spark. How. Well, I said right, but also I.
-- **Jeff:** Is not west. So I wanna continue to so yeah. Because it flipped me around. Fuck it. I'm gonna I said I said right. I'll go right.
-- **Jeff:** Jesus Christ. In this general area?
-- **Jeff:** No idea how much I wanna go write again.
-- **Jeff:** Nope. Same thing. I can see everything, friend. Will it do?
-- **Jeff:** This is what I could see before.
-- **Jeff:** I'm confused when I.
-- **Jeff:** Don't know what I was or wasn't supposed to see before because to me, it didn't change at all.
-- **Jeff:** Is there something hidden here, or is the thing that's supposed to be hidden not hidden anymore?
-- **Jeff:** I'd like to go this way.
-- **Jeff:** Okay. That's fine. Does anyone else have any way they wanna go? Jeff's Adventures Over, apparently. Which way did you down right. That asset.
-- **Jeff:** Yeah. Bless you. Thank you. Did he give you directions Theren Jeff? There and Jeff. I don't know why I said Jeff.
-- **Jeff:** Well, you wanted to go to book, but also book sounds like it's a thing that would summon him somehow magically. Oh, I can't summon things for fun, but you all can just summon whatever you desire.
-- **Jeff:** Oh, oh, by the bat. But it's not gonna ruin a thing. Oh, no. Don't touch that.
-- **Jeff:** I will pick you up and put you down again.
-- **Jeff:** Will you fit in this hallway if you turned anything heavier?
-- **Jeff:** So where to?
-- **Jeff:** Alright. Let's go. Lead the way, Darren.
-- **Jeff:** What if we don't go in this?
-- **Jeff:** Yeah. That's technically true back in the real world because if you die, England doesn't matter to you anymore. Does this room smell funny?
-- **Jeff:** It smells like a clown. I was decomposing, but it still smells like a clown.
-- **Jeff:** Academy. My hand is covering my hat. Look at that. Yeah. And my hat's on the hold on. I can actually show it. My hat is on the ground. And she's just, like, playing with it.
-- **Jeff:** Pretty much. Whatever she wants. Okay. Can I can I investigate pool blood test? Which one? Lies, what there's multiple?
-- **Jeff:** I'm scared. You wanna taste it? What's above me? What's north in this hallway?
-- **Jeff:** Don't like that. I have a feeling he's taking a token and placing it on the trigger so we could see where it goes.
-- **Jeff:** But I didn't mean to do that. So what is this look like?
-- **Jeff:** Okay. Does anyone have an idea about what to do with this room? Hey. Hey, Zane. Or hey, Theron. Why didn't the skeleton fight the vampire? What are you doing?
-- **Jeff:** No. He had a backbone. He just didn't have the stomach for it.
-- **Jeff:** Enchantment.
-- **Jeff:** It be really cool if you can make some of these skeletons? It'd be a bonafide good time.
-- **Jeff:** Don't step on any bones. Hey. Hey. Wait. Before you talk to them, have you thought about singing them a song? I know a really good one.
-- **Jeff:** Hookie scary skeletons in shirts.
-- **Jeff:** Decay or exhaustion?
-- **Jeff:** While you do that, I have a joke for you, Maern. Do you know what a skeleton's favorite instrument is? Axbone,
-- **Jeff:** Do you know who won the skeleton beauty contest? K. Nobody.
-- **Jeff:** At least nobody sent a receipt. I will find. Least nobody said bon appetit.
-- **Jeff:** We're now out here.
-- **Jeff:** I somehow only see five. Are we all stacked? Oh,
-- **Jeff:** As a cleric, does Jeff know what affliction Theron has?
-- **Jeff:** Will give you a medicine check. We only have thirty minutes left for the script. Yeah. 19.
-- **Jeff:** Do I do I know what that is?
-- **Jeff:** Interesting. Is it like a curse or a z? How does that work?
-- **Jeff:** Don't know if I have a cure disease spell.
-- **Jeff:** See, I have a restoration, but Istus specifically says curse.
-- **Jeff:** Mean, technically, we can wait for a while, but one of the restorations dispels any reduction to your maximum hit points.
-- **Jeff:** Restoration says it reduces. Any reduction to the target's hit point maximum?
-- **Jeff:** So this is what my lesser restoration said.
-- **Jeff:** Well, it says you touch a creature and end one condition on it. Blind, deafened, paralyzed, or poisoned.
-- **Jeff:** Would be the new one based on what my character is in. It doesn't have, like, a legacy version, so I'm not even sure if it did or what.
-- **Jeff:** I'm not n I.
-- **Jeff:** Okay. So I guess I have a solution if we need it at some point. Okay. I guess I'll cast it down. Can I'll cast.
-- **Jeff:** I wanna make sure I'm out of sight line of the nameless guy.
-- **Jeff:** All those are gone, man.
-- **Jeff:** Okay. Well, what is this? Does the geometry work in this dungeon? Magic.
-- **Jeff:** Archimedes spiral.
-- **Jeff:** Or. Technically, yes, but also no.
-- **Jeff:** I don't know.
-- **Jeff:** Stop who?
-- **Jeff:** Wait. Stop the prince of lies from doing what?
-- **Jeff:** Don't hurt yourself.
-- **Jeff:** I don't know. Completely dangerous here.
-- **Jeff:** We play the out? Is the first letter an a?
-- **Jeff:** Is the first letter of b.
-- **Jeff:** Who said was the eternal one on in your battle?
-- **Jeff:** Oh, so we don't need a sword to kill a god to kill him.
-- **Jeff:** Well, we don't know what it is.
-- **Jeff:** Know he is. That's the whole point of this. Where we were playing with him.
-- **Jeff:** Because, The eternal one was in the portal that we were gonna open to release him, but he's not in his land black tree. He himself was locked away. We found what was it? His book? There was a book in the cool, scary area.
-- **Jeff:** I swear to god, there was a book that we looked that said had, like, skin as the hover.
-- **Jeff:** It's fair. I might be misremembering completely. There is also, like, two beams of light or whatever that we could enter.
-- **Jeff:** Is there a way for us to release you from your prison? Open these cells,
-- **Jeff:** There's just he remembers. Sorry. Did I choose a twice?
-- **Jeff:** It's boxing gloves. I know that.
-- **Jeff:** Right? You should add that as the note to the winner. Good job. I was just telling you we should add it as an Yeah.
-- **Jeff:** Okay. So are you answering? I'm sorry. I worship Il Mater.
-- **Jeff:** It does damage on dead.
-- **Jeff:** See, that is old stuff. That was old ghouls. It is now seer undead Theren whenever you cast turn undead, any undead fails deals three d eight radiant damage.
-- **Jeff:** Yeah. Destroy on dead is no longer a thing. They don't have the one half CR, and I never got to.
-- **Jeff:** See, I wanted to do something else, but I feel like it might.
-- **Jeff:** I wanted to see if this would work.
-- **Jeff:** Gonna I'm gonna wing it, and you're gonna have to I'm gonna see what you do. I'm going to pass the fifth level spell, dispel evil and good. I'm going to target undead. I'm gonna use dismissal, and I'm gonna send him back to his home plane. I may have fucked up, but I'm gonna we'll see what happens. Because technically, if they're already on their home plane, I send them to Shadowfell. That is.
-- **Jeff:** Did we wanna end there as kind of a nice stopping point for the.
+> Events are organized by session date. Entries are based on the relabeled cleaned transcripts; ambiguous Jeff/Vy lines remain with Jeff.
 
 ## Session 6-28-25
-- **Jeff:** On the phone. It's gonna be a minute.
-- **Jeff:** Lost you, Jacob. There. You're back now, but you were saying something and then I saw your mouth moving, but it was gone.
-- **Jeff:** Very ASMR of you. Got the mic for it.
-- **Jeff:** That one. I remember that.
-- **Jeff:** It was pretty.
-- **Jeff:** Is it Or Madison? Or Madison.
-- **Jeff:** Look at you guys. You're having lemonade. Hold on. I have one.
-- **Jeff:** I've got y'all asking questions to the statue. Like, what's your favorite color?
-- **Jeff:** You wanted to find the smithing room or wherever the forge? Think was the room you wanted to find because God's Bane hypothetically was Forged. Forged here. And on top of that, Odowen hypothetically created, discovered, found Okay. A stack of mini carts. Oh, we're Ottoman hand done?
-- **Jeff:** So from my.
-- **Jeff:** How do I draw a can that's in the black?
-- **Jeff:** Yeah. But if I draw on the blacked out stuff, it doesn't show. On. Just go through now. Stop. Stop. Stop.
-- **Jeff:** Yeah. Change draw through black. So, like, things you have, like, blacked out for us. How do I change color at least? It's right, isn't it?
-- **Jeff:** So this one goes to this one. This one goes to this one. This one goes all the way over to this one, and that is all we know so far. Oh, wait. Sorry. Top. Let's go to something. We did this one, and it goes right here. Well, tech sorry. I'm that's that's false. This one goes up here, which then technically just hallways to right here.
-- **Jeff:** All we know so far.
-- **Jeff:** So I say we either try and figure out how to get these cool looking chests that are hypothetically right there or go down a pathway we haven't gone yet. Maybe Vi can tell us what that chest looks like given they're standing in front of the chest.
-- **Jeff:** Can buy describe this chest.
-- **Jeff:** So can I get to the chest or something blocking me?
-- **Jeff:** Start clicking the lock.
-- **Jeff:** Hello. You open your proficiency list? Well, on her tools, she had used tools, but I wonder I was seeing if something, like, holder, like, in a feature or proficient.
-- **Jeff:** I rolled a 22.
-- **Jeff:** Is the, lock super rusted looking?
-- **Jeff:** Does a dirty 20 do anything?
-- **Jeff:** I would like to open the chest.
-- **Jeff:** Hey, Darren. I found some of the stuff you like, the book. Yeah. They're a little dirty, but.
-- **Jeff:** I does Varn know what dry route it looks like? Probably not. Let's go with no for vi.
-- **Jeff:** So you can't take him and read him?
-- **Jeff:** Okay. Well, I'll take the health potion.
-- **Jeff:** Hi. Yeah.
-- **Jeff:** Oh, okay. I'm coming. Just a second. I gotta finish putting this in my backpack. That's not a bag of holding, so I have to, like, figure out how to.
-- **Jeff:** Okay. I will try to pick this lock.
-- **Jeff:** And then is this one rested as well?
-- **Jeff:** Gonna give it a shot.
-- **Jeff:** Oh, that's a dirty 20 again.
-- **Jeff:** I'm gonna do it again.
-- **Jeff:** Okay that one is a 16 so I will pick the lock.
-- **Jeff:** Net 20 for a total of 26.
-- **Jeff:** Hey, Jeff. This symbol looks like you. Stubborn. And great.
-- **Jeff:** Not a stud muffin, Jeff. More like the symbol you wear around your neck. Oh. Do I what is it in it's just a symbol? Is it Lies.
-- **Jeff:** Theren there's a few more of those books in here, but I think they're also bad. I push him in and, like, close?
-- **Jeff:** You need my freaking not my.
-- **Jeff:** Vi is going to knowing she's gonna fail. This religion tech, but she's gonna roll it. Rolled an 11.
+- **Vy:** I've got y'all asking questions to the statue. Like, what's your favorite color?
+- **Vy:** How do I draw a can that's in the black?
+- **Vy:** Yeah. But if I draw on the blacked out stuff, it doesn't show. On. Just go through now. Stop. Stop. Stop.
+- **Vy:** So I say we either try and figure out how to get these cool looking chests that are hypothetically right there or go down a pathway we haven't gone yet. Maybe Vi can tell us what that chest looks like given they're standing in front of the chest.
+- **Vy:** I rolled a 22.
+- **Vy:** I would like to open the chest.
+- **Vy:** Okay. Well, I'll take the health potion.
+- **Vy:** Oh, okay. I'm coming. Just a second. I gotta finish putting this in my backpack. That's not a bag of holding, so I have to, like, figure out how to.
+- **Vy:** Vi is going to knowing she's gonna fail. This religion tech, but she's gonna roll it. Rolled an 11.
 - **GM:** '23. Okay. So on the eleventh, Vy, you recognize this symbol. You've seen it before, and you think it has something to do with love but that's about as much as you get there. On a '23 Theron, this is the symbol of Sunni, who is the deity of love. Which of course is love and healing, kind of the pantheon of Lies healer gods. This is one of one of them.
-- **Jeff:** Redheads mean love. I get it.
-- **Jeff:** I think that's his lowest role ever.
-- **Jeff:** Side note. I am redoing, Baldur's Gate three because I never finished act three, so I started a new run because I really hated the way I played it. And I like guiding bolt.
-- **Jeff:** I were doing a playthrough together, and I have shadow heart in my team. And the first thing I did was re spec her as a cleric that just is a meat shield healer. Literally, I need nothing from you than to die.
-- **Jeff:** So it is a book you like. You're welcome.
-- **Jeff:** Archivist Miranda speaking. If you put a moldy book with other books, it will make the other books moldy.
-- **Jeff:** I don't think so. I don't think it's a fun guy.
-- **Jeff:** The same thing as algae. Right?
-- **Jeff:** Also, red rot stains. So Is it fungi? No. I don't think.
-- **Jeff:** Is black mold even a mold, or is people just call it black mold?
-- **Jeff:** It's a receiver for a teleporter. Don't know where the actual teleporter is. Or we didn't mess with it enough and it actually does something. I don't remember. It's like the one that brought us here. That's dangerous.
-- **Jeff:** So Micah's pulling off of memory, and I got cursed and or a boon by going in that room. Does that happen to Theron too?
-- **Jeff:** It's going through the full scientific method.
-- **Jeff:** Some school you went to. So. You don't need no school in to walk hallways.
-- **Jeff:** What? D and d is a simulation?
-- **Jeff:** Oceans? I wanna go down this way.
-- **Jeff:** He wanted to work out that way? He was way hook.
-- **Jeff:** Can I push the door open?
-- **Jeff:** Does the door pull open?
-- **Jeff:** Does the door look like a pocket door?
+- **Vy:** So Micah's pulling off of memory, and I got cursed and or a boon by going in that room. Does that happen to Theron too?
 - **GM:** Hold on. We're gonna get to that 30 in a second. This is gonna be some statistics damage that are that's happening. But, what did you say Vy with the pocket door?
-- **Jeff:** Does it look like it just slides?
-- **Jeff:** 9.
-- **Jeff:** I don't know if I know anything. I was in the cast to spell magic. And the spell slot? I have. No. Yeah. Awesome. Know if it's worth it, but I. You can cast it at a lower level. I'll cast it. Can I cast the spell manager?
-- **Jeff:** The ninth level spell.
-- **Jeff:** Just a straight DC.
-- **Jeff:** It even a wisdom ability check?
-- **Jeff:** I know that. I was trying to figure out why it's a wisdom because it doesn't say it is other than it's a usual casting ability.
-- **Jeff:** Good to know. Okay. Allegedly.
-- **Jeff:** That's a dirty 20.
-- **Jeff:** Yeah.
-- **Jeff:** Sure. I see what you did there.
-- **Jeff:** Well, bye. Just have fun.
-- **Jeff:** Well From for who?
-- **Jeff:** 14.
-- **Jeff:** I would say it's more, like, boneheaded and, headstrong than strong willed. Just strong desire to do dumb things.
-- **Jeff:** So you say that, but we do what he tells us. Like, nine times out of 10, he's leading the adventure.
-- **Jeff:** I just be like, I don't know who that would be. Just kinda giving, like, a nice little.
-- **Jeff:** Head nod at Theren. Am I right?
-- **Jeff:** No. I'm sorry. I was looking at the map and where we actually were.
-- **Jeff:** Who's green in this party? I agree.
-- **Jeff:** Sure. I gotta do that half work. Does that make me green still? Don't know. Green is cute.
-- **Jeff:** If you're asking me if he is the leader of this group, that's an interesting dynamic that we'd have to go into and explain in depth. But if you are asking me if I'm okay with you talking to him on my behalf, sure. Woah. Woah. Woah. I well, no.
-- **Jeff:** How would you like us to prove that?
-- **Jeff:** Oh, we were talking, like, down south because that's a different Can we just all agree that Theren is the leader?
-- **Jeff:** Oh, sorry. Portrait. Should have also just posted it to the actual scene.
-- **Jeff:** If I told you about the time that I made hit the, the half elf levitate because I spiked his strength? Does that constitute good enough?
-- **Jeff:** Hypnotic path, did you say?
-- **Jeff:** Want bulldozer stats? 这 谁 波 罗 都 飞 啊 养 光 上 谁 的 吗.
-- **Jeff:** Less good. Yeah. It's Lies a five. Well,
-- **Jeff:** He have to hit us? Because you can try and hit me. Good luck.
-- **Jeff:** Forgiveness.
-- **Jeff:** Moral dilemmas?
-- **Jeff:** K. I believe. Try doing good luck.
-- **Jeff:** Let me go find incapacitated.
-- **Jeff:** Experience the following effects. You can't take any actions or bonus actions. No concentrations. Speechless. Surprise. If you're incapacitated when you roll initiative, you have disadvantage. I don't think. Do not have also, I couldn't speak. So your boy is just chilling.
-- **Jeff:** Of the weird part with DND.
-- **Jeff:** Oh, as he says that, Mike just, like, backs up with me a g Or behind me. You tank. Molly leans over and whispers to Jeff. Is this a bad time to ask if we can use the back door again?
-- **Jeff:** Gonna just say, like, out loud, like, as you wish include like, pointing at. Should give him an actual name because I don't remember his name now. The black hand. And I'm just gonna, like, slowly back up and, like, kinda drag Vy along with me. Walking backwards.
-- **Jeff:** Does the door open slot does it slide? Does it go up?
-- **Jeff:** Right.
-- **Jeff:** I Oh. Just, like, stand in the precipice of the doorway kinda Lies.
-- **Jeff:** Nice. Am I able to start staffing aboard?
-- **Jeff:** Yes or no on the silvery barbs. A yes or no on the silvery barbs.
-- **Jeff:** Oh,
-- **Jeff:** It's been good knowing you.
-- **Jeff:** He was ready. In the party, he has a touches everything but shouldn't. A says the wrong thing, and A fucks around and finds out.
-- **Jeff:** Oh, possibly. I remembered. I don't remember. Different creature you see within range. The chosen creature has advantage on the next attack roll ability or saving throw it makes. Yeah. So sorry. Darren, you also have an advantage. Good call. I'm glad you remembered. I'm glad the DM knows the word.
-- **Jeff:** Many how many physical dice do you own?
-- **Jeff:** I wish that had been recorded. So, like, pop off a beer.
-- **Jeff:** Be down.
-- **Jeff:** Oh, okay. I'm just gonna move. Alright. I'll go carry him. Well, I'm actually running out of spell slots because we've been going for a while. I'm just gonna go carry him. Okay. You get you go carry him. As Vy comes in, I was to put. The wizard's bow top at the base of the statue. Can I can I run up really quick and just cast, like, lay on hand or spare the dying, I meant?
-- **Jeff:** This is not what I thought it was. That's good.
-- **Jeff:** Bill zero. Just I don't think you have to make death saving. So do I still have to carry him out? Can I just cast?
-- **Jeff:** I just cast shrug healing potions down throat?
-- **Jeff:** Vile, take one of her the healing potions she just found and, like, prop Perrin's mouth open and, like, pours it in.
-- **Jeff:** Motion of healing is in my inventory twice. I have multiple. Okay. I probably should have just given myself one potion of healing and then put an actual number of quantity, but I just added it multiple times.
-- **Jeff:** Was I supposed to rule?
-- **Jeff:** Am I supposed to roll? 13 is 44. And then plus four?
-- **Jeff:** That's kinda dumb. Do you realize that?
-- **Jeff:** What else are you gonna be able to fight a god? I mean, technically, that's our quest right now, so soon. But this is, like, the pre.
-- **Jeff:** Before we get trapped. The door slammed shut at that exact.
-- **Jeff:** Miranda goes in, do you, like, deformed rock or whatever? Belled stone? Don't you have something with stone?
-- **Jeff:** I don't think so. Yeah. Front door.
-- **Jeff:** Do we know where this one goes?
-- **Jeff:** Trying to pick a color.
-- **Jeff:** Like a shade wall? There a door? Is there a secret wall? Just wall. We not see that? Look at them. Okay.
-- **Jeff:** Oh, no. I'm having a great time. I'm sorry. The the cell. In a small quarter. Good luck. I can't even get out. I don't know where I'm at. Not going back that way.
-- **Jeff:** She wants to go down.
-- **Jeff:** Does it look like it pushes or pulls?
-- **Jeff:** Well, Vi is gonna give it a little push pull, which way it gives.
-- **Jeff:** Oh, no.
-- **Jeff:** Would like to touch a mirror and, like,
-- **Jeff:** I do that, does bulldozer mirror me, but with his tongue?
-- **Jeff:** Is there anything on the ceiling?
-- **Jeff:** Reached into my pocket.
-- **Jeff:** Do I put that in my characters?
-- **Jeff:** Gap just wants this coin.
-- **Jeff:** This sounds like she got a boon. Bane. She got a boon. Okay. When you say that though, does this mean, like, every little choice? Like, do I take a step with my right foot or my left foot? Or is it like a am I hitting with my weapon or Vy?
-- **Jeff:** Okay. So, like, if I wanna go to the mirror behind me, that's not like, do I go to the mirror behind?
-- **Jeff:** Okay.
-- **Jeff:** Well, I'm going to this mirror.
-- **Jeff:** I guess.
-- **Jeff:** Can I pass through the mirror now? Jeff walks in the wall.
-- **Jeff:** I poke them here?
-- **Jeff:** Don't like that. Okay. I'm just gonna be like, guys, these mirrors are weird. And just, like, slowly, like, go back and forth.
-- **Jeff:** No. I was at the mirror that I was.
+- **Vy:** I don't know if I know anything. I was in the cast to spell magic. And the spell slot? I have. No. Yeah. Awesome. Know if it's worth it, but I. You can cast it at a lower level. I'll cast it. Can I cast the spell manager?
+- **Vy:** The ninth level spell.
+- **Vy:** It even a wisdom ability check?
+- **Vy:** No. I'm sorry. I was looking at the map and where we actually were.
+- **Vy:** Who's green in this party? I agree.
+- **Vy:** Experience the following effects. You can't take any actions or bonus actions. No concentrations. Speechless. Surprise. If you're incapacitated when you roll initiative, you have disadvantage. I don't think. Do not have also, I couldn't speak. So your boy is just chilling.
+- **Vy:** He was ready. In the party, he has a touches everything but shouldn't. A says the wrong thing, and A fucks around and finds out.
+- **Vy:** Oh, possibly. I remembered. I don't remember. Different creature you see within range. The chosen creature has advantage on the next attack roll ability or saving throw it makes. Yeah. So sorry. Darren, you also have an advantage. Good call. I'm glad you remembered. I'm glad the DM knows the word.
+- **Vy:** Many how many physical dice do you own?
+- **Vy:** Oh, okay. I'm just gonna move. Alright. I'll go carry him. Well, I'm actually running out of spell slots because we've been going for a while. I'm just gonna go carry him. Okay. You get you go carry him. As Vy comes in, I was to put. The wizard's bow top at the base of the statue. Can I can I run up really quick and just cast, like, lay on hand or spare the dying, I meant?
+- **Vy:** I just cast shrug healing potions down throat?
+- **Vy:** Vile, take one of her the healing potions she just found and, like, prop Perrin's mouth open and, like, pours it in.
+- **Vy:** Motion of healing is in my inventory twice. I have multiple. Okay. I probably should have just given myself one potion of healing and then put an actual number of quantity, but I just added it multiple times.
+- **Vy:** Am I supposed to roll? 13 is 44. And then plus four?
+- **Vy:** Do I put that in my characters?
+- **Vy:** This sounds like she got a boon. Bane. She got a boon. Okay. When you say that though, does this mean, like, every little choice? Like, do I take a step with my right foot or my left foot? Or is it like a am I hitting with my weapon or Vy?
+- **Vy:** Okay. So, like, if I wanna go to the mirror behind me, that's not like, do I go to the mirror behind?
+- **Vy:** Well, I'm going to this mirror.
 - **GM:** Oh, sorry. Never mind then. You you it's the it's a mirror. Sorry. Vy, after a moment, you look into this other mirror and you see let's see what we got there.
-- **Jeff:** Make it all of the banks. Yeah.
-- **Jeff:** Or Bless your heart.
 - **GM:** Okay. Wow. Yeah. So, Vy, you have the uncontrollable feeling unrelenting feeling that something is hunting you. You have earned. The bane of the hunted. You believe that a dark entity is chasing you and you feel compelled to be constantly on the move. You feel antsy if you remain in a place too long.
-- **Jeff:** We should leave, guys. We should just get.
-- **Jeff:** Nothing in the big mirror?
-- **Jeff:** Isn't that where I got Earth Bank? No. I was over here. Oh.
-- **Jeff:** My reflection had a crown.
-- **Jeff:** Join a party.
-- **Jeff:** Lies.
-- **Jeff:** Guys. Guys, how do we leave? Can we leave? Yeah. You just leave like this. Can I just go for the mirror real quick?
-- **Jeff:** May have Syllen behind him. Try to follow behind him.
-- **Jeff:** I was, like, five feet away. So.
-- **Jeff:** Collecting, like, Okamoks. Same.
-- **Jeff:** Where was the heck, like, five now? Was he not on that?
-- **Jeff:** Nothing changes? Nothing changes. It just has an invisible crown.
-- **Jeff:** Wait. Is this, like, a door closed or open? Like, can we open it?
-- **Jeff:** I would like to open the door.
-- **Jeff:** Like to close the door immediately.
-- **Jeff:** I would like to go back to the mirror. Vy follow-up.
-- **Jeff:** Is that an oxy is Theren right, or is the coin right? Because he shouldn't believe the coin because he's always right.
-- **Jeff:** Hey. Hey. Darren, on the other side of the mirrors, that scary statue guy, we should just, like, leave this room. Right? Like, you agree. Right? We should leave.
-- **Jeff:** K. Well, if you pass through the mirror, you go into scary guy's room. No one was in there except scary guy. Technically, you don't know that, and the coin knows where we should go. So you should ask the coin if we should go through or not.
-- **Jeff:** Nice. Let's.
-- **Jeff:** Gotta go we gotta go freely.
-- **Jeff:** Gotta leave this room. Can we leave? Oh, I'm I'm leaving this room. Guys, are you coming? Guys, come on. Don't leave me behind. Wait. Is this door here It's a wall.
-- **Jeff:** Come on. Come on, guys. We gotta leave this room. Let's leave this room.
-- **Jeff:** I got you. Let's go.
+- **Vy:** Isn't that where I got Earth Bank? No. I was over here. Oh.
+- **Vy:** Join a party.
+- **Vy:** I would like to open the door.
+- **Vy:** I would like to go back to the mirror. Vy follow-up.
+- **Vy:** I got you. Let's go.
 - **GM:** Oh, Vy, you, here. I'll put you where you're supposed to be. Somehow, my little teleporter box.
-- **Jeff:** Cool. I love that.
-- **Jeff:** Yeah. Yeah. Can I okay? I'm just gonna seed and, like, grab Theron's hand and, like, walk through the mirror.
-- **Jeff:** I'm lost. She's off the map on the left.
-- **Jeff:** I flipped the coin. It told me I had to go right.
-- **Jeff:** That's a choice there, friend.
-- **Jeff:** Unless you only get heads.
-- **Jeff:** A statue awakens again.
-- **Jeff:** Wanna just tag with Darren.
-- **Jeff:** I will also try the locked door that he just tried to open. Can I just be, like, Vy or Lockpick question mark? 掰 关 快 什 么.
-- **Jeff:** Do we wanna go find her together, or you're just gonna chill by the locked door?
-- **Jeff:** Okay. I think she ran out the other side of the mirror room, so we should probably go there. Me. Me. And where is Vy on the.
+- **Vy:** I'm lost. She's off the map on the left.
+- **Vy:** I will also try the locked door that he just tried to open. Can I just be, like, Vy or Lockpick question mark? 掰 关 快 什 么.
 - **GM:** Vy what's Vy doing? Yeah. You there's something coming after you, Vy. You know it. So what way to go?
-- **Jeff:** The problem is I know that if I go this way, I end up at a dead end. And if I go this way, I go to a scary room. But the day but the point for me to come this way, and I don't know where else to go. Keep flipping. So do I do I go to the dead end?
-- **Jeff:** ऐसा करने से चाह रहे हैं.
-- **Jeff:** Okay. I'm gonna look around. I'm gonna start pushing on all of the stones.
-- **Jeff:** I have to put what? Turn around. I gotta go find a better way. This turned into a worse key. Do I exactly I can.
-- **Jeff:** No. I don't. I go to the scary room.
-- **Jeff:** I could scare you. I'm gonna.
-- **Jeff:** You're doing a lot today.
+- **Vy:** The problem is I know that if I go this way, I end up at a dead end. And if I go this way, I go to a scary room. But the day but the point for me to come this way, and I don't know where else to go. Keep flipping. So do I do I go to the dead end?
+- **Vy:** No. I don't. I go to the scary room.
 - **GM:** Vy. Vies in the room. To the reaper. Amara is oh. Amara is with the Prince of Lies.
-- **Jeff:** God bless. So you see a new open door. Yes. I go to the right tail. So no. Oh, to the left. To the new door. Yes. I go there.
-- **Jeff:** I tried Door. Locked.
-- **Jeff:** I was going to try to lock with the door. How is this the turn of events that is happening?
-- **Jeff:** 18. Sam Rinneky.
-- **Jeff:** You should ask question. Jeffrey. Can I remember that we have headpieces? No. Darren has them too now. This is so dumb. They work. Goddamn it. I forgot. Do our headpieces, like, our talking things work?
-- **Jeff:** Fuck. Well, we have wisdom safe road.
-- **Jeff:** I guess I gotta remember that they have earpieces. So then Jeff is gonna remember the heavier pieces, and the unit's gonna go bye. Quick question. Where are you? Theron is losing his mind. There is a locked door in the Black Hands Room. Not locked. I unlocked it. I'm in here. I gotta move. I can't stay here long. I gotta go. Someone's coming. Something is coming. I gotta go. Hey. Jeff has a headache now. He's I'm gonna look at Theren and be like, she actually already opened the locked door, so we should head back.
-- **Jeff:** Just a quick Mica thing. Someone mentioned they had a hard stop at two hours, which is coming in a minute. So are we good to keep going for ten minutes, or did you wanna, like, try?
-- **Jeff:** Okay. Sounds like okay. Heading back. Okay. What see, where are my options?
-- **Jeff:** Heads of the statue tails, I don't talk to the statues. Hence, I talk to each statue. Okay. So we go into this one first. Hi. Hi. Alright. Do you do you talk? Are you a talking statue? I need out of this room. Where do we go?
+- **Vy:** God bless. So you see a new open door. Yes. I go to the right tail. So no. Oh, to the left. To the new door. Yes. I go there.
 - **GM:** Beggar. So for the intents and purposes and the there's a label at the bottom of them. And so the one you're looking at by says the scholar. The one up top is the beggar, and this one is the reaper. The reaper is the one that responds to you first. It says, one of us is called truth and always speaks the truth. One is called falsehood and always lies. One is called wisdom and sometimes speaks the truth and sometimes lies. At which point the beggar over here says, prove to us your guile. Tell us who is who from our clues. At which point the statue in front of you, Vy, then says of the scholar, if you answer correctly, we shall open the door and let you pass. The beggar says, The Reaper is true. The Reaper says, I am true. And the scholar says, Anchor is true. Can you see this? Do this do it like a pop up on your screen with the text?
-- **Jeff:** I wrote that.
-- **Jeff:** Bless his Well, the Reaper is definitely, the middle one. Wisdom. I don't know. Because he either has to be truth or wisdom. He can't be liar. He's the one that just gave us the clues. But the intro to be wrong. Happened to Discord? I wanted to look at it from not a distance. Mean, is it a simple. And okay. Vai's gonna shout out and see what happens. The bay beggar is wisdom, reaper, truth, scholar, liar.
-- **Jeff:** Okay. Vi hits those buttons.
-- **Jeff:** Once again, I'm shocked and perplexed that my actions have consequences. Why did you even make an action? Because I need to get out of this room, and I rolled a four. Well, isn't the door behind us open that you could leave through? But I came through that way. I have to go out a different way this time. Why? Because there's another door. Okay Theren. Something's coming after me. It's hunting.
-- **Jeff:** Don't know. Or. Okay. It's a run.
-- **Jeff:** We know caller is not telling the truth.
-- **Jeff:** No. Well, because if scholar was telling the truth, that means that the beggar is also telling the truth, which means the reaper is true. So there's too many truths.
-- **Jeff:** Yeah. But if the scholar is the one that sometimes lies, that means either the reaper or the beggar is truth, and they are the canned bull.
-- **Jeff:** The beggar can't be truth. If the beggar is ever telling the truth, then it's he's saying someone else's. So the reaper can be truth, but that would make Theren the beggar is. Is it wisdom? Yeah. The bad is wisdom who is telling the truth and the scholar is whoever is telling a lie. So that is one version of. Possibilities.
-- **Jeff:** Didn't try any yet. I did. You didn't try any yet. That's why we all just took 12 damage.
-- **Jeff:** Didn't push any button. She just held. I didn't even push the button. That's why we took the image. I didn't realize you pushed.
-- **Jeff:** I said Gawler was liar.
-- **Jeff:** Yeah. Yes. So that is technical, which means it wrong. The problem in my head, I don't think anyone else but the reaper with these sentences can be truth. So I think the reaper has to be truth. It just means that we got the other two. Backwards. It would just make Lies, and then the beggar.
-- **Jeff:** So why not make the reaper true? Because then that'd be just what you just did. I know. That's why I stopped. Okay.
-- **Jeff:** So it would mean that the beggar is the one who. All the scholar says, if you answer correctly, we shall open the door and let you pass.
-- **Jeff:** Oh. I didn't notice that. I got it. If we understood that the scholar is the liar and he's the one who says if we answer correctly, we shall open the door and let you pass unharmed. Then, technically, We answered correctly. They opened the door but harmed us. So is the door unlocked?
+- **Vy:** Didn't try any yet. I did. You didn't try any yet. That's why we all just took 12 damage.
 
 ## Session 7-32-25
-- **Jeff:** Let me join Alber.
 - **Vy:** We can still see you. How's that make you feel?
 - **Vy:** Don't think he was making fun of your big forehead. I think he was saying that all was on there was the forehead.
 - **Vy:** He's smiling at Legos. Was just curious.
-- **Jeff:** It's gonna be.
 - **Vy:** Made popcorn, but I didn't make the like, you did, Micah, and I regret that choice.
-- **Jeff:** You say you didn't make it Lies how I make it?
 - **Vy:** Yeah. It makes it like you mix it.
-- **Jeff:** See, now Miranda's smiling. We're all smiling at random things.
 - **Vy:** I'm smiling at my popcorn. I found the butter.
 - **Vy:** Had to do that to our stove, like, three times on the left.
-- **Jeff:** You'll probably just randomly disappear.
 - **Vy:** That's fair. Not yet. So far, so good.
 - **Vy:** So now Picasso is obsessed with trying to get behind it. He tried to crawl between it and the cabinet next to it last night. He's, like, 20 times the size of the hole, but he tried.
 - **Vy:** Wanna do the recap.
 - **Vy:** What y'all do today?
-- **Jeff:** I've made a really nice dinner.
 - **Vy:** Thanks to the air fryer.
 - **Vy:** Went to Jimmy John's today because I had a coupon.
 - **Vy:** I was at two. Was at two. I've not really been hungry. I've been snacky since.
 - **Vy:** I saw Hazel knocked the entire table off, essentially.
-- **Jeff:** He was going nuts, and then I followed that up with me spilling juice as well. So we're on the same page.
 - **Vy:** Okay. I'll say you cannot hit my hot work.
 - **Vy:** Mirror, mirror on the wall, who fucked up the most of all? The party continued delving into the Dungeonmaster starting by looting some rusted chest. Vi picked the locks with finesse, netting, healing potions, and a moldy spell book that yielded a guiding Lolth scroll. Theron and Jeff navigated a magically sealed black hand door which Jeff managed to open with a lucky dispelled magic. Leading to an encounter with an animated statue demanding a show of domination. This led to Theron attempting and failing to demonstrate leadership resulting in him getting zapped unconscious by psychic damage. The group encountered a mirror puzzle room filled with wisdom saves bequeathing everyone with various magical banes like forced coin flipping for decisions and paranoia about being hunted. Finally the session ends with a logic puzzle involving three statues. After some damage and lateral thinking, the party cleverly solved it by answering incorrectly. Opening the way to the temple of the Prince of Lies.
 - **Vy:** It's not. I cut it.
 - **GM:** That is correct. Yes. And you do have all four. Vy has the coin and the hunted, Bane of choice and Bane of the hunted. So that will be quite fun for you all. So, yeah, without further ado, you have but one path that leads forward.
 - **Vy:** I'm running through that door. I gotta go. We gotta get out of here. I gotta go. It's coming.
 - **Vy:** I'm so glad there's a door. I'm gonna go push the door.
-- **Jeff:** Does it not show the full video?
 - **Vy:** Are you doing, Micah?
 - **Vy:** I couldn't. Oh, there it is.
 - **Vy:** No. I did not. I don't care. I need to help.
-- **Jeff:** Woah. Which one is a rock? I'm assuming this one is the hair.
-- **Jeff:** Okay. Is this the rock? Oh, it's just big chicken.
-- **Jeff:** I investigate this statue I'm in front.
-- **Jeff:** 16.
-- **Jeff:** Okay. And I, like. Grab one of these bones that probably have blood on them and just, like, toss it on the altar.
 - **Vy:** Was like, did we lose him and not Micah? I'm so happy.
-- **Jeff:** Then make it close enough to go out the door with Aaron.
 - **Vy:** I don't know. I gotta go. Which way's out? Is that way faster or that way faster?
 - **Vy:** There's a lot of blood, but I need to go.
 - **Vy:** I don't know, but it's coming.
-- **Jeff:** Something that probably looks like you.
-- **Jeff:** Well, honestly, if you wanna fight so bad and the thing chasing us is like you, you should come the way we came and go fight it. It will be much worthier of opponents than the people who are running from it.
-- **Jeff:** First, they're viewing.
 - **Vy:** Fight who, what, when, where I gotta go.
-- **Jeff:** Which direction? I'm sorry. Oh, down there. Okay. I was just moving.
 - **Vy:** Gotta go? I gotta get out of here? Which way's faster?
 - **Vy:** You're not helping. I gotta flip a coin. Heads Northwest, tails east. Pales, I'm going with you all.
-- **Jeff:** Start looking.
 - **Vy:** No idea what we just encountered, and I would have loved to explore that, but my character needs to go.
 - **Vy:** That was a good butthole shot, guys.
 - **Vy:** I'm on her side.
 - **Vy:** It's a good thing you've healed.
 - **Vy:** It's a good thing you're not a surgeon.
-- **Jeff:** How long does it take before, like, Vy and I catch up?
 - **GM:** I will say Vy I mean, it won't take you very long to catch up. You watch Darren go into this door, and the door closes behind him. It does not open.
 - **Vy:** Hold on. Micah. Sorry. Jack.
-- **Jeff:** Apollodel closed. Okay. And we try opening it if we made it this far? Yeah. High comp.
 - **Vy:** Did you drag me with you? Because, technically, I'd have to make a choice about going through the door.
-- **Jeff:** Fair enough. I guess I'm following by. So good. You. Clip your coin.
 - **Vy:** As I go through the door, tails, I go down the hallway.
-- **Jeff:** Hey. Can I speak into my handy dandy earpiece that I, for real, remember we have this time? And be like, Saran, we saw you go right at this split. We Varn going left. Vi is out of her mind. Where are you?
-- **Jeff:** You do remember we're in a memory. Correct?
-- **Jeff:** I do our. Are you staring at a Mara? And you found Amara, but it is the memory of Amara. Correct?
-- **Jeff:** One of them? Only one.
-- **Jeff:** When you say up on the inside, like, how tall is this inside circle? Is it like a dome?
+- **Vy:** Hey. Can I speak into my handy dandy earpiece that I, for real, remember we have this time? And be like, Saran, we saw you go right at this split. We Varn going left. Vi is out of her mind. Where are you?
 - **GM:** It's Lies it's the ceilings of pretty much this entire dungeon are, like, 10 feet tall. And so, like, the windows are not very high at all. So you're able to see them. Vy even a easily able to see through them. If she were, sorry. Just stating facts, someone decided to make their character really short. Pacasmo. We don't need the Pacasmo booty.
 - **Vy:** Lies he's not gotten any. Oh Vy god. Okay. You're choking me. You're stepping on my windpipe.
 - **Vy:** I'm trying.
-- **Jeff:** I walk up and look to the window.
-- **Jeff:** The windows looks like they kinda push in at all, or is this room look sealed?
-- **Jeff:** Wait. What is the teleporter for the dragon look color? Oh, okay. That helps nothing?
+- **Vy:** I walk up and look to the window.
 - **Vy:** If I was to look down at Bulldozer, we gotta go. We've gotta get out of here. We gotta go now.
-- **Jeff:** Can I do I notice which, like, bulldozer is trying to pull her?
 - **Vy:** I'm stopped to talk to bulldozer.
-- **Jeff:** Yeah. Hey, Vi. I think Bulldozer wants to tell you something. Maybe you should spend a little bit of time and see what he needs.
 - **Vy:** We can't stay long. We gotta go. It's coming.
-- **Jeff:** What's coming?
 - **Vy:** Don't know, but it's coming.
-- **Jeff:** No. And I'm not sure that you do either. You've been acting very strange ever since you looked into that strange mirror.
 - **Vy:** Trying to tell me it's all in my head? It's coming.
-- **Jeff:** All I'm saying is that. You've been standing still for a solid amount of time, and nothing bad has happened. So maybe we can use this hallway as, like, a strategic advantage. And so if we see something coming down the long hallway, we have time to decide if we're gonna run or fight. But if we keep running, we might run into it.
+- **Vy:** All I'm saying is that. You've been standing still for a solid amount of time, and nothing bad has happened. So maybe we can use this hallway as, like, a strategic advantage. And so if we see something coming down the long hallway, we have time to decide if we're gonna run or fight. But if we keep running, we might run into it.
 - **Vy:** Gotta make a choice, so I have to flip a coin if I stay and go with Jeff's idea. Or if I run further.
-- **Jeff:** Can I affect her price? Can I affect her coin? Is she flipping a coin in real life or in Lies real life?
 - **Vy:** Alright. Jeff, heads for do you want heads or tails to be your choice?
-- **Jeff:** Hold on. Let me see if there's a spell I have. Can I? Can I? Do I see? Can I? Okay. I'm gonna say heads, we stay. And then to Jacob, I'm gonna try and grab the coin in the air as it flips.
 - **Vy:** Yeah. My choice point.
 - **GM:** Okay. Yep. Okay. So you go to flip it Vy. Jeff will lunge for it. I'm assuming you probably will go after it as well. Right? If you saw him going for it. Alright. So we're gonna go ahead and make a contested a contested dexterity check. So you will both roll. I'm trying to look to see what would if there's a diff a more specific check that would make a little more sense.
-- **Jeff:** I don't know if you make she made a choice without flipping a second coin. She made a choice to grab the first coin without flipping the second coin.
 - **Vy:** This isn't a choice. This isn't a choice. It's my choice coin. I have to have my choice coin to make choices. It's not a choice to have my choice coin.
 - **Vy:** Till it's done my old word.
-- **Jeff:** Jesus Christ. Oh, fuck. Nice silvery barbs are rolled.
-- **Jeff:** You magically distract the triggered creature and turn its momentarily uncertainty into an encouragement for another creature, triggering the creature once we roll a d 20 and use the lower roll. One reaction, which you take when a creature you can see within 60 feet of yourself succeeds on attack roll, ability check, or saving throw, which is probably not a contested dexterity roll.
-- **Jeff:** She both got 16.
-- **Jeff:** Because in my head, how this would go is that it would take who's ever dexterity modifier is higher, which would be hers by a long shot, which means she succeeded silvery bars.
-- **Jeff:** Which just technically guarantees Nope. It doesn't. Good luck.
+- **Vy:** Jesus Christ. Oh, fuck. Nice silvery barbs are rolled.
+- **Vy:** You magically distract the triggered creature and turn its momentarily uncertainty into an encouragement for another creature, triggering the creature once we roll a d 20 and use the lower roll. One reaction, which you take when a creature you can see within 60 feet of yourself succeeds on attack roll, ability check, or saving throw, which is probably not a contested dexterity roll.
 - **Vy:** So I gotta reroll dex save or not save, dex sec.
 - **Vy:** Got a Natty one for a total of three.
 - **Vy:** Did it land on?
-- **Jeff:** Can I just Lies place it down on my hand but make it heads up?
-- **Jeff:** Don't wanna do this quickly. I'm not trying to roll anything. I wanna literally grab it, sit there, look at it, and place it on my hand. Heads up.
-- **Jeff:** Hey bye, we got heads! We should stay here. I just, like, show her that it's heads, though.
+- **Vy:** Don't wanna do this quickly. I'm not trying to roll anything. I wanna literally grab it, sit there, look at it, and place it on my hand. Heads up.
 - **Vy:** I try to grab it?
 - **Vy:** Good luck.
 - **Vy:** 32.
 - **Vy:** My athletics is 13 and I rolled a 19.
-- **Jeff:** It's like, can I have the coin back? I'd be like, what coin? It's not even coin?
 - **Vy:** You take one point.
-- **Jeff:** I'm so about missing four rings on my left hand. What happened?
 - **Vy:** I guess we're staying. It was heads. Just gonna be, like, constantly, like.
 - **Vy:** Long will it stay? How long will it stay?
-- **Jeff:** Okay. I'm gonna go in my earpiece and be like, let's have Theron come to us so we can really secure this position. And I'm gonna be like, hey, Theron. I don't know if you're still dealing with your sister, but I have gotten Vi to calm down a little bit and could really use some assistance. Do I see Theron, like, book it around the corner?
 - **Vy:** Okay. Well, 65 feet. Can I see perfectly clear in this dungeon that it's fair in when you first leave the door?
-- **Jeff:** Well, my dog just moved but, like, forty seconds in eight or 40 feet in eight seconds.
 - **Vy:** You know, athletes.
-- **Jeff:** No. That's fair. Okay. You got me there.
 - **Vy:** Is it coming? Do we need to go? Is it coming? We gotta go. Right? We gotta go.
 - **Vy:** Gotta go.
-- **Jeff:** Oh, you met the mad god.
 - **Vy:** Is he coming? Do we need to leave? We gotta go. Right?
 - **Vy:** No. It's coming that way. We can't call back.
 - **Vy:** Yes. It's coming. We gotta go.
-- **Jeff:** Oh. Oh. No. We can secure this hallway. Trust you, me. We don't need to go.
-- **Jeff:** That we should stay here? Yes. Vy did agree with me on that.
 - **Vy:** Yeah. But then, fit Theron came in. He's running too, so we gotta go.
-- **Jeff:** K.
-- **Jeff:** Where's the mad god? Because I'm looking like a mad god right now. I'm feeling pretty mad.
-- **Jeff:** Which way do you point?
-- **Jeff:** Okay.
-- **Jeff:** Oh, so I was right.
 - **Vy:** Get to this corner, and I, like, wanna go round slowly.
-- **Jeff:** Do I break there?
 - **Vy:** He suffers too intelligent damage.
 - **GM:** That your sister was here. So you weren't wrong. Surely. No. You weren't wrong. It was just two things right at the same time. You're just both right. Yeah. Vy peeking around the corner, you don't hear any sounds coming from there. You do hear it from behind you. Heavy footsteps, sound of claw and stone.
 - **Vy:** You hear that, guys? It's coming. The footsteps, the claws.
-- **Jeff:** Well, has has anyone thought about facing their fears? How bad can it be?
 - **Vy:** I stopped and I waited, but we gotta go.
-- **Jeff:** Well, do you as does anyone recognize this symbol on the ground? It's on the ground. Right?
-- **Jeff:** You're right.
-- **Jeff:** Is this is a doorway, I'm assuming. Right? Okay. I'm trying I'm black I'm a black dot with a black background, so I don't know how to change. Oh, it's my I'm assuming it's my pointer. Wait. Can I make it white to really pop?
-- **Jeff:** The door comes to hall.
 - **Vy:** Is, like, vibe bouncing, like, bang for everyone. When can I come in?
-- **Jeff:** Okay. We can assume he's up.
 - **Vy:** There's not a door. We can't go this way. There's no way out. We can't go that way.
-- **Jeff:** Okay. Is this the mad guy?
-- **Jeff:** Is there a placard on this door that we can see right, like, where the other ones were?
-- **Jeff:** No. You're good. I'm just trying.
 - **Vy:** To find another door.
-- **Jeff:** What do you mean? No. We gotta get Aaron.
-- **Jeff:** I try and open the door.
-- **Jeff:** This is it a pocket door slide?
 - **GM:** While you mull that over, Theron, Vy and Jeff, you're left to a room now.
 - **Vy:** Up Vy is pacing.
 - **Vy:** We doing? We gotta go. Do I have to flip my coin again? Which way are we gonna go? There's so many doors. That's too many doors to choose from. Too many coin flips.
-- **Jeff:** Yes. Remember how Theren was on your side and supportive? Maybe we can get him out and he'll figure out where we need to go.
 - **Vy:** Does the door have a keyhole on her side?
-- **Jeff:** Oh, okay. Never mind. Can I talk to Theron still?
-- **Jeff:** I'm gonna try, actually. And then you'd be like, Baron, can you hear us? Are you okay? The door just slammed shut, and there's no way for us to open it.
-- **Jeff:** I'd like to leave a message.
 - **Vy:** The voice mailbox is full.
-- **Jeff:** Can I read what can I read what the remaining titles are on the doors?
-- **Jeff:** It's gone.
-- **Jeff:** I just, like I wanna go to the remaining doors.
 - **Vy:** Oh, there's a birdie.
 - **Vy:** Okay. Pause real fast from the game. I really just need you to hear what Lexi just texted me. She said convention life is weird. Sometimes you get friend requests from people who play dwarves professionally in the gaming circuit. So she sent me a screenshot of this person's face book profile, DMZWURG. The profile photo was of a castle, a drawing of a castle. The bio says, I am short fat bearded person who contemplates and tries to research items and publish game rules. She's like, do I accept? She's like, there's only four mutual friends. One of them being a Gygax. Do I friend him? She said, my dad warned me about strange men on the Internet, but he didn't warn me about the dwarves.
 - **Vy:** She's friends with the Gygax's daughter.
-- **Jeff:** And she doesn't even play D and D. She plays Pathfinder.
-- **Jeff:** I don't want to go into any of these.
 - **Vy:** What if the lord of knowledge knows how oh, wrong thing. What if the lord of knowledge knows how to get us out? Let's ask him. He's knowledgeable. He'll know. My God. I can't click the right thing to save my life.
-- **Jeff:** Okay. What? Our original goal, guys, for coming to this dungeon.
-- **Jeff:** I was gonna say we're looking for information on God's Bane, and it feels like we're getting really distracted. So what would.
+- **Vy:** Okay. What? Our original goal, guys, for coming to this dungeon.
 - **Vy:** Sorry. My Istus modifier is so low.
-- **Jeff:** First of all, it sounds like you're dying in a room over there, so you go you go have fun in your death room. We're gonna figure out God's Bane. And as a avid note taker, I know without a spread of doubt that, a prince of darkness made God Bane.
-- **Jeff:** Is it the prince of darkness? Which one is that?
-- **Jeff:** I don't remember who made God's beam.
-- **Jeff:** I thought there was a one girl.
-- **Jeff:** Yeah. Okay. That's fair. I guess, is Vi actually going into the, Vy is going into lord I'm going in lord of darkness. You know what? F it.
-- **Jeff:** Okay. Okay. I come up here and, like, look in at Vyze and, like, Vyze, which there's nothing in my door. Was there anything in yours?
 - **Vy:** It says shredded tapestry for ogma.
-- **Jeff:** Oh, okay. Can I ask Agua if he knows why his tapestry is shredded in this session?
-- **Jeff:** I am trying to find a spell that lets me talk to any spiritual bean I've met. It's something. I've read it a few times. I do have commune.
+- **Vy:** Oh, okay. Can I ask Agua if he knows why his tapestry is shredded in this session?
+- **Vy:** I am trying to find a spell that lets me talk to any spiritual bean I've met. It's something. I've read it a few times. I do have commune.
 - **Vy:** Yeah. Now I have Zach's number, though, so it worked out.
-- **Jeff:** Okay. I'm oh, I can rich can I ritual cast this real fast?
+- **Vy:** Okay. I'm oh, I can rich can I ritual cast this real fast?
 - **Vy:** This is slide.
 - **Vy:** But it does it slide up?
 - **GM:** Okay. You grab the key and you begin to pull. And you hear a cracking, and it continues, and you watch as the rock beneath the key crumbles away. Accurate, accurate Vy crumbles away, leaving you holding the intact key. As you do that, the individual approaches you. Know this. Fate is not what is set in stone. Fate is simply the most likely thing to occur. These prophets who claim that things are this way or that are all wrong. You forge your own path. Nobody else. Nothing else. Not fate. Not the divine. Just you. Go forth, hero. Can you roll me a d three, please? I'm not gonna I'm not gonna spoil all of my secrets. Whether or not the it'll tickle, you have lost the bane of the hunted. Okay. Yeah. I may have been inspired a little bit by the book there. It's too good of a line. Come on. You now have the key there.
 - **Vy:** Nope. I'm being hunted. It's coming. We just gotta go. We've been waiting on you. Let's go.
 - **Vy:** I see any glowing door?
-- **Jeff:** So corner of ride directly one eighty.
 - **Vy:** Darren, if you're wrong, I'm gonna beat you up.
 - **Vy:** Not wearing a crown.
 - **Vy:** Before I walk in, Do does he have clause?
 - **Vy:** Can you take the gloves off?
 - **Vy:** You sure it's the glowing one? I prefer the empty rooms. I didn't go to school.
-- **Jeff:** Now Vy,
-- **Jeff:** He the the nicest the nicest Sassaman is just trying to help you. If you look at, Bulldozer, he's not afraid of him, so he can't be a bad guy.
 - **Vy:** What is bulldozer doing?
 - **Vy:** Go in. Bye, Di. I'm haunting your ass. Don't like this.
 - **Vy:** Gotta go. I gotta get out. This isn't working.
 - **Vy:** I should have flipped my coin.
-- **Jeff:** I get Kristen's old problems.
 - **Vy:** That's Vy name. What's yours?
 - **Vy:** Theren is there a chair now? Because originally, there wasn't a chair.
 - **Vy:** Bulldozer in the room with me, or did he get logged out?
@@ -871,37 +195,23 @@
 - **Vy:** Wanna reach down or I guess not really reach down, but I wanna give him, like, a little head scratch. He's behind the.
 - **Vy:** Hey, guys. Weird thing just happened. I talked to the assassin, and he just let me go. There was no real test to it. He said I had to leave there alive. That was the test, and I was successful, but I didn't have to do anything. Just sat down and we talked. It was good. I got to ask so many questions. On the plus side, I think he was causing the haunting. So since he let me go, he was done haunting me hunting me.
 - **Vy:** Any of them Glucor Jeff?
-- **Jeff:** Good question. Are any of them glowing for.
-- **Jeff:** Okay. Can I can I go check out the Lord of Man?
-- **Jeff:** Sure.
-- **Jeff:** That's a good question. The sign outside this room was glowing, and it's indicating that you have or something for me.
-- **Jeff:** The Lord of Magic's room is a preparation room?
-- **Jeff:** How does one become the lord of magic?
-- **Jeff:** Okay. What do you require?
-- **Jeff:** Define want. Do you want me to tell it is, or are you going to steal it from me?
-- **Jeff:** And what do I get if I give you this memory?
-- **Jeff:** I don't want to give you my fondest memory. I don't think it's worth becoming the lord of magic to give up what is most precious to me.
-- **Jeff:** I thought that you already said that this room is the preparation room for the lord of magic. So.
-- **Jeff:** I don't. It sounds like you do.
-- **Jeff:** Hi. Don't know if I could find his memory.
-- **Jeff:** So my second fondest memory in exchange for a fiftyfifty at either How to Become the Lord of Magic or what this room does.
-- **Jeff:** Okay. I think I can live with that. I just need to tell you my second favorite memory.
-- **Jeff:** I didn't add my back store to my character thing on here. I'm a fool. I'm a fool.
-- **Jeff:** I mean, I have a story that I can make up and I had it ready. I just needed to know my own fucking name and I don't remember it.
-- **Jeff:** Oh, Adeline, why did you remember that and I didn't? Bless my soul.
-- **Jeff:** So my favorite memory ever involves me and my mother, and I will not get into that. And that memory will stay with me forever. But my second favorite memory involves me and my father, and I would do anything to get rid of the memory of that man. This seems like a very nice first step. I must have been thinking of the memory, I must have only been 10 or 11. It's when my father hadn't become deranged yet and still felt like a father. We were spending the afternoon together just walking through town. My mother was, the princess of our settlement and my father was an outsider, and I just got to see everyone in town, light up at her glow and say hi, and she just. So happy to see everyone. My father just was there alongside her and felt like her little rock, like her little safe space, and it made me feel so safe standing in the middle of them. I feel so loved from my right, so safe from my left. Unfortunately, that all went away. Six years later? Yeah. Pretty math. Six years later, he ruined all of that for us. But that is the last fond memory I have of him.
-- **Jeff:** I want to learn how to become a lord of measure.
-- **Jeff:** You're currently collecting the pieces of God's plan as we speak. Can you give us any insight into how we can go about that better?
-- **Jeff:** On memory.
-- **Jeff:** A good question. I'm sure Jeff might know.
-- **Jeff:** Okay. Thank you. I that's a lifetime ago.
-- **Jeff:** Thank you. Preparer of the Lord of Magic Room.
+- **Vy:** Good question. Are any of them glowing for.
+- **Vy:** Okay. Can I can I go check out the Lord of Man?
+- **Vy:** That's a good question. The sign outside this room was glowing, and it's indicating that you have or something for me.
+- **Vy:** The Lord of Magic's room is a preparation room?
+- **Vy:** How does one become the lord of magic?
+- **Vy:** I don't want to give you my fondest memory. I don't think it's worth becoming the lord of magic to give up what is most precious to me.
+- **Vy:** I thought that you already said that this room is the preparation room for the lord of magic. So.
+- **Vy:** So my second fondest memory in exchange for a fiftyfifty at either How to Become the Lord of Magic or what this room does.
+- **Vy:** I didn't add my back store to my character thing on here. I'm a fool. I'm a fool.
+- **Vy:** I want to learn how to become a lord of measure.
+- **Vy:** You're currently collecting the pieces of God's plan as we speak. Can you give us any insight into how we can go about that better?
+- **Vy:** A good question. I'm sure Jeff might know.
+- **Vy:** Thank you. Preparer of the Lord of Magic Room.
 - **Vy:** Istus.
 - **Vy:** Thank you. Oh, thank you. That's very sweet.
 - **Vy:** Can I ask the question?
 - **Vy:** Was is the first guy actually wearing glasses?
-- **Jeff:** We didn't catch that.
-- **Jeff:** It's okay. You're not the only one that went crazy for the past.
 - **Vy:** Were you any different than normal? Do any of the. Any of the rooms glow for me still?
 - **Vy:** Hope that room's bigger, or I will have claustrophobia, says the dwarf who grew up in the mines.
 - **Vy:** Is disappointing.
@@ -909,467 +219,153 @@
 - **Vy:** No. He can take the lead.
 
 ## Session 8-20-25
-- **Jeff:** A multi minute debate about the choice line choice to be.
-- **Jeff:** This isn't fun anymore. Just go.
-- **Jeff:** Question for you, Jacob. What? Chris Scribbler started, and it's telling me major NPCs. Who in the who they're not supposed to look at that? I'll stop.
-- **Jeff:** Well, I'm assuming people know these because I can recognize at least most of them. I don't know who this Earthshaper is.
-- **Jeff:** The guy we saw for ten minutes is a major NPC. Don't think so either.
-- **Jeff:** No. That makes sense. I was like, did I miss something? Am I super behind? That's where they go. Okay. That hurts. I'm sorry. I don't know how that where that came from. Actually,
-- **Jeff:** Uh-huh. Lost or ailments? Did I lose the bank of choice? Yes. Oh. I think.
-- **Jeff:** I really lost a paranoia one. Mhmm.
-- **Jeff:** Alright. Your lack of the Oxford comma, very disappointed.
-- **Jeff:** I'm sure your students will give you just as much help.
-- **Jeff:** Oh Vy, wait, wait, wait, wait. I'm the prince.
-- **Jeff:** I mean, technically, I think I am a.
-- **Jeff:** Remember what happened in the dark green.
-- **Jeff:** Close are we talking? Like, 25 feet? Because, I mean, we gotta hold on. I can.
-- **Jeff:** I'm pretty close.
-- **Jeff:** I'm apparently Prince Jeff. Who are we speaking to?
-- **Jeff:** Question. Are you called the prince of lies because all you do is tell lies, or are you called the prince of lies because you sometimes lie?
-- **Jeff:** I look at, bulldozer at that moment and go, no. No. You're okay. You're okay.
-- **Jeff:** My whole, like, demeanor goes, like, Fun is gone from bun. We're all having good times. Good times.
-- **Jeff:** We have met a statue version of you who is very entertaining to talk to. How is the statue version and the you version here talking to us?
-- **Jeff:** They do nothing to capture your elegance and beauty.
-- **Jeff:** Was telling how would my lies do? Am I lies up to snuff?
-- **Jeff:** I'm terrified for my Lies. I should have used all. Looks like again, like, top to bottom. You describe what he looks like top to bottom? Phone? Yeah. He's. Okay. Cool.
-- **Jeff:** We are here on a very important mission. Somewhat also very important.
-- **Jeff:** They have a name. Notetaker.
-- **Jeff:** Yes? Question mark? Yes. Yeah.
-- **Jeff:** Yeah. We have Istis, the ex god of fates, and then Izzdyn, something sword. Okay.
-- **Jeff:** She seems to be doing alright. She's surrounded by Dogs. Lovely animals and plants.
-- **Jeff:** She is surrounded by things that look like animals and plants.
-- **Jeff:** We are not God. We.
-- **Jeff:** You're on. The god of the boules is coming. God of the boules. On the Lies. New backstory.
-- **Jeff:** Only to pet cats. Need a lot of bridles of capturing. Are we doing here? Gotcha. We're bounded. The porch.
-- **Jeff:** Hi. Hi. Hi. Hi.
-- **Jeff:** To be fair, that one day is felt like three weeks. 84.
-- **Jeff:** Wait. I just think that.
-- **Jeff:** Sir Princely God of Lies? I just need to verify something. I, Jeff, is the most important person in this party.
-- **Jeff:** It's not a lie? It's not a. So Jeff is I mean, I'll take that as confirmation here, guy. Wait. Does this cup already consist of just the three of us, or does bulldozer getting fluid dynamics? And what about our two friends that we've not seen in a hot minute? They're missing.
-- **Jeff:** Of them is gonna become the queen of shadow and darkness somehow magical.
-- **Jeff:** The one you're.
+- **Vy:** The guy we saw for ten minutes is a major NPC. Don't think so either.
+- **Vy:** Question. Are you called the prince of lies because all you do is tell lies, or are you called the prince of lies because you sometimes lie?
+- **Vy:** I look at, bulldozer at that moment and go, no. No. You're okay. You're okay.
+- **Vy:** Yes? Question mark? Yes. Yeah.
+- **Vy:** Yeah. We have Istis, the ex god of fates, and then Izzdyn, something sword. Okay.
+- **Vy:** Sir Princely God of Lies? I just need to verify something. I, Jeff, is the most important person in this party.
+- **Vy:** Of them is gonna become the queen of shadow and darkness somehow magical.
 - **GM:** True or false? I'll know either way. Oh, no. Not this. And he kinda swings the blade out here. This is a much more primitive device. Simply stab, thrust, slash. No. The one I'm talking about severs the very soul. Can even sever the soul of the Vy.
-- **Jeff:** Yes. But it doesn't have to be today.
-- **Jeff:** It matters to seven.
-- **Jeff:** If the sword you're holding is so primitive, do you mind if I take it off your hands?
-- **Jeff:** You can't kill us.
-- **Jeff:** Not again.
-- **Jeff:** It's loaded. Yeah. But it's black. Should I go back?
-- **Jeff:** Yeah. We're in what's his name's. Phone room?
-- **Jeff:** Somehow it's already open. Somehow it's already.
-- **Jeff:** Yours looks so different than mine. You mean? Oh, what the heck? I understand your question now.
-- **Jeff:** That's fine.
-- **Jeff:** Oh, Brandon's going for it. She's just.
-- **Jeff:** So I was like, where's the green lady? Green? I don't know how to look.
-- **Jeff:** I it looks like we all have a leaf though still. Somehow, Brenda got gypped. She just got the throne from, That's why where's Satch? She'll come for my bulldoze.
-- **Jeff:** Yeah. So about a week ago, I would say now, Jacob Brandon messaged me. He's like, can you see Miranda's, Albaar? And I was like, no, but she can probably see mine because she's behind me. So that played out exactly as.
-- **Jeff:** Worry. In the future, I'll just be in a different room. It will really get this going.
-- **Jeff:** Don't ask a question. It is wise. No.
-- **Jeff:** Could be part of the group.
-- **Jeff:** They would worship him and appreciate his strength.
-- **Jeff:** I theoretically have a GED. Right.
-- **Jeff:** In theory, I worship. Someone yes. He has it starts with an o.
-- **Jeff:** Yes. Glad you remember. At Baldur's Gate 3.
-- **Jeff:** Alright. Huddle up, friends. So what we know, we know where all of the pieces of God's Bane are. In theory. Also in theory know where the handle is. Know where that is.
-- **Jeff:** And do you yeah. So, anyway, we have a shard. Ottawa has a shard. Underwater has a shard, and the volcano has a shard. It's only four. That's four now.
-- **Jeff:** Yes. Yes. So we hypothetically know where all pieces are. We hypothetically know how to use it theoretically. What we don't hypothetically theoretically know is how to combine them, which is why.
-- **Jeff:** We were gonna confirm that at the four.
-- **Jeff:** Yeah. But here we are. Go.
-- **Jeff:** And here we are. Where's here, by the way, sir? That is now the distance. Doesn't count as one of our three questions.
-- **Jeff:** Jeff, I swear to god. This ant is just curious.
-- **Jeff:** But the question brought him back. No. Sad act. Is no question. Curious as to my surroundings. It's an interesting place.
-- **Jeff:** I am familiar with the place I'm in. You can count on that. Enokio exists.
-- **Jeff:** He's got a unicorn horn that grows. Not his nose.
-- **Jeff:** Geppano is not human. He is tiefling.
-- **Jeff:** I'm gonna stick to what I just reasoned through in that we should ask about how to combine. Great. How do we ask? We nope. We need three questions on that to determine the truth. Can I No more questions? I was gonna ask the DM.
-- **Jeff:** Am I do I know anything about the prince of lies specifically on if casting magic in his presence would give me kills?
-- **Jeff:** I rolled a 10 somehow. K.
-- **Jeff:** Your boy is not gonna catch his zone of truth then. Hold off on that one. Okay. I think Jeff is owed a description of where he is. Up to the print discretion. Yeah. Oh, is Vy us through an ad.
-- **Jeff:** It is it is gorgeous. Do I see anything out these windows?
-- **Jeff:** Oh, oh, yeah. Not terrifying at all.
-- **Jeff:** Wait. Wait. Wait. I'll never ever get to use this again. And I have to say I've used it once in this stupid campaign. First item I ever got. Can I?
-- **Jeff:** You did throw out a lot of derogatory words there, friends. Can I pull out the orb that points north?
-- **Jeff:** Didn't mean derogatory in that. I just literally have never found a use for this. I've had it for literally this entire campaign, and this was the only time I could think to use it.
-- **Jeff:** No. The first time I ever got, I use all the time. I like that one. Cool. Cool. We're dying. We're spinning constantly. So team, is that the game plan? Can I can I just, like, walk up behind Theren and give him, like, a little pat to, like, push him forwards? Vi puts her finger on her nose.
-- **Jeff:** I don't think we wanna know about the past, more like the future for us of, like, how we're going to recombine. Are we assuming it's just gonna magically happen when we combine all the pieces? But we need to make three questions about this process so we can discern the truth. I mean, theoretically, Keith could ask the same question exact question three times. Fair. Is that sounds like a plan that we could undertake. I am for it.
-- **Jeff:** I'm trying to talk in statements.
-- **Jeff:** Two are a lie, though.
-- **Jeff:** We know something to be true. I'm down.
-- **Jeff:** As a statement, we are giving Vi an aneurysm.
-- **Jeff:** It's not like the forge is gonna have the recipe on the wall. Prince of sir, prince of lies. As a statement, we were very interested earlier in seeing your forge. I see that you can change scenery. Show me the forge. Didn't know how to say that without a question.
-- **Jeff:** I would like to see the forge. I think for our purposes, we would be able to ask and ask you these three questions a lot easier from the forge as a setting.
-- **Jeff:** This place is actually the one we left and not a fake one. Okay. This place is definitely the one we love and not a fake one. Yes.
-- **Jeff:** Thing if you would suss out any lies.
-- **Jeff:** No. Merely a bit.
-- **Jeff:** Bye, guys. That's been fun. Vy disappears. Lies trapped with match, fat, whatever her name was.
-- **Jeff:** Has no available spell slots. I'm safe.
+- **Vy:** If the sword you're holding is so primitive, do you mind if I take it off your hands?
+- **Vy:** It's loaded. Yeah. But it's black. Should I go back?
+- **Vy:** Yours looks so different than mine. You mean? Oh, what the heck? I understand your question now.
+- **Vy:** Don't ask a question. It is wise. No.
+- **Vy:** And here we are. Where's here, by the way, sir? That is now the distance. Doesn't count as one of our three questions.
+- **Vy:** But the question brought him back. No. Sad act. Is no question. Curious as to my surroundings. It's an interesting place.
+- **Vy:** I'm gonna stick to what I just reasoned through in that we should ask about how to combine. Great. How do we ask? We nope. We need three questions on that to determine the truth. Can I No more questions? I was gonna ask the DM.
+- **Vy:** Am I do I know anything about the prince of lies specifically on if casting magic in his presence would give me kills?
+- **Vy:** I rolled a 10 somehow. K.
+- **Vy:** You did throw out a lot of derogatory words there, friends. Can I pull out the orb that points north?
+- **Vy:** No. The first time I ever got, I use all the time. I like that one. Cool. Cool. We're dying. We're spinning constantly. So team, is that the game plan? Can I can I just, like, walk up behind Theren and give him, like, a little pat to, like, push him forwards? Vi puts her finger on her nose.
+- **Vy:** I don't think we wanna know about the past, more like the future for us of, like, how we're going to recombine. Are we assuming it's just gonna magically happen when we combine all the pieces? But we need to make three questions about this process so we can discern the truth. I mean, theoretically, Keith could ask the same question exact question three times. Fair. Is that sounds like a plan that we could undertake. I am for it.
+- **Vy:** It's not like the forge is gonna have the recipe on the wall. Prince of sir, prince of lies. As a statement, we were very interested earlier in seeing your forge. I see that you can change scenery. Show me the forge. Didn't know how to say that without a question.
+- **Vy:** I would like to see the forge. I think for our purposes, we would be able to ask and ask you these three questions a lot easier from the forge as a setting.
+- **Vy:** Has no available spell slots. I'm safe.
 - **GM:** Oh, this will work perfectly. So you watch as Vy shrinks?
-- **Jeff:** Because she needed to be shorter. It's on. Hi, Donovan.
-- **Jeff:** Can I pet the doc?
 - **GM:** I'll say, you go to pet the duck, and Vy, you're looking up at him, and you feel something touch your leg. And, Jeff, you realize you're grabbing something that's, like, not you can't really see, and the illusion fades. And Vy is standing before you once again. Yeah. Hey, bud. Just Lies oh, wait.
-- **Jeff:** Oh, just my hands on her calf. Did it over again? Well, that's this has been fun, but we should go find the forge and forget everything that just happened in the past ten seconds. I'm telling Roxy. Wait till Roxy gets a load of this. I'm gonna laugh her ass off. I think we go up here. I have been down. We didn't explore that area. I have no idea where that goes. I'm just well, okay. I'm gonna go up here. Already ran this all. We're good.
-- **Jeff:** Hey, Vi. I know how Vy making choices with a coin. Left or right? Left his head.
-- **Jeff:** Oh, I did. I typed those in the chat. I forgot about that. That's fair. Yes.
-- **Jeff:** That's fair. Take it back. Oh,
-- **Jeff:** O, o. O.
-- **Jeff:** Crossed the mirror. Did she get caught?
 - **GM:** Are you looking in the mirror Vy?
-- **Jeff:** I glanced down the note, but my coin told me to go straight.
-- **Jeff:** Well, I guess I'm following by.
-- **Jeff:** No. Did you touch the mirror? Did you got.
-- **Jeff:** Is it one way glass or two way? Put your fingernail up to it, do the test.
-- **Jeff:** How to distract a party in one easy step.
-- **Jeff:** Are you up there? We have to find the Throne Room.
-- **Jeff:** Forge room.
-- **Jeff:** Gonna stay here the rest of the session, analyze this mirror. I when I ritual cast legends, Laura.
-- **Jeff:** Long does that take?
-- **Jeff:** I can't ritual cast legends lord, never mind.
-- **Jeff:** It's only if it's a famous object.
-- **Jeff:** I'm going straight.
-- **Jeff:** Can I go up from here?
-- **Jeff:** Is there a way into this center thing?
-- **Jeff:** Does Jeff remember the map Lies I can see?
-- **Jeff:** From my map and drawing skills, this room right here is the only one we haven't identified. I'm not sure. I think there's another door down here at the end of, like, the Dark Prince area. I thought we just didn't have a room for that, and that's why he appeared behind us. Or do we have wait. Is there a room here?
-- **Jeff:** Only gonna go back the way I just came. I'm gonna be split from, I guess, splitting from thy. Alright. I'm gonna go this way. Because then I know oh, fuck. Oh, hell. I'm.
-- **Jeff:** I'm driving the wrong direction. Nice. I'm gonna god. Is this thing still active? I'm gonna try and go through this room.
-- **Jeff:** Give, like, a little wave and just, like, keep slowly inching my way across the room.
+- **Vy:** How to distract a party in one easy step.
+- **Vy:** Gonna stay here the rest of the session, analyze this mirror. I when I ritual cast legends, Laura.
+- **Vy:** I can't ritual cast legends lord, never mind.
+- **Vy:** Can I go up from here?
+- **Vy:** Does Jeff remember the map Lies I can see?
+- **Vy:** From my map and drawing skills, this room right here is the only one we haven't identified. I'm not sure. I think there's another door down here at the end of, like, the Dark Prince area. I thought we just didn't have a room for that, and that's why he appeared behind us. Or do we have wait. Is there a room here?
 - **GM:** One of the skeletons on the ground in front of the central figure kind of raises its head up and starts waving back, and he BOOM slams the scythe down into the skeleton creature and then back up in like a lightning fast strike. Alright. Vy, you have reached the doors you may pass through if you wish.
-- **Jeff:** We'll wait for her to stop.
 
 ## Session 8-28-25
-- **Jeff:** Holy shit. I got a six.
-- **Jeff:** Just like to see, does the creature look hostile towards us?
-- **Jeff:** I would like to cast, Varn Theren. Give me a constitution saving throw. Who are you casting? A bad guy. But Theren the Prince of Lies can you beat him? Choose not to attack the Prince of Lies. That's fair.
-- **Jeff:** Really? What? I thought it wait. Wait. Silver barbs that I'm passing it through is through my Fey touch thing, so it's not expending a spell slot. And I thought that.
-- **Jeff:** He brought lower eggs like that.
-- **Jeff:** Awesome. I'm assuming he failed a constitution 15 savings.
-- **Jeff:** Ok, 38 damage.
-- **Jeff:** And that technically reduces his hit point maximum.
-- **Jeff:** That was an atrocious role, by the way.
-- **Jeff:** No. Wait. No. No.
-- **Jeff:** You can you can stop doing that. That looks like a big cone.
-- **Jeff:** This is looking like an everyone kind of thing.
-- **Jeff:** It's much better.
-- **Jeff:** I had to go and touch it. I didn't touch shit. Wasn't me this time. I know. I wasn't saying you. I just said Yahoo in general. Or.
+- **Vy:** Holy shit. I got a six.
+- **Vy:** Just like to see, does the creature look hostile towards us?
+- **Vy:** I would like to cast, Varn Theren. Give me a constitution saving throw. Who are you casting? A bad guy. But Theren the Prince of Lies can you beat him? Choose not to attack the Prince of Lies. That's fair.
+- **Vy:** Really? What? I thought it wait. Wait. Silver barbs that I'm passing it through is through my Fey touch thing, so it's not expending a spell slot. And I thought that.
+- **Vy:** Ok, 38 damage.
 - **GM:** Or from Jeff. Okay. Bye. Eight from Vy? Theren.
-- **Jeff:** Said six just because then that would be all the even numbers in a row.
-- **Jeff:** Resistance is poison.
-- **Jeff:** Don't be so pointed.
-- **Jeff:** Don't be so disappointed.
-- **Jeff:** Get a second number right, you're bed putting the lottery numbers in.
-- **Jeff:** I'm gonna summon Talon.
-- **Jeff:** I have a token, but I wanna take it back. I wanna take, like, two steps forward, I think. I'd like to move myself up here out of the comb question mark.
-- **Jeff:** Great. And then Tallinn will go. I'm 13 feet away from Lincoln. Little bubbly common.
-- **Jeff:** That's my action. As my bonus action, I'm gonna. Past use 100 mark on him, the big bad.
-- **Jeff:** And that's, the the only other action I have is to go to look at there and go, you just had to touch it. That's all.
-- **Jeff:** Well, sacrificed.
-- **Jeff:** No. Word tag. The Prince of Law.
-- **Jeff:** Ten, fifteen, 20. I'm gonna just move here so we're not all in a weird line. Can you no. I'm gonna go here. It's fine. It's fine. Yeah. I'll go here. Well, if I go here, I'm gonna go here. I don't wanna be, like, on the edge. Okay. I am going to I think I can do this if I understand my character correctly. I'm gonna bonus action cast spiritual weapons. At the fifth level, in the. You know what? Fuck it. It's a hammer.
-- **Jeff:** Oh, yeah. Better. Either one. This is fine. I can I'm gonna put it. A good question. Oh, it is floating. So I can I'm gonna put it just, like, next to whatever the fuck this thing is. I get to immediately make an attack roll with that. Does a 18 hit.
-- **Jeff:** What?
-- **Jeff:** Okay. Well, I'm gonna hold off, my inspiration that I have. I am then going to as my action, which I think I could do, I'm gonna cast divine intervention, which is going to let me cast guiding bolt also at the fifth level. Now this is the one I want to hit because it does more damage. But holy shit. What do you mean 18 doesn't hit? Use my inspiration just for free. I'm gonna use that.
-- **Jeff:** Okay. Fucking please does a 22 hit.
-- **Jeff:** Thank you. Okay. 17 radiant damage.
-- **Jeff:** And the next attack Akrose made against it before the start of my turn has advantage. And that's all I've got.
-- **Jeff:** Your boy's dead. That's what that means. It literally got.
-- **Jeff:** Okay. I have a I have a I have a technical question. So of the change in gravity, jumping isn't a move as it was on the regular plane. If he's paralyzed but can't move, can he jump? No. No. It's fine.
-- **Jeff:** I just jumped straight up and. The boing. The boing. Like, I'm not moving directionally except for up.
-- **Jeff:** Nothing. It's all good. We're just fucking with you. It's fine.
-- **Jeff:** He's only yellow.
-- **Jeff:** 13.
-- **Jeff:** By chance or any are these spells or magical effects?
-- **Jeff:** I'm just now I'm gonna take my advantage that I'm supposed to have that I forgot about.
-- **Jeff:** Formal thrill is more advantageous. I don't know. Sucking that's terrible anywhere. 12. They heard you. 12.
-- **Jeff:** 14.
-- **Jeff:** I need to give you a con saving throw to keep the spiritual weapon going. How does that work again? It's half the damage I took or. I just took 30 more. So,
-- **Jeff:** But I get advantage on this at least.
-- **Jeff:** Doesn't matter. I rolled a 13. Okay. Well,
-- **Jeff:** Don't want it.
+- **Vy:** I have a token, but I wanna take it back. I wanna take, like, two steps forward, I think. I'd like to move myself up here out of the comb question mark.
+- **Vy:** That's my action. As my bonus action, I'm gonna. Past use 100 mark on him, the big bad.
+- **Vy:** Ten, fifteen, 20. I'm gonna just move here so we're not all in a weird line. Can you no. I'm gonna go here. It's fine. It's fine. Yeah. I'll go here. Well, if I go here, I'm gonna go here. I don't wanna be, like, on the edge. Okay. I am going to I think I can do this if I understand my character correctly. I'm gonna bonus action cast spiritual weapons. At the fifth level, in the. You know what? Fuck it. It's a hammer.
+- **Vy:** Oh, yeah. Better. Either one. This is fine. I can I'm gonna put it. A good question. Oh, it is floating. So I can I'm gonna put it just, like, next to whatever the fuck this thing is. I get to immediately make an attack roll with that. Does a 18 hit.
+- **Vy:** Okay. Well, I'm gonna hold off, my inspiration that I have. I am then going to as my action, which I think I could do, I'm gonna cast divine intervention, which is going to let me cast guiding bolt also at the fifth level. Now this is the one I want to hit because it does more damage. But holy shit. What do you mean 18 doesn't hit? Use my inspiration just for free. I'm gonna use that.
+- **Vy:** Thank you. Okay. 17 radiant damage.
+- **Vy:** And the next attack Akrose made against it before the start of my turn has advantage. And that's all I've got.
+- **Vy:** By chance or any are these spells or magical effects?
+- **Vy:** I'm just now I'm gonna take my advantage that I'm supposed to have that I forgot about.
+- **Vy:** Formal thrill is more advantageous. I don't know. Sucking that's terrible anywhere. 12. They heard you. 12.
+- **Vy:** But I get advantage on this at least.
+- **Vy:** Doesn't matter. I rolled a 13. Okay. Well,
 - **GM:** It just moved forward. Vy, it is your turn.
-- **Jeff:** I gotta figure out what I'm doing. Hold on a minute. What she was gonna do got changed because she can't move. She is कनक. Shoot with her long bow.
-- **Jeff:** Specifically, she's shooting big bad, not the prince. 25 to hit,
-- **Jeff:** Seven damage.
-- **Jeff:** He's old. He's trying to remember if she has something. Okay. She's going to hit her long bow again. Well, that's the 17.
-- **Jeff:** That's a bummer. Okay. Now it's the Drake's turn. Forgot to go last time? I would like to make a 30 foot cone that only hits bad boy. I don't do very good job making these cones.
-- **Jeff:** Perfect. So I'm gonna use my breath weapon or Talon's using his their breath weapon.
-- **Jeff:** Then I need. A dex 13.
-- **Jeff:** Other awkward. Okay. Well.
-- **Jeff:** Half on a successful. Okay. So I still gotta do the damage.
-- **Jeff:** Two, three, four. Do I still roll all fa all in?
-- **Jeff:** Okay. It's 86. And half of 30 is 15.
-- **Jeff:** Oh, if that was lightning damage specifically, that matters.
+- **Vy:** Seven damage.
+- **Vy:** He's old. He's trying to remember if she has something. Okay. She's going to hit her long bow again. Well, that's the 17.
+- **Vy:** That's a bummer. Okay. Now it's the Drake's turn. Forgot to go last time? I would like to make a 30 foot cone that only hits bad boy. I don't do very good job making these cones.
+- **Vy:** Perfect. So I'm gonna use my breath weapon or Talon's using his their breath weapon.
+- **Vy:** Half on a successful. Okay. So I still gotta do the damage.
+- **Vy:** Two, three, four. Do I still roll all fa all in?
+- **Vy:** Oh, if that was lightning damage specifically, that matters.
 - **GM:** Does not. Still takes it. I can't I can't click on there are too many things on him. I can't oh, wait. There we go. Maybe. No. Is it just on you? It is. There we go. Anything else for you, Vy, or for Talon?
-- **Jeff:** I'm trying to read. I don't remember what this does. No.
-- **Jeff:** I'm paralyzed by the start of its next turn. Right? I'm paralyzed still. Right?
-- **Jeff:** 21.
-- **Jeff:** Cool. I still have been Jeff's. I still got more hit points than Jeff.
-- **Jeff:** You said I can do either an action or a bonus action?
-- **Jeff:** Is it a turn based thing?
-- **Jeff:** It's Vy first turn since I was paralyzed.
-- **Jeff:** Okay. Know what? We'll full send. I'm gonna cast guiding both.
-- **Jeff:** Does a 25 hit?
-- **Jeff:** That's all I can do.
-- **Jeff:** 9.
-- **Jeff:** Like I've seen heard this before. I do. 16.
-- **Jeff:** I am at one HP. Well, technically, I was at zero, and then my stupid, relentless endurance just went off.
-- **Jeff:** Do I get a save on the petrified?
-- **Jeff:** I magically cast another thing real fast?
-- **Jeff:** I'd like that.
-- **Jeff:** I save.
-- **Jeff:** I need to know, does the principalize laugh while he says this?
-- **Jeff:** No. He's not having fun, so he's not lying.
-- **Jeff:** Oh, off. I know at nine.
-- **Jeff:** Should have said this before this just went through, so I don't know if it'll happen anymore. Did you roll for damage on that?
-- **Jeff:** Assuming I can't silvery barbs it at this point.
-- **Jeff:** Hello?
-- **Jeff:** I did not yet. I was asking if I could.
-- **Jeff:** I definitely didn't do that.
-- **Jeff:** I certainly do.
-- **Jeff:** Cool. I will give that to Vi, obviously.
-- **Jeff:** Just I was gonna say just roll.
-- **Jeff:** I do forget. I do be forgetting.
-- **Jeff:** Yes or no, I'm being able to cast silver bars in this.
-- **Jeff:** No. You rolled the d 20 on damage or no?
-- **Jeff:** Oh, it's not an attack role. It'd be okay. I see. Fair enough.
-- **Jeff:** You need to shoot me?
+- **Vy:** Cool. I still have been Jeff's. I still got more hit points than Jeff.
+- **Vy:** I magically cast another thing real fast?
+- **Vy:** Should have said this before this just went through, so I don't know if it'll happen anymore. Did you roll for damage on that?
+- **Vy:** Just I was gonna say just roll.
+- **Vy:** No. You rolled the d 20 on damage or no?
 - **GM:** I unfortunately, Jeff is no longer invisible. I need. Vy. Vi. Do you wanna be odds or evens? So, Jeff, you will take two. Jeff, I need two d 10 rolls. Vi, I need one.
-- **Jeff:** No. Okay. I rolled five for both.
-- **Jeff:** Both with advantage. Yeah. Exactly. I mean, if oh, a twenty three eleven.
-- **Jeff:** Rolled a one.
-- **Jeff:** This camera's 21.
-- **Jeff:** Please save. I'm paralyzed, so I can't move. You're paralyzed still?
-- **Jeff:** Then he would immediately take yeah. Can he take the one I failed if he lives? Take the beam. We really retcon this. Retcon it more where he has to roll his own safe.
-- **Jeff:** I have a question. Okay. So I have a tax per action two.
-- **Jeff:** Can I do a long bow and my chaos bolt? Got any.
-- **Jeff:** Is from my dragon mark.
-- **Jeff:** Weird. DND Beyond has it where it's under actions and not spells.
-- **Jeff:** Don't know. It's the same. I don't know. Let's see if I have I don't know if you have it. I don't know your character. You cast speak with animal. Will that do? Did she throw a healing potion at me thinking Baldr's skin?
-- **Jeff:** I can cast speak with plants at third level. Will that help you? Yeah. I do long ring do I long bow or chaos bolt? Cast bolt. Everyone does more damage. They do the same. Well, then But long bow does one d eight plus three. Does the long bow attack twice? So Yes. Probably that one. Chaos bolt does two d eight. Plus one d six. Fuck it.
-- **Jeff:** Okay. I don't know if we're gonna make it that far, my guy.
-- **Jeff:** I'm just gonna since when have I had a smoke grenade? Oh, I forgot about these. It's not really gonna help me right now. Okay. I'm just gonna shoot my longbow.
-- **Jeff:** Four damage from the longbow. One damage from hunter's mark.
-- **Jeff:** And please hold. I am within 30 d of my Drake. It can see me. So it's doing another d six. That's a one of lightning dam.
-- **Jeff:** I'm pulling back. I'm going, needs people to stop touching things. And I release it, and it shocks him, and he goes and then falls or whatever.
-- **Jeff:** Are we still.
-- **Jeff:** Are we still in combat?
-- **Jeff:** Because I was ready to turn my bow on the principle of lies.
-- **Jeff:** I'm paralyzed still.
-- **Jeff:** That is not.
-- **Jeff:** Will you please Jeff, Theren.
-- **Jeff:** Heck yeah.
-- **Jeff:** That's a word. I'm writing I'm writing.
-- **Jeff:** I'm gonna gain. Well, I'm gonna do my channel divinity healing thing to give myself another 25 and then I think I have another 28 left of healing if anyone needs it to get up to half. I think Aaron would need it.
-- **Jeff:** I have all 28. I'm at 46.
-- **Jeff:** 18.
-- **Jeff:** Mean, you gotta go for question three to really figure it out.
-- **Jeff:** You can get spicy and ask about not question.
-- **Jeff:** Soma's another one.
-- **Jeff:** At least he's hesitating this time. He learned something. Fice pen Syllen.
-- **Jeff:** That's hired too. I'll let you know.
-- **Jeff:** I can cast comprehend languages through my helmet and just read it.
-- **Jeff:** Okay.
-- **Jeff:** Wanna make sure Theron's not lying to me after I just saved us.
-- **Jeff:** You.
-- **Jeff:** Pick what color it is?
-- **Jeff:** And does it make sounds if different people use it? Like, if Jeff used it, would it sound like a duck hitting something? I don't think it's true.
-- **Jeff:** Unless I'm on tall when I can't go over a shoulder.
-- **Jeff:** Thanks for having us.
-- **Jeff:** Just need us sprinting for the portal.
-- **Jeff:** Will, for sure, probably, maybe, possibly think about it. I would like to, Darn it. Where'd it go? I would like to, ride on my train.
-- **Jeff:** Okay. He's also okay. Tall Tallinn's a medium size now. What does that mean?
-- **Jeff:** Cool. I wanna ride him out.
-- **Jeff:** It's like I got fucked up fighting a statue of a god once. I'll do it again. Come at me.
-- **Jeff:** I got Syllen. He's here.
-- **Jeff:** That's We got collection. I wanna hop off, and I wanna hold up for office.
-- **Jeff:** Can I walk over here? And I'm pretty sure if I remember correctly, I have a stone statue of a duck.
-- **Jeff:** So this is Zane wasn't yes. It was one we were he's in the CritScribbler's most important, NPCs. Whatever the stone giant is that we didn't disturb his, whatever. Technically, Miranda got two presents from him, if I remember correctly. And aren't they little stone statues of stuff? She got an owl for Zane and a duck for me. No. I buy a little statue of the lot.
-- **Jeff:** Farther back. Can I take my little duck statue though and just, like, place it on this?
-- **Jeff:** Now if we only had Donovan and the mushroom, The mushroom's name? Yeah. Quack, pack, pack.
-- **Jeff:** Is there anything here? That's all.
-- **Jeff:** Cool. Alright. So For the portal.
-- **Jeff:** Pull the pull the lever.
-- **Jeff:** Have to remember how we get out of this place.
-- **Jeff:** Should we go to the room with the unnamed and see if anything else is glowing in there, guys? No. Yes. The room with the, names of the things.
-- **Jeff:** I still have to flip a coin? Yes.
-- **Jeff:** Alright, guys. Which way should we go? I'm gonna flip a coin and see if I go back to that room or not. Heads, I do. Tails, I don't. Tails, I don't. Alright. I was gonna say I'm following Maern, like, out. Except, have we figured out what the room is or where the deck of many things was created?
-- **Jeff:** A guy. We're dumb guys. The Syllen guys. Shouldn't we go say hi to them?
-- **Jeff:** Maybe he has a secret passageway like all the other ones. I'm gonna say hi to the bone, guys. Are you sure? Yep. How do you know? Your coin didn't say so. Okay. Had a sec of this with a bone, guys. Tails, I don't. Look. Ed. It has tails. Head. She's cheating. It says head.
-- **Jeff:** Hello? I don't know. Last time I was here, one of the bones on the ground tried to say something to me and got obliterated.
-- **Jeff:** Just poke one of the ones near me and be like, I know you can hear me.
-- **Jeff:** Can I do an investigation check on this room or perception? Just see what see if I can notice what needs done.
-- **Jeff:** Already beat this thing?
-- **Jeff:** Wait. Is there a is there a secret knowledge now? We already checked that. I got nothing. Hey. Phone brands? I wanna, like, step around these to come to the one that's in the center. I'm going to this guy. Is there another doorway hidden in here?
-- **Jeff:** No. But this is your room.
-- **Jeff:** You not gone and pushed, like, all the stones to see if there's a secret passageway?
-- **Jeff:** How long have you been here? A day.
-- **Jeff:** What do you do to entertain yourself?
-- **Jeff:** Does it do?
-- **Jeff:** That was rude. I was trying to be friendly.
-- **Jeff:** That's gotta be lonely.
-- **Jeff:** Well, we're going oh my god. I was trying to grab me. He can go back. Fuck you.
-- **Jeff:** Okay. Can I poke all the stones in your walls to see if any of our secret passage would?
-- **Jeff:** I am poking along this wall.
-- **Jeff:** Are you sure you've been poking?
-- **Jeff:** You're right. I went to this wall first. Tallinn is helping. He's not really sure what he's doing, but they're just, like, the animals stacked on top of each other just hitting along the wall like I'm doing.
-- **Jeff:** My door? Oh, shoot. I'm okay with that.
-- **Jeff:** Wait. Where is he?
-- **Jeff:** Is it unlocked? Direction, Darren.
-- **Jeff:** I'm in the mirror room.
-- **Jeff:** Do I see them? Is there door is this closed or open? Is this wall?
-- **Jeff:** Did you see if it was locked first?
-- **Jeff:** Do you call?
-- **Jeff:** Don't go into hallways. That's a fire hazard.
-- **Jeff:** I pick up one of the card backings? Maybe two.
-- **Jeff:** Didn't like that answer. That's terrifying. Can I investigate just a little bit of, like, what's on this tape? You said it was just, like, a whole bunch of stuff.
-- **Jeff:** I will. I wanna know what's gold.
-- **Jeff:** About a four? Advantage switch.
-- **Jeff:** Wait. I like inspiration. I use bardic inspiration.
-- **Jeff:** No. I that.
-- **Jeff:** Well, I have an eight now.
-- **Jeff:** Cool. It goes into the backpack. I have nothing else I wanna do here, so I'm just kinda chilling. Got gold. We're good. A gold scale, Roxy's gonna love it.
-- **Jeff:** Probably should be like that. It should be a raven blanket.
-- **Jeff:** Now I pull up my,
-- **Jeff:** Wanna see if it closed as well.
-- **Jeff:** Sure. I'm not my thing is that it doesn't activate when I pull it. I'm just, like, pull it like I'm just taking more of my inventory.
-- **Jeff:** I took a gold scale. I just investigated what are in the bowls, and it's hair, a green puddle, a gold scale that buy a stole, and wood.
-- **Jeff:** Advise Vy.
-- **Jeff:** Skull dragon scale.
-- **Jeff:** I'm proficient at can I help him?
-- **Jeff:** Unicorn hair, you say?
-- **Jeff:** There are plenty of cards around us. Who are we gonna ride it to?
-- **Jeff:** Wait. Just, give me a quick cursor, a glance around other cards. Are all of them the same right now? Like, I mean, they all match the two that I pulled. Like hardening? Yeah.
-- **Jeff:** Well, can we. I was gonna ask about the one that's on the east or the pallet. Is that one also dried out?
-- **Jeff:** Oh, no. Maybe? A what? Jug. Jug of what?
-- **Jeff:** I have a canter of endless mud. Have water rations probably.
-- **Jeff:** Even think about that. That makes sense.
-- **Jeff:** A decanter of endless mud.
-- **Jeff:** Did we put decanter of endless water in my inventory with just me remembering it was mud? Great.
-- **Jeff:** I can give you I can, I can give you a gallon, five gallons, or 30 gallons of water? Mud. Mud.
-- **Jeff:** It says, it stops pouring out when you start your next turn. Choose from the following options. Stream Mountain Geyser.
-- **Jeff:** Here's a gal in the mud.
-- **Jeff:** Should be proud of you.
-- **Jeff:** Tell me I can take something back?
-- **Jeff:** All the time, they go with me. You're kidding me? You don't know that it's gone with you? In the past. Well, On a different note, Marie.
-- **Jeff:** Good luck fighting on a scale.
-- **Jeff:** Okay. Sales line is still first.
-- **Jeff:** Well, how come that didn't work in the dungeon? Reduce their hit points to zero.
-- **Jeff:** I'll look in my mouth and summon nine cats, and you'll see what happens. Wait. How long our boons last an hour. Correct?
-- **Jeff:** I would like to fly. Oh, I thought we kept the boom. Well, I thought it says for the next well, I don't actually know.
-- **Jeff:** Well, mine said.
-- **Jeff:** Specifically, just has for the next hour. I don't know whether the boons started. So only when you do them.
-- **Jeff:** Kidding me? So.
-- **Jeff:** I would like to just start flying around to experience flight for once in my life. I thought the boon was still, like, helpless later. No. It's for the dungeon. Is that the same with the other boons we got? What are the boon? Well, I have boon of invincibility.
-- **Jeff:** We're kinda good to call them.
-- **Jeff:** I'm just gonna teleport to the edge here. We need it.
-- **Jeff:** Don't know. I called him Stoney.
-- **Jeff:** Are you in earshot? I am. Okay. He's back. Sorry.
+- **Vy:** No. Okay. I rolled five for both.
+- **Vy:** Both with advantage. Yeah. Exactly. I mean, if oh, a twenty three eleven.
+- **Vy:** Rolled a one.
+- **Vy:** Then he would immediately take yeah. Can he take the one I failed if he lives? Take the beam. We really retcon this. Retcon it more where he has to roll his own safe.
+- **Vy:** I have a question. Okay. So I have a tax per action two.
+- **Vy:** Can I do a long bow and my chaos bolt? Got any.
+- **Vy:** Weird. DND Beyond has it where it's under actions and not spells.
+- **Vy:** Don't know. It's the same. I don't know. Let's see if I have I don't know if you have it. I don't know your character. You cast speak with animal. Will that do? Did she throw a healing potion at me thinking Baldr's skin?
+- **Vy:** I can cast speak with plants at third level. Will that help you? Yeah. I do long ring do I long bow or chaos bolt? Cast bolt. Everyone does more damage. They do the same. Well, then But long bow does one d eight plus three. Does the long bow attack twice? So Yes. Probably that one. Chaos bolt does two d eight. Plus one d six. Fuck it.
+- **Vy:** Four damage from the longbow. One damage from hunter's mark.
+- **Vy:** Because I was ready to turn my bow on the principle of lies.
+- **Vy:** You can get spicy and ask about not question.
+- **Vy:** Just need us sprinting for the portal.
+- **Vy:** Will, for sure, probably, maybe, possibly think about it. I would like to, Darn it. Where'd it go? I would like to, ride on my train.
+- **Vy:** It's like I got fucked up fighting a statue of a god once. I'll do it again. Come at me.
+- **Vy:** I got Syllen. He's here.
+- **Vy:** Can I walk over here? And I'm pretty sure if I remember correctly, I have a stone statue of a duck.
+- **Vy:** Farther back. Can I take my little duck statue though and just, like, place it on this?
+- **Vy:** Cool. Alright. So For the portal.
+- **Vy:** Alright, guys. Which way should we go? I'm gonna flip a coin and see if I go back to that room or not. Heads, I do. Tails, I don't. Tails, I don't. Alright. I was gonna say I'm following Maern, like, out. Except, have we figured out what the room is or where the deck of many things was created?
+- **Vy:** Can I do an investigation check on this room or perception? Just see what see if I can notice what needs done.
+- **Vy:** About a four? Advantage switch.
+- **Vy:** Wait. I like inspiration. I use bardic inspiration.
+- **Vy:** Now I pull up my,
+- **Vy:** Sure. I'm not my thing is that it doesn't activate when I pull it. I'm just, like, pull it like I'm just taking more of my inventory.
+- **Vy:** I took a gold scale. I just investigated what are in the bowls, and it's hair, a green puddle, a gold scale that buy a stole, and wood.
+- **Vy:** Wait. Just, give me a quick cursor, a glance around other cards. Are all of them the same right now? Like, I mean, they all match the two that I pulled. Like hardening? Yeah.
+- **Vy:** I would like to fly. Oh, I thought we kept the boom. Well, I thought it says for the next well, I don't actually know.
+- **Vy:** I would like to just start flying around to experience flight for once in my life. I thought the boon was still, like, helpless later. No. It's for the dungeon. Is that the same with the other boons we got? What are the boon? Well, I have boon of invincibility.
 
 ## Session 9-11-25
-- **Jeff:** Hello, mister Scribbler.
 - **Vy:** We. Bought a big bad creepy thing while the principal eyes taunted us and Zane summoned a dragon and I summoned Syllen and. Jeff got down to a couple hit points left. Theron got knocked down and then kinda retconned, kinda DM'd Vy him and I left with 46 hit points so I was the coolest one there. And we Vy. Theron got the scroll that he had to touch that summoned Big Bad, and we did get answers to three questions that Theron asked about Oraging. Got the the sword. And then we went out of the forge, found the room for the Deck of Many Things, found some art supplies. I took a dragon scale, and Theren wants it, but he might not get it. And that's where we're at. Oh, and then we came back to Astral not Astral Prism, but, Istis's place.
 - **Vy:** I.
 - **Vy:** I have a gold dragon scale.
 - **Vy:** Was no dragon, just the scale.
-- **Jeff:** They weren't there. It was a shrine to them that just contained a piece of their power.
-- **Jeff:** Tell that to the ones that died.
-- **Jeff:** Get your card creation room.
 - **Vy:** Okay. But he touched it. After yelling at everybody else for touching things, he had to touch.
-- **Jeff:** Very trap like scroll, Had the words don't touch on it.
 - **Vy:** All right, let's back up. So, we go into the city that you sent us in, and we explore the city. And I tricked Baron into performing in the city. But before that. Oh, yeah. Before that, though, you stopped a thief and turned him to sit then the city turned him to stone, and we got invited to the Governor's Palace. And then we had to go figure out why all these underworld creatures were coming from the underworld to terrorize the city at night. And we, in doing so, found the dungeon and well, we found this entrance, and in the entrance, there was a thing to the Spider Queen.
-- **Jeff:** There's many shrines.
 - **Vy:** Was many shrines and then we found the Prince Of Lies Shrine and it teleported us to a dungeon. And in the dungeon, there were lots of things. We found the forge in the dungeon where Godsbane was forged, and that's where the scroll was that Xane just had or Theron just had to touch.
-- **Jeff:** That not what you sent us there for?
 - **Vy:** Don't know if we opened it.
-- **Jeff:** Actually good friends with Oghma, so that shouldn't be too hard.
-- **Jeff:** Little bit of a tricksters too somehow.
-- **Jeff:** A loading bar every time something's added?
-- **Jeff:** I don't know. Does it match this? I took a card. I'm 99% positive. Do I still have the card?
-- **Jeff:** Okay. I don't know if that matches the card I have. Does it look like this card?
-- **Jeff:** It's strange.
-- **Jeff:** The shadow wait. What shadowy creature? I. There a shadowy creature on this car? I'm just gonna queue.
-- **Jeff:** We're both holding it, like, the other way.
-- **Jeff:** Like, in person?
-- **Jeff:** Just Lies kits in this game?
-- **Jeff:** I don't know why she didn't say anything. She's gonna use the fresh troop. She told me that for some reason.
-- **Jeff:** Actually, like, damn near out of spells last because we haven't had a long rest in so long.
-- **Jeff:** Have two currently.
-- **Jeff:** It could be both real. We don't know this. You want this card? I'm holding card. It's real.
-- **Jeff:** Yes? Question mark. Did we not just talk about how the there was let's not, though.
-- **Jeff:** Fair enough. Fair enough.
-- **Jeff:** Yeah. He's a little scatterbrained. Tries his best.
+- **Vy:** The shadow wait. What shadowy creature? I. There a shadowy creature on this car? I'm just gonna queue.
+- **Vy:** Actually, like, damn near out of spells last because we haven't had a long rest in so long.
+- **Vy:** Yes? Question mark. Did we not just talk about how the there was let's not, though.
 - **Vy:** So you could lie.
-- **Jeff:** Weren't we kind of seeing a raven at the end of our, like, previous two dreams? And I saw that, Raven.
-- **Jeff:** Is this the same, Rave? Because I remember it having specialized.
-- **Jeff:** Oh, okay. Why?
 - **Vy:** Well, okay. So my confusion is I don't know who you are. But second of all, obviously, you're powerful and really cool. But the, concern I have is the reason we are collecting pieces is because somebody else was, and no one's doing anything to stop them. And even though you're really powerful, it seems like you don't care what's going on, and it's confusing.
 - **Vy:** So what when is it no longer a mortal versus deity issue then? Because if mortals are being affected by deities. But we can't know things because that shifts the balance, but the deities know the things. At what level of deity do you start to care or not care that they shift things?
-- **Jeff:** Woah. Bird be upon you.
-- **Jeff:** By giving us this information, you're changing fate, which is exactly what you said you shouldn't ever do by giving information.
-- **Jeff:** Well, our plan was to use it to save the world, but then you said that we can't save the world, so then we're gonna let the world die.
-- **Jeff:** Theren is a new god. Princess of shadow and glass is becoming the queen of air and darkness.
 - **Vy:** Like, currently or, like, in general?
 - **Vy:** So I can you tello.
 - **Vy:** So what can you tell us about the princess of shadow glass?
 - **Vy:** Theren would one find where would one mortal find such information?
 - **Vy:** There's so many questions.
 - **Vy:** You omnipotent?
-- **Jeff:** You don't like people messing with fate and time.
-- **Jeff:** If someone in the, like, past couple years may have accidentally wished away a dragon, how would you react?
-- **Jeff:** Okay.
-- **Jeff:** Is loaded. Oh, damn.
-- **Jeff:** This reminds me of the map that we used from the one shot. From,
-- **Jeff:** It'll yeah. That's all it needs. One where I was a I was a monk.
-- **Jeff:** Oh, yeah. She was, like, looking for us. Okay. Wow. We're going way back.
+- **Vy:** This reminds me of the map that we used from the one shot. From,
 - **Vy:** Roxay, come in.
-- **Jeff:** Just start sprinting.
-- **Jeff:** Yes. We're trying to keep up with Lies.
-- **Jeff:** Like to go back there.
-- **Jeff:** That's smart. Oh, I actually can't.
-- **Jeff:** I wave as they're, like, quasi king.
 - **Vy:** I'm here to see Roxy.
 - **Vy:** No work on just workshop it. It'll come around.
 - **Vy:** Well, I'm here to see Roxy.
-- **Jeff:** I'm here to see Rudy as yes.
-- **Jeff:** I meant there's a hall to the right.
-- **Jeff:** Ja, we gaan morgen aan.
-- **Jeff:** And what would that be? I mean, I'm working on the psychic part, but I'm not psychic yet.
-- **Jeff:** I'd like to magically cast detect thoughts, a spell I don't have.
-- **Jeff:** A strange sensation. You're having thoughts? You're detecting your own thoughts for the first time.
-- **Jeff:** Your voice, Outlook.
-- **Jeff:** I mean, technically, you're talking to yourself, so it might be an inner amount of log times two.
+- **Vy:** I'd like to magically cast detect thoughts, a spell I don't have.
 - **Vy:** We had a purpose, but I don't remember it because all I remember was I got to see Roxy.
-- **Jeff:** On our way to the Adrian Sea.
-- **Jeff:** RLC. That was close. Okay? There's a c involved.
-- **Jeff:** Aaron says that out loud,
 - **Vy:** It's a very long story. The short of it is we're in trouble with a god or a goddess. We're trying to stop another goddess from doing something. And we're dealing with deities and fae. What are you all doing?
 - **Vy:** Not that word again. Not fake. Oh, no. Looks around for a crow. Do I see it? Can I roll a perception check for a crow or raven?
 - **Vy:** Yeah. You're right.
-- **Jeff:** Can come back. Actually, Fran.
-- **Jeff:** We sure he's still in the dungeon?
+- **Vy:** We sure he's still in the dungeon?
 - **Vy:** Are you asking me to ask ISDIN?
 - **Vy:** You remind me. Does anybody remember if did I have Izzdyn talking to me last time I saw Roxy?
-- **Jeff:** Don't remember. I don't think so.
 - **Vy:** Great. Okay. Just before I start talking to my sword, I need to know how Roxy is gonna.
 - **Vy:** Okay. Darren, do you ask that do you tell me out loud that I should ask is, Din?
 - **Vy:** No. It's a sword. So maybe, actually. But.
 - **Vy:** Yeah. Eastern is special. I wouldn't.
 - **Vy:** Hey, Izzy, Isdan.
-- **Jeff:** Just to rush it.
 - **Vy:** What do you think we should do with milk york?
 - **Vy:** Melkior is somebody who tried to summon. A bad deity.
 - **Vy:** I don't remember. A week ago in d and d was great things, the eternal one.
 - **Vy:** The eternal one? Or.
 - **Vy:** What did he do to you?
-- **Jeff:** In prison, a lot of people. Slave labor and all.
-- **Jeff:** Rather us flip a coin? I'd flip a.
 - **Vy:** Wait. Do I still have to flip a coin?
 - **Vy:** Never going back.
 - **Vy:** Which one? The talking to the sword or him talking to a sword? Oh, thank you.
 - **Vy:** So the sword I talked to is named Izzdyn because there's a soul trapped inside. The soul was trapped inside by the eternal one, so Isdun is under the belief that Melchior needs to die.
 - **Vy:** I forgot. Addie, how could I forget?
-- **Jeff:** He stopped being my father the moment he ended my mother's life and tried to end it a second time somehow.
-- **Jeff:** Affair as soon as possible. I have been having premonitions of him escaping and working with a deity, and I have a feeling that a public execution will be the perfect stage to, Show that power happening.
-- **Jeff:** Same. That's right. If I.
 - **GM:** Oh, very well. We will work into scheduling his execution before the Maelstrom market comes in. I believe those that touches on most of the stuff we wish to speak about as a group. I believe that, Roxy and Zarek must return, to their post. Roxy says, nope. I'm taking a long lunch. I will see you maybe later today. It might be a very long lunch. Zack's like, fine. I'll go relieve the younger one. Rudy says, well, take Adeline with you and speak to him about what you heard from the prisoner. Zack looks at you. Jeff says, alright. Come with me. We're heading back to the prison. Sorry. I just didn't realize that bulldozer was underneath Zarek. Just move Zarek into so he tries to get up, and there's just, like, a it's like having a cat in your lap. Just Lies, k. And, with that, we'll have Theron. If you have plan, this could also be a good time if you wanna go to a shop to pick up some supplies. I think that Vy will probably be busy, and Jeff will have something going on. So you could probably they didn't explicitly say that you can't come with them. So if you wanna go with Jeff, you probably could if that's okay with Jeff, or you could do your own.
 - **Vy:** Would like to roll to see if there's any birds around.
 - **Vy:** You see that, Roxy?
@@ -1385,64 +381,26 @@
 - **Vy:** His name's Bulldozer. He's so sweet.
 - **Vy:** Bye.
 - **Vy:** Least it was harmless.
-- **Jeff:** That's fine. Is this the prison where he's being held and to be executed?
-- **Jeff:** That's fine. I will be inside in a minute. I just need to sit and collect my thoughts.
-- **Jeff:** Enough. Now that I'm here and semi alone, can I cast ritually, forbiddance?
-- **Jeff:** The big old text block. Ten minutes to cast. So ritually casting, it tossed twenty minutes, if I understand how that works. But you create a ward against magical travel that protects up to 40,000 square feet for a day. During that time, nothing can teleport in, use portals, gates, anything. No planar travel, no access from the astral plane, ethereal plane, Feywild, Shadowfell, plane of shift, any of that. I get to choose, type that if they're in the spells area, they take a five d 10 radiant damage on their turn. That's about it. I choose Fey.
-- **Jeff:** Yeah. Boy, how do I need to spend some gold? But yeah.
-- **Jeff:** Funny part, it says it's spent at the end of the or whatever. It doesn't matter. I'm just gonna cat pick it out of my inventory.
-- **Jeff:** 3,000 square feet.
-- **Jeff:** At 200 blah 200 by 200 blah.
-- **Jeff:** Oh, CritScribbler.
-- **Jeff:** I have a bunch of spells that I was like, I'm gonna play with ritual casting spells.
-- **Jeff:** Certainly is a different token, but I'm going in.
-- **Jeff:** Is a crafty one.
-- **Jeff:** Let's get it over with.
-- **Jeff:** Have to hold the muzzle.
-- **Jeff:** Avenue, like Okay. I'm fair. Off.
-- **Jeff:** I can't remember if I had his token behind me or not. I'm gonna reach out and grab his muzzle and think alakazam.
-- **Jeff:** Gonna, like, just take a, like, a half step back.
-- **Jeff:** That all that matters to you, power and strength?
-- **Jeff:** Had me. You had our. Wife who has a name. Had a loving wife, adorable son.
-- **Jeff:** Yet you still lost.
-- **Jeff:** Fortunately for you, a decision was made that. Will be executed today. I'm not sure you'll be seeing much of anything soon. I mean, there's not much you can do in your state. Can I, like do I have anything sharp on me? Hold on. I'm pretty sure I only I have a javelin. Can I just take out, like, the javelin? Just kinda, like, poke them a little.
-- **Jeff:** Not Lies stabby stab, but, like, enough to, like, you know, kinda, like, feel the point. It's Lies, I'm not sure you have much of a choice in this matter.
-- **Jeff:** Unlike you, I choose to die for what's right and to betray everyone around me for power. That means nothing.
-- **Jeff:** Are a fool. Current tense.
-- **Jeff:** Do that. I'm just gonna, like, toss his little.
-- **Jeff:** Bye, father. And this time, it is a final goodbye.
-- **Jeff:** Rejuvenate maybe?
-- **Jeff:** Will rest and check out the pawns when he is dead. He is under the notion that he is escaping and will wreak havoc on the city, and I'm inclined to believe him to some degree.
-- **Jeff:** Do we move up his execution?
-- **Jeff:** I should've just, like, banished him some.
+- **Vy:** Enough. Now that I'm here and semi alone, can I cast ritually, forbiddance?
+- **Vy:** The big old text block. Ten minutes to cast. So ritually casting, it tossed twenty minutes, if I understand how that works. But you create a ward against magical travel that protects up to 40,000 square feet for a day. During that time, nothing can teleport in, use portals, gates, anything. No planar travel, no access from the astral plane, ethereal plane, Feywild, Shadowfell, plane of shift, any of that. I get to choose, type that if they're in the spells area, they take a five d 10 radiant damage on their turn. That's about it. I choose Fey.
+- **Vy:** I have a bunch of spells that I was like, I'm gonna play with ritual casting spells.
+- **Vy:** Certainly is a different token, but I'm going in.
+- **Vy:** I can't remember if I had his token behind me or not. I'm gonna reach out and grab his muzzle and think alakazam.
 - **Vy:** Yeah, they're all live crickets.
-- **Jeff:** Oh, wait. I got I was like, what's happened?
+- **Vy:** Oh, wait. I got I was like, what's happened?
 
 ## Session 9-22-25
-- **Jeff:** So you know, I apparently selected spell sniper. Know what I'm gonna do with it, but I selected.
+- **Vy:** So you know, I apparently selected spell sniper. Know what I'm gonna do with it, but I selected.
 - **Vy:** Just a reminder to the DM, I will dip out probably around 06:45 to get to Dan.
 - **Vy:** That's totally fine. All your calls.
 - **Vy:** Give my crash course. We got we were back at the, former goddesses' tower place, and, we were telling them about. The nibble nibble nibble. Whatever. Nil bog. That's what it is. The nil bog. And, one of the assistant goes back and their legs are turning to glass. And as they get fixed, somebody else joins the room, and it's, fate queen who's mad about that we got them back in time to mess with fate and or set into time, set whatever. So we didn't get in trouble, but we got back sent to our world. But the person that was helping us got in trouble, and then we go to Petersborough. And in Petersborough, we find Roxy, the guard captain, the new governor, and a discussion about what to do with Jeff's father and. We decide to execute him. I go off with Roxie and come across the little tiefling. Jeff does a thing at the prison to kinda guard the area, and talks with his dad. And. Don't remember what Zane did. I think he bought stuff. Or Theren. Theron. Sorry. Theron bought, for spells.
 - **Vy:** Okay. Follow-up question. When you die in D and D Varn wait. Are there souls in D and D? Technically, when you die, don't you lose your soul?
 - **Vy:** You're still considered intact.
-- **Jeff:** Yes. Well. I was gonna see if I can finagle it to be at the jailhouse where my spell is was my goal.
+- **Vy:** Yes. Well. I was gonna see if I can finagle it to be at the jailhouse where my spell is was my goal.
 - **Vy:** Yeah. And he's not allowed human food for the foreseeable future. He keeps throwing.
-- **Jeff:** Secure? No. More secure? Maybe. Well, all three of us are here, and so is Roxy and then the two guards inside. There's a big number of people here, and I think we can stop anything that happen. Something will happen.
-- **Jeff:** Gonna guess an e.
-- **Jeff:** Can I solve the Vowel? No.
-- **Jeff:** This corner, yes.
-- **Jeff:** That is not what I wanted to hear. Do you what do you fuck. Eight.
-- **Jeff:** I had stopped. I'm on the lookout, so I could.
 - **Vy:** I got a three.
-- **Jeff:** Got a net one.
 - **Vy:** Sorry. Do you mean with Raven?
-- **Jeff:** Don't if it's not a Akrose, good. Whatever it was.
-- **Jeff:** As he's, like, coming by me, can I see if he's, like, how nervous he looks if he's nervous?
-- **Jeff:** Can roll fucking really 10.
-- **Jeff:** Okay.
-- **Jeff:** Ask him how his cabin is as he's coming by.
-- **Jeff:** No harm, nor I'm sorry. I'm just trying to make light of a terrible situation.
-- **Jeff:** I wish I could be there with you, friend.
+- **Vy:** Can roll fucking really 10.
 - **Vy:** Look toward bulldozer. I was trying to pull up bulldozer stats, but I can't find the sheet fast enough, just to see how he's reacting right now.
 - **Vy:** Okay. Does Nort carry the ax or drag big ax?
 - **Vy:** What's your question?
@@ -1450,515 +408,132 @@
 - **Vy:** I know what can make a chart circle like that?
 - **Vy:** Rolled nature as a wisdom for an eight.
 - **Vy:** I quickly report in my earpiece.
-- **Jeff:** Wanna check that body? I feel like we should check that body.
-- **Jeff:** It a crime to desecrate a crate desecrate a corpse in this world? I can't listen.
-- **Jeff:** Smash it a couple of times with the hammer. Make sure it's dead.
-- **Jeff:** Like a ducky mace. I don't know what that looks like. Like, a big yellow mace with, like, a duck handle.
-- **Jeff:** Do you see Jeff in, like, a fit of, like, hysteric aim anger, and you just, like, seem smacking your body, but all you hear is quack quack quack.
-- **Jeff:** For, like, five. Maybe not, like, crazy person hitting, but, like, a solid five.
-- **Jeff:** What, 40,000?
-- **Jeff:** 40,000, need.
 - **Vy:** Was gonna do a perimeter check, but I'm not logged in that far.
 - **Vy:** The whole area is just glowing with Jeff's magic.
 - **Vy:** Sky wants to lean over to Roxanne, go where did you find this guy?
 - **Vy:** Save over time.
 - **Vy:** Oh, we only have, like, seven minutes. So if we wanna just skip my part, that's fine. You and I can meet later or something.
-- **Jeff:** Maybe. I mean. Can I also ask, I'd like to ask Rudeus, like, have you noticed anything strange happening around the city recently? Like, strangers rolling through heading north or just, like, unusual faces?
-- **Jeff:** That seems acceptable.
-- **Jeff:** No. Just trying to understand the situation. Are on our way heading north, and I wanted to know if there's anything we should look out for. Somewhere in the middle of the Adrian Sea.
-- **Jeff:** No. Do you have any that you would recommend or people willing to take us up that far north?
-- **Jeff:** Will pay handsomely.
-- **Jeff:** Actually wanna put a wrench in, like, God's plan. So you think we can get one of those fishing boats to take us today?
-- **Jeff:** Roll the two. Does that help anything?
-- **Jeff:** Right. Bye, Picasso.
-- **Jeff:** I'll sublet as a horror attraction. This is where our dictator lived.
-- **Jeff:** Down for a coin flip. Also, if you wanted me to go first, I don't think I don't think much is gonna happen.
-- **Jeff:** Actually gonna break into the innermost sanctum if you can get that ready.
-- **Jeff:** I am I outdoorsy at all, Jeff? I got.
-- **Jeff:** If I understand, I'm not very outdoors. Do I realize that the axe cutting area is here, but the wood storage area is here and just feel disgusted as I am? Mike is disgusted. Jeff's just sitting here, like, a little confused to really hug up on that detail.
-- **Jeff:** I'm now on edge. I guess I'll open the door. I'll try to open the door.
-- **Jeff:** That's wild. I guess, can I go start off by trying to open this chest?
-- **Jeff:** That's fair. Is this an entryway? Or is this, whatever the like, is this a door?
-- **Jeff:** I can't see yours either. I'm in Alberta myself.
-- **Jeff:** That's a good question.
-- **Jeff:** I had to rejoin. Do you see this now here?
-- **Jeff:** K. I'd like can I can I, like, open door?
-- **Jeff:** Like, the pull up. Okay.
-- **Jeff:** I'd like to open the chest.
-- **Jeff:** Not gonna investigate that further. We'll just leave that there. Stop. How high is the Second Floor here? I'm more just asking if I can see these.
-- **Jeff:** Well, then I'm just gonna make my way, like.
-- **Jeff:** Interesting. I guess I'll just go check out the final chest, which is Hadissa one.
-- **Jeff:** I think it looks like there's a final two chests in this corner. So, I guess I'll just I'll make my way over here. My bad.
-- **Jeff:** No. It's are these doors that I can't like, I that I don't understand if they're doors or not? Oh, okay. Can I can I open door? Oh, god.
-- **Jeff:** Oh, Aaron would love these. Should I pack a few of the, like, older looking ones? Bring to Theron.
-- **Jeff:** Less. Can I then just quickly, as a final thing, just, like, glance over the desk at the papers to see if there's anything that, like, catches my eye?
-- **Jeff:** Perception. I have rolled 11.
-- **Jeff:** Oh, okay. I guess, can I read that letter?
-- **Jeff:** He had it ready, and I'm just gonna ignore it on accident. Rolled a one. There's nothing of importance.
-- **Jeff:** I would Theren a setting to make it so it's always there and just.
-- **Jeff:** Okay. You know what? You got me there. You got me there. That's fair.
-- **Jeff:** I don't want those gold.
-- **Jeff:** Think I'm done looking through here and, like, there's nothing of significance that I can tell. I'll probably work with you a little bit, like, offhand, maybe of, like, paying someone to clean up this house and then helping me, like because I do I think it'd be fun to lease it just because fuck it. Why not?
-- **Jeff:** Heck, yeah. I'm down.
-- **Jeff:** Cool. But that's all I had. Ocasa, why are you screaming? Why are you screaming?
-- **Jeff:** Really? Do you want me to just go grab it behind from behind me and just. Mean, I could if you need it.
-- **Jeff:** Cult of the eternal one two.
-- **Jeff:** Oh, and now it's gone again?
-- **Jeff:** For the slow kids in the back, their game is just detecting who's lying. Right?
-- **Jeff:** No. I'm done.
-- **Jeff:** Jack going to the temple or just listening? I'm just listening. Yep. Yep. Yep. Nope.
-- **Jeff:** Guess I will leave it up to Theren.
-- **Jeff:** Might not go. Jeff is not an academic.
+- **Vy:** Roll the two. Does that help anything?
+- **Vy:** I am I outdoorsy at all, Jeff? I got.
+- **Vy:** That's wild. I guess, can I go start off by trying to open this chest?
+- **Vy:** That's a good question.
+- **Vy:** Perception. I have rolled 11.
+- **Vy:** He had it ready, and I'm just gonna ignore it on accident. Rolled a one. There's nothing of importance.
+- **Vy:** Jack going to the temple or just listening? I'm just listening. Yep. Yep. Yep. Nope.
 - **GM:** Okay. For this one, I don't have an actual map for it. But you do see walking into the room, you see the, like, broken down walls and the little section that Vy climbs into, back after you guys initially defeated Melkior. And you see still in this room, you see a ornate table that kind of sits in the very center or on like a far wall, symbol to the eternal one, plastered or carved into the stone of the wall behind it, and on either side you see the two pedestals that are holding levitating objects one of which is the staff with a skull on the top of it and the other being a, jade colored medallion of a screaming horned face. On the alter was that.
-- **Jeff:** We just got her back.
-- **Jeff:** Long has it been? I'm assuming these haven't been happening.
-- **Jeff:** I was more saying I'm assuming these two events were having happening simultaneously. So I'm either at the cabin still or, like, just heading back.
-- **Jeff:** I am at the Longhorn Steakhouse. I'm heading back to town.
-- **Jeff:** Honestly, there was not a lot here. I do have some necromancy books for you.
-- **Jeff:** Yeah. Really interesting things like necromancy one zero one, I was told. For you. Let's meet in the town square by the center point.
-- **Jeff:** I remember there is a nice big tree in the town square with the lake surrounding it. There's docks always in it. There's a bustling market. There's archways everywhere, street lamps to guide our way there.
-- **Jeff:** Oh, Theron. Theron, I see you.
-- **Jeff:** From across the square, literally, it's a nice green square.
-- **Jeff:** I can't. Is my thing frozen? I can't move. What happened? Oh, I'm drawing. Don't know. I can't move with my.
-- **Jeff:** Can move with my mouse, but I can't move with my my, oh, there it is. It wasn't working. Okay. It was it was I was selecting, I think, something on the layer above or something. I don't know what's happening. Okay. How hello?
-- **Jeff:** Yeah. You didn't know. That's how we were doing it, like, most of the time.
-- **Jeff:** That's how like, for the entire last dungeon, we were just, like yeah. When they had to move constantly, Miranda was just sitting here going.
-- **Jeff:** Gotta be careful though because, you'll the w a s d selects the different things in the top. Right? Like, w is move, s is select. How I was randomly, I think, fucking up. Okay. Here you go, Theron. Here are all of the books I got for you. I think there's a couple more, but I grabbed the ones that looked the oldest because they're probably the coolest. I have a stack of at least 40 books for you.
-- **Jeff:** I have a stack of 40 books for you. Hands him two books.
-- **Jeff:** It's this newfangled thing of combining books into one.
-- **Jeff:** To make, like, a fucking something to write all these down.
-- **Jeff:** What? Hold on. I gotta write this. I'm gonna write this down. Jeff's.
-- **Jeff:** Cool. I'm gonna bring out the book and say I have this, but I'm also gonna roll a religion check because it's one of my highest, and I want a cool number.
-- **Jeff:** That does that help then? That's about all the information I have. There might be more in this book if you if you wanna look through it. I'm gonna need it back because I wrote it down in my inventory, and I don't wanna lose it.
-- **Jeff:** Let me call upon some memory I have. And and for whole what? Friend religion again?
-- **Jeff:** It's the same. Go with history. Oh. Dirty 20.
+- **Vy:** That's how like, for the entire last dungeon, we were just, like yeah. When they had to move constantly, Miranda was just sitting here going.
+- **Vy:** Gotta be careful though because, you'll the w a s d selects the different things in the top. Right? Like, w is move, s is select. How I was randomly, I think, fucking up. Okay. Here you go, Theron. Here are all of the books I got for you. I think there's a couple more, but I grabbed the ones that looked the oldest because they're probably the coolest. I have a stack of at least 40 books for you.
+- **Vy:** Cool. I'm gonna bring out the book and say I have this, but I'm also gonna roll a religion check because it's one of my highest, and I want a cool number.
 
 ## Session 10-2-25
-- **Jeff:** Fuck is in Mailchimp right now? Dad, we've been talking about this. Yeah. They didn't realize Lies is, like, a whole floating this is just a huge floating ship. It's been brought up multiple times. I don't think.
-- **Jeff:** Yes, Miranda.
-- **Jeff:** I think two cognitive brain cells to, like, reason together when we talked about needing a boat. And your guy, when you asked, said, no. But check at the Maelstrom Market that's coming in a few days. K. That would be on water since they are shipped people. That's how you're putting it together. It couldn't be any other explanation to you. It's a market. The Maelstrom Market we've talked about. Oh, okay.
-- **Jeff:** Beverly. I tell you where it says zoom out at the top.
-- **Jeff:** I believe you. Where are we putting our characters?
-- **Jeff:** If something fair and wait. I can pull up this character sheet. Right? I can find the I can find the campaign I'm in.
-- **Jeff:** There it is. I got we got him.
-- **Jeff:** Did I have my off screen discussion with Newton?
-- **Jeff:** Well, I'm going there.
-- **Jeff:** Sorry. I'm reading the stat block on razor's edge, and I'm baffled.
-- **Jeff:** Oh, yes. Can't actually roll for him.
-- **Jeff:** They're saying Vale? Probably.
-- **Jeff:** It's not veiled. The ice won't bail. What the. He gonna win? Is he gonna play in the market again?
-- **Jeff:** So I can buy instance.
-- **Jeff:** I know you literally just got done asking, but where did I go to? Because I know where I wanted to go to. I just wanna make sure it's, for some reason, not the exact same place she just got done seeing. No. I'm going to the crustacean where they sell pets. Okay. I was gonna go to the cartographer's cache. Alright. Cache.
-- **Jeff:** The 17 hit?
-- **Jeff:** There I decided to do it. I have his character sheet. I'm there.
-- **Jeff:** How much more logged on cookies? I can go check on that. They just need.
-- **Jeff:** Does she need them, or should I sell them?
-- **Jeff:** Hello, good sirs. I've come to get something appraised and to maybe buy some of your wares.
-- **Jeff:** I'm hoping as if I've seen that you've been around a lot, you might know what this might mean or is. I would like to pull out my crystal key that I've had for who knows how the fuck long.
-- **Jeff:** Thank you. Do seeing as you deal with compasses, would you be able to appraise this orb of direction?
-- **Jeff:** Hey, Bordie? I'm sorry.
-- **Jeff:** Yes. I rolled Arcana because I'm sitting here trying to find history, and I'm fucking dyslexic or whatever. And I my history is a place in my Arcana too.
-- **Jeff:** I know it's alphabetical. I'm just an idiot. Okay? But I rolled the plus two instead of the plus six.
-- **Jeff:** I'm kinda envisioning it somehow.
-- **Jeff:** Doing a lot of math over there. Yeah. Math is hard.
-- **Jeff:** Six minus two plus 18. Man, there's too many numbers.
-- **Jeff:** Thought we were friends here. I may not be the most informed, but I'm not an idiot. Know I could at least get 30 for this, maybe even 35, and you're gonna offer me eight?
-- **Jeff:** Oh my god.
-- **Jeff:** Sir, I, unfortunately might be too offended to sell this. Like, this has been in my possession for many, many years at this point. Like, I know it might not be worth 8 gold. I mean, it might only be worth 8 gold to you, but to me, it's almost like a family heirloom at this point. So I might hold on to it for a little bit, but thank you for the offer.
-- **Jeff:** That's not with advantage. You'll get there. That's a nat 20 anyways. 20 2.
-- **Jeff:** That is doubling your offer, which is very impressive. But, again, I really I got this for at least 700 gold, and I cannot give it away for 16.
-- **Jeff:** Haberiniz olsun güzeldi. No. I accidentally rolled advantage, and I got double twenties.
-- **Jeff:** Well, I said 30 to 35, and 32 is it is within 30 to thirty five. I will accept your offer, but I'm confused why we didn't start there.
-- **Jeff:** And do. K. Well, that takes care of the selling portion of my of my trip. I would like to know bye. And I'm hoping now that we're friends, we're gonna focus more on communication and. But I'd like to buy a mat from you, good sir.
-- **Jeff:** I hopefully would love to get a map of the North. The RLC. I keep saying Adrian.
-- **Jeff:** Oh, why? Do you have many people wanting maps of the North RLC?
-- **Jeff:** Is the market going to go to the North RLC soon?
-- **Jeff:** The North Varn? Fuck. Listen. Give me a geography check. I thought New Smyrna was in the very south point of the RLC.
-- **Jeff:** Northpoint of the RLC. Yes. Oh, and there's Yeah. Fair enough.
-- **Jeff:** Well, friend, custom map, that is true, but you just said you made one, so it's fresh in your mind. So it can't be that hard. And as you know, I just got 30 two gold pieces to my name, so I will offer you 30 two gold pieces.
-- **Jeff:** I am gonna come down by a single goal piece, Fred? This is the kinda camaraderie you wanna start off with. I could be your best paying customer.
-- **Jeff:** How about 60? We'll just we'll just be friendly, meet a little bit lower.
-- **Jeff:** Oh, 21.
-- **Jeff:** No, friend. I think that does it for our transactions. Thank you for all of the help you've been.
-- **Jeff:** Please just touch this magical book. Callbacks.
+- **Vy:** Beverly. I tell you where it says zoom out at the top.
+- **Vy:** If something fair and wait. I can pull up this character sheet. Right? I can find the I can find the campaign I'm in.
+- **Vy:** There it is. I got we got him.
+- **Vy:** Oh, yes. Can't actually roll for him.
+- **Vy:** I know you literally just got done asking, but where did I go to? Because I know where I wanted to go to. I just wanna make sure it's, for some reason, not the exact same place she just got done seeing. No. I'm going to the crustacean where they sell pets. Okay. I was gonna go to the cartographer's cache. Alright. Cache.
+- **Vy:** There I decided to do it. I have his character sheet. I'm there.
+- **Vy:** I'm hoping as if I've seen that you've been around a lot, you might know what this might mean or is. I would like to pull out my crystal key that I've had for who knows how the fuck long.
+- **Vy:** Yes. I rolled Arcana because I'm sitting here trying to find history, and I'm fucking dyslexic or whatever. And I my history is a place in my Arcana too.
+- **Vy:** I know it's alphabetical. I'm just an idiot. Okay? But I rolled the plus two instead of the plus six.
+- **Vy:** That's not with advantage. You'll get there. That's a nat 20 anyways. 20 2.
+- **Vy:** That is doubling your offer, which is very impressive. But, again, I really I got this for at least 700 gold, and I cannot give it away for 16.
+- **Vy:** Haberiniz olsun güzeldi. No. I accidentally rolled advantage, and I got double twenties.
+- **Vy:** And do. K. Well, that takes care of the selling portion of my of my trip. I would like to know bye. And I'm hoping now that we're friends, we're gonna focus more on communication and. But I'd like to buy a mat from you, good sir.
+- **Vy:** I hopefully would love to get a map of the North. The RLC. I keep saying Adrian.
+- **Vy:** Oh, why? Do you have many people wanting maps of the North RLC?
+- **Vy:** Well, friend, custom map, that is true, but you just said you made one, so it's fresh in your mind. So it can't be that hard. And as you know, I just got 30 two gold pieces to my name, so I will offer you 30 two gold pieces.
+- **Vy:** Please just touch this magical book. Callbacks.
 - **GM:** Okay. Yep. Nope. I totally lost track of time. Alright. Then we're gonna hop on over to Vy at the crustacean.
-- **Jeff:** Can roll for her. She's done. Coming. Oh, she's getting done. Hi, Theren.
-- **Jeff:** Bye. Have fun with your friend. I'm on. Just don't get a new mark.
-- **Jeff:** I just was curious what kind of pets you're selling.
-- **Jeff:** The bridal cap this is a DM question. Is the bridal camp is that an enchantment?
-- **Jeff:** Okay. Follow-up question. DM question. We never really set up times to do training, but we were working on leveling them up so we could get the bridle off.
-- **Jeff:** Boy, do I not know. I wanna say two.
-- **Jeff:** Because we had a whole, like, meeting where we were like, okay. We're gonna do this. We're gonna cut we're each gonna do something, and we were gonna come back, and then neither of us did any well, I didn't do anything.
-- **Jeff:** I know.
-- **Jeff:** I know.
-- **Jeff:** A way to check how many levels I've gone in d and d Beyond? At least one. I know at least one.
-- **Jeff:** I just wanna know okay. Great.
-- **Jeff:** Great. I would love that. I'm also gonna put unknown. I'm also writing a note in my D and D Beyond sheet.
-- **Jeff:** Be kinda cool if it did.
-- **Jeff:** I'm going to ask why is that prevalent.
-- **Jeff:** Well, Bulldozer and I have come to work together. He does not have any enchantments, and I'm saying that towards him Theren I'm, like, smiling at him the whole time. Like, you know how pet owners, when they talk about their pets, they talk to their you know, towards her? That's what I'm doing.
-- **Jeff:** I'm Vi, and this is Bulldozer.
-- **Jeff:** Well, we were, my adventure party and I were in a town, and we discovered a shop selling animals illegally. And Bulldozer Theren was one of them, and I rescued him, and he came with me.
-- **Jeff:** Do I recognize any of the creatures, like, without having to ask about them?
-- **Jeff:** Know how funny it would be to get a parrot and train it to follow around Theron?
-- **Jeff:** Only feel bad for a cylinder. Okay. I wanna do nature checks on the ones that, aren't normal things. Aren't human normal things. So let's start with our four eyed friend.
-- **Jeff:** Me see how this first roll goes.
-- **Jeff:** Give it for all of them because I feel like it's fair for Vy, 12.
-- **Jeff:** Well, that's not saying much, unfortunately, for it. So am I. No. I mean, it's a dig on me, not him. Okay. So it can live outside of water.
-- **Jeff:** Okay. But can it live inside of water?
-- **Jeff:** How what kind of water does it live in? Fresh, salt, cold, hot, warm?
-- **Jeff:** Wait. Would we know if the Adrian's Arian's Daryl. Daryl's c is saltwater or not?
-- **Jeff:** Okay. But, like, can it do is it, like, from a tropical climate? Are we talking, like, Florida, Maine?
-- **Jeff:** Okay. I want to go over to my four eyed creature and ask for information. I wanna go so who's this little one?
-- **Jeff:** And what about this cute little unique animal?
-- **Jeff:** Buracrust platypus. So I know what a platypus is. I'm logged in with everything in my heart. Does he wear a top hat, a cape or a little, investigator cap occasionally?
-- **Jeff:** So what is special about this little platypus?
-- **Jeff:** Mostly everyone else besides me.
-- **Jeff:** Get bored easily too, dude.
-- **Jeff:** What's Dave's story?
-- **Jeff:** Wanna smile at Dave and just let him, I like you, Dave.
-- **Jeff:** Should try getting him, like, a little near toy that floats so he, like, hits it instead of the glass, and it's gentler on him.
-- **Jeff:** Has Bulldozer taken a shining to any of the pets in particular?
-- **Jeff:** And how big is Glimmer?
-- **Jeff:** Okay, is glimmer considered a beast, a monstrosity, or an animal, or something else?
-- **Jeff:** And how much do you want for Glimmer?
-- **Jeff:** At least a dollar.
-- **Jeff:** A pointy penny for a little guy.
-- **Jeff:** Okay. Here's where Vi is at. Vi doesn't like bargaining because it feels like stealing, and she's trying not to do that anymore. Shut up, Jeff. Vy is also conflicted on buying animals, exotic pets. The boulder. The boulder. Especially after meeting Newt Newton. Sorry. Newton. No copyright infringement.
-- **Jeff:** But if I take the pet, no one suspicious is taking the pet. And I'm still helping friends, old friend, former friend. The folder is conflicted. But if you buy it, you get a little pet. I know. And the boulder should no longer be conflicted. But also okay. Hold on. Let me make sure I have this right. This one can disrupt a spell caster's connection to the weave.
-- **Jeff:** Many can one person have? Based on how much gold I have, which means how much gold do you have, you could buy the shop. I could. I thought about that. We'd have to borrow through.
-- **Jeff:** Okay. So it's not like a innate radius. Like, it's got a constant, like, damper on magic.
-- **Jeff:** Are we gonna get our cooking food based animals?
-- **Jeff:** Well, we never finished our one shot. So.
-- **Jeff:** Okay. Well, let me think on that. And then what about this ray over here? Can you tell me more about where like, what ecosystem it thrives in? And.
-- **Jeff:** Welcome back. Oh, okay. Well, I would like to. Become Glimmer's new home if they're willing.
-- **Jeff:** Gonna both stare at each other confused.
-- **Jeff:** No.
-- **Jeff:** Yes, it's like stealing.
-- **Jeff:** Realistically, she just thinks you're a terrible person for trying to make money.
-- **Jeff:** Even.
-- **Jeff:** Are you with.
-- **Jeff:** Any messages you'd like to we to pass to your old friend Newton?
-- **Jeff:** I he I met him. He lives here in this town.
-- **Jeff:** Ever check up on the creatures?
-- **Jeff:** I do, like, a perception check to see if she does she is she lying about how good she feels about it, or does she feel good about this? Lies,
-- **Jeff:** Okay. So no message then. Got it. Well,
-- **Jeff:** He's got a really cute daughter that helps him.
-- **Jeff:** His wife is spills in Arabel? No. Was Arabel the kid? Marcela?
-- **Jeff:** Marabelle Maern Marbella.
-- **Jeff:** Yeah. Me too. They seem really sweet. Well, well, thank you for Glimmer. Will do. You take care now. Are you here?
-- **Jeff:** Real fast. If before this market ends, you see any elf around that talking to a sword or talking to himself or, he looks very distinguished, right, compared to everyone else. He was very elf. If you think your platypus would is bored, I have a feeling that would be a great where a place for him to take it out on.
-- **Jeff:** Well, it's lovely meeting you. I hope I get to bring you and Newton to talk at least. Maybe just at least to nod and acknowledge each other's exist. अरे Varn you ready to go?
-- **Jeff:** Alright, friends. Let's go.
-- **Jeff:** Either of you played the game Palia?
-- **Jeff:** Palia, p a l I a. I'm just curious. How does anyone do that? I'm trying to find friends in this game. It's almost an off brand new age World of Warcraft.
-- **Jeff:** It's very it looks interesting. Miranda has been having a lot of fun. She can explain it way better because I can only see her playing it. It's a life sim, farming sim type game. You're a human and humans have been extinct for a while, but you keep magically coming back at ruins and, there's magic in the world and the race that is there is, looks like elves.
-- **Jeff:** It's free, which is nice. It's in beta. You can buy do, like, what are they called? Microtransactions to buy more money in game, but I've not done that.
-- **Jeff:** Came across because I was looking for a house builder game. Her house is just filled with plushies. Truly.
-- **Jeff:** No. It's Howard.
-- **Jeff:** Yeah. The goods. I got the money.
-- **Jeff:** 77.
-- **Jeff:** The bird still on your shoulder?
-- **Jeff:** I know a good little mold. It's just a pump. We'll handle it in athletics.
-- **Jeff:** Do I get a plus 14 to deception?
-- **Jeff:** Got a plus 14 persuasion.
-- **Jeff:** That's who I have to speak to.
-- **Jeff:** I feel like we're setting something up.
+- **Vy:** Can roll for her. She's done. Coming. Oh, she's getting done. Hi, Theren.
+- **Vy:** The bridal cap this is a DM question. Is the bridal camp is that an enchantment?
+- **Vy:** Okay. Follow-up question. DM question. We never really set up times to do training, but we were working on leveling them up so we could get the bridle off.
+- **Vy:** I'm going to ask why is that prevalent.
+- **Vy:** Well, we were, my adventure party and I were in a town, and we discovered a shop selling animals illegally. And Bulldozer Theren was one of them, and I rescued him, and he came with me.
+- **Vy:** Do I recognize any of the creatures, like, without having to ask about them?
+- **Vy:** Me see how this first roll goes.
+- **Vy:** Okay. I want to go over to my four eyed creature and ask for information. I wanna go so who's this little one?
+- **Vy:** Okay. So it's not like a innate radius. Like, it's got a constant, like, damper on magic.
+- **Vy:** Welcome back. Oh, okay. Well, I would like to. Become Glimmer's new home if they're willing.
+- **Vy:** Ever check up on the creatures?
+- **Vy:** I do, like, a perception check to see if she does she is she lying about how good she feels about it, or does she feel good about this? Lies,
+- **Vy:** Real fast. If before this market ends, you see any elf around that talking to a sword or talking to himself or, he looks very distinguished, right, compared to everyone else. He was very elf. If you think your platypus would is bored, I have a feeling that would be a great where a place for him to take it out on.
+- **Vy:** It's very it looks interesting. Miranda has been having a lot of fun. She can explain it way better because I can only see her playing it. It's a life sim, farming sim type game. You're a human and humans have been extinct for a while, but you keep magically coming back at ruins and, there's magic in the world and the race that is there is, looks like elves.
+- **Vy:** Yeah. The goods. I got the money.
+- **Vy:** Do I get a plus 14 to deception?
+- **Vy:** Got a plus 14 persuasion.
 - **GM:** That's fair. Alright. We will hop real quick. Let's do a quick, like, check on where people wanna go next. Vy, do you have a particular destination you're heading to now?
-- **Jeff:** Yes. I was gonna head to the current the general market. I wanted to find something to give Roxy. Guess I was heading probably to the gilded galleon, so more like a diagonal this way. So I probably stopped.
-- **Jeff:** I don't know. Let me look up the swaying deck. The tavern. Absolutely not. I guess I'll just be heading I just need to be heading to the casino? No. I would just be heading to the gilded galleon.
+- **Vy:** I don't know. Let me look up the swaying deck. The tavern. Absolutely not. I guess I'll just be heading I just need to be heading to the casino? No. I would just be heading to the gilded galleon.
 - **GM:** Okay. And then Theron, you're heading to okay. So we'll say that we'll have you guys move your tokens there. We'll have, Vy have you move your token to the current, and let me give you a Glimmer's token real quick.
-- **Jeff:** The limiter is my new pet. It has four eyes.
-- **Jeff:** Called glimmer. It it it is an ab aberration Oh, don't. Abduration. Don't remember what it is.
-- **Jeff:** Oh, goodness gracious. It is loaded.
-- **Jeff:** Is black actually exist in this room world?
-- **Jeff:** Does blackjack exist in this world?
-- **Jeff:** Choose to believe we're talking to the. Vy.
-- **Jeff:** Those are definitely different levels.
-- **Jeff:** Wanna play this dice game.
-- **Jeff:** Hello there, Fisher friends. Would love to play your wonderful game.
-- **Jeff:** If we define when.
-- **Jeff:** Alright. So you're in there. Okay? You do one dice at a time. Right?
-- **Jeff:** Yeah. I'm on a next row, I guess.
-- **Jeff:** I'll count. I'll stop there.
-- **Jeff:** Funny how you rate fast.
-- **Jeff:** I would assume you just push. I got I caused a scratch.
-- **Jeff:** I would just assume there's no winner because everyone chose to not, but I don't under fully understand. Unless you did wanna make it so everyone had to roll another dice, but I don't I don't know.
-- **Jeff:** Think we probably force into everyone to roll because who knows? I mean, I have a d four left, but does everyone have a d four left? I don't know.
-- **Jeff:** If everyone boss, then I was. At a fifty.
-- **Jeff:** Oh, okay. Well, this is something, I guess.
-- **Jeff:** Yeah. I rolled a one, so I got 18.
-- **Jeff:** Hoping that they used a bunch of dice for that.
-- **Jeff:** This boy 12.
-- **Jeff:** 11.
-- **Jeff:** Nah. If you can go catch up with Aaron.
-- **Jeff:** Yeah. My my little introduction be should be pretty quick. I was over discussing some things at the Cartographer's Cache, and I was trying to get this crystalline key appraised, and they sent me towards you as you are apparently an expert in a lot of magical items.
-- **Jeff:** Enter the key.
-- **Jeff:** Yeah. That makes you feel any better. I bartered for it in the Faye marketplace a while back, and it was told to me to be a thingamabob that does a thingamabob. Literally all I have. There's also no.
-- **Jeff:** It says open some door trust is its description.
-- **Jeff:** Well, I'll be. I was more just trying to understand what I even have, not trying to sell it. But.
-- **Jeff:** I'll give you 500 gold pieces. Yes. I wish to hear what you think it even is. I'd be willing to pay you a small amount for an appraisal if that's what you need.
-- **Jeff:** You already told me how much it was. So I feel like we're just in the semantics here. I'll give you.
-- **Jeff:** Haggling is 5. 15. I mean, it's my item, and I know it's least worth something on the tune of 500 gold pieces. But I just want, like,
-- **Jeff:** Yes, but I gave them I gave up my Lies most prized possession for this item so I'm just trying not to also give away all of my gold to even figure out what it is.
-- **Jeff:** You at least go down to 20 and save a poor soul who's broke. I only have at least, like, Lies, $3. Yeah.
-- **Jeff:** I don't persuading check. I quit failed that one, friend.
-- **Jeff:** That's why I'm here. I'm trying to figure out what it does, and it seems like you're very firm on your price. So I will accept your offer at 25.
-- **Jeff:** I already got 17 worth of gold from your casinos. Realistically, I'm only down.
-- **Jeff:** I have to thank Lasandra for getting making 17% for house. I don't know how people argue with that.
-- **Jeff:** I'm so sorry. I have mute on my keyboard, and I was typing in what the key does, and I accidentally muted. Well, you can use this key to my heart, but it would be a one in 20 chance apparently for it to work. But I might hold on to it to see what shenanigans I can get up to.
-- **Jeff:** You have a lot going on, but thank you.
-- **Jeff:** You do you have other things besides ball bearings?
-- **Jeff:** Wanna give Vy girlfriend a gift.
-- **Jeff:** Wanna look around, but thank you.
-- **Jeff:** I'm particularly looking for something that has, like, a green color with, like, a black strip. It's Lies, bye. My brain is Lies a green redhead. So green reddish tint mixed with, like, a big black. It could be, like, literally anything.
-- **Jeff:** I am interested. Hi. I was wondering how much for these bracers. So bloody. I heard my talk like this. Is nice to people who are trying to earn a living. Not hurt anybody.
-- **Jeff:** You're breaking Jacob. He had this whole barter thing going. He was so excited.
-- **Jeff:** And then did we decide if all that extra equipment Roxy needed, or should I sell it?
-- **Jeff:** Okay. I'd like to go sell it to the if there's an armor merchant in this area.
-- **Jeff:** Okay. Are you okay?
-- **Jeff:** I am doing pretty well. Do you have any magic items to start with those? I don't. I need to sell all my non magical. Can you just bring out a magic item for me for please? No. Well, I was wondering if you would like to purchase, a breast plate, a leather it just says light armor leather. A long bow and two short swords.
-- **Jeff:** Uh-huh. Too much fun.
-- **Jeff:** Oh, that must still call. You surprised, Brenda. Know, you both.
-- **Jeff:** Need this merchant to just be, like, 700 gold pieces. I'm not self buying. I missed yeah, you're right. I'm selling. Mean seven gold pieces? No. I was hoping you were buying, and I misunderstood for a second because you wanted to go buy the mithril. Oh, you are. I'm actually kinda, like, pretty good. Yeah. Probably. Do you go? I'd rather not. Worries. When I get upstairs, it'll be boiling hot, and my damn will wanna cuddle.
-- **Jeff:** Grab the rules. You have two inspirations.
-- **Jeff:** I don't know if they have it coded for the new player handbook, but in the player handbook I bought, I thought you could have two.
-- **Jeff:** Yeah. It says you can never have more than one instance of heroic inspiration. You guy let's remember the rules. To relax it.
-- **Jeff:** There's a glass for you. Right? I can just.
-- **Jeff:** My next thing was going to I'm curious about the potion shop, but I wanted to ask them where they were and if they had secured a vault for us.
+- **Vy:** Wanna play this dice game.
+- **Vy:** Alright. So you're in there. Okay? You do one dice at a time. Right?
+- **Vy:** I would assume you just push. I got I caused a scratch.
+- **Vy:** I would just assume there's no winner because everyone chose to not, but I don't under fully understand. Unless you did wanna make it so everyone had to roll another dice, but I don't I don't know.
+- **Vy:** Think we probably force into everyone to roll because who knows? I mean, I have a d four left, but does everyone have a d four left? I don't know.
+- **Vy:** Yeah. I rolled a one, so I got 18.
+- **Vy:** Hoping that they used a bunch of dice for that.
+- **Vy:** Yeah. My my little introduction be should be pretty quick. I was over discussing some things at the Cartographer's Cache, and I was trying to get this crystalline key appraised, and they sent me towards you as you are apparently an expert in a lot of magical items.
+- **Vy:** I am doing pretty well. Do you have any magic items to start with those? I don't. I need to sell all my non magical. Can you just bring out a magic item for me for please? No. Well, I was wondering if you would like to purchase, a breast plate, a leather it just says light armor leather. A long bow and two short swords.
+- **Vy:** Grab the rules. You have two inspirations.
+- **Vy:** Yeah. It says you can never have more than one instance of heroic inspiration. You guy let's remember the rules. To relax it.
+- **Vy:** My next thing was going to I'm curious about the potion shop, but I wanted to ask them where they were and if they had secured a vault for us.
 
 ## Session 10-30-25
-- **Jeff:** They would do it surgically. No. I think she would have you use medical staples. Yeah. See? Fine. It still works.
-- **Jeff:** Apparently, I do have Halloween sound. Hi, crits. Scribbler. Do you know?
-- **Jeff:** Mr. Scribbler. No. He goes by crit. And why is it a he? You're right. It's binary. No. It's taking menial notes. It's definitely It's definitely a she. Definitely a she. Sorry, crit. It says nothing, sits in the corner and listens and just takes notes. And judges you a little bit afterwards? Yep. You have me there.
-- **Jeff:** Until after. Important that you are shaggy. Should I not get to shave my neck? No. No? No. I gotta go scruffy. Shaggy is scruffy. No. Shaggy has, like, three hairs in his chin. I'm gonna run to the store somewhere Why? So I can get something to throw in the microwave so I can have something hot. It's there. Let me get you a potpie. I thought I'd bring something that everybody could have. That's right. Maybe we can Gonna get pizza rolls or Hot Pockets or I would just if they have, like that out there and say pizza rolls because it sounds like they wanted just finger food. And I think pizza rolls would be a really good addition. Or I was gonna see if they had, like, pigs in a blanket. Uh-huh. You said pizza rolls and head now. Yep. But we're gonna pizza the next day. Are you gonna be okay with that? Yeah. It's fine. Pizza rolls and pizza are very different. K. You want to go in the chat? If they said, I can grab anything. I'll just Where did where? For what? Oh, okay. You see how that just randomly mystically loaded? That. Right? Your phone's.
-- **Jeff:** And then once, does that interact with. If we have it. Then re reroll it because you suck at roll.
-- **Jeff:** Time is shining. I'm a do this fully on memory without thinking. So we. I'm gonna give it, like, two seconds for him to get set up, or at least confirm he can hear me.
-- **Jeff:** Nothing. We were just I was just about to give a recap. We haven't we haven't done anything yet.
-- **Jeff:** Oh, there is that was a very.
-- **Jeff:** Does that count as dressing up? He dressed up as himself. I don't know if that counts. I'm not one to talk, to be fair.
-- **Jeff:** Not working, like, crazy shifts anymore, though. Right? It's just. Okay.
-- **Jeff:** Haven't either, actually.
-- **Jeff:** Had four Indiana ones, though. So.
-- **Jeff:** Goal to Indiana DMV is to not let you drive. The goal of the Indiana DMV is to make your life a living hell.
-- **Jeff:** Anyways, quick recap, and this is gonna be SparkNotes. This is the Maelstrom Market. It's a floating market that goes from town to town. They are currently in Petersboro in the Southern. Gonna fuck it up again. Adrian c.
-- **Jeff:** Oddlwin? Got it. God. And I know it's oral. I know what it is, and I can't say it because it's always Adrian to me.
-- **Jeff:** I've learned to know that what I remember is wrong, but it is the only thing I can remember. So we are excited. We're our goal here is to get a map and a guide to take us to the North RLC because that's where we believe the next piece of Godsbane is. And so when we got here, I went to the cartographer's cache. I got a custom map built, I also. Sold something and tried to sell something, and I can't remember if I sold something. Vy went to this area, and I believe, Farron kind of just wandered. Eventually, both Theren and I made our way to the Gilded Galleon, which is the casino. I played a quick hand of the weird betting game, and then we were talking with the owner. They appraised my key, which was really cool. And I think we just got into Theren's kind of perspective of him trying to figure out. Something. I'm pretty sure Vy really hasn't done much than wander and talk to the shops. Oh, she bought I'm so sorry. I'm so sorry. I'm so sorry. She first went to the weird pet store person and bought the three eyed salamander and named him Jim. No. It's Glimmer. She named him Jeff as Jeff Junior because she really loves me. Yeah. That's who Vy is in love with. Yeah. Yes. Outside of my recap, Miranda has tried to explain this now to three different people that I have seen at least. And she doesn't remember the name of this, and it's always really entertaining to try and hear her describe this exotic pet that she got.
-- **Jeff:** What do you mean? Your resolutions prob I can do one of these for you.
+- **Vy:** And then once, does that interact with. If we have it. Then re reroll it because you suck at roll.
+- **Vy:** I've learned to know that what I remember is wrong, but it is the only thing I can remember. So we are excited. We're our goal here is to get a map and a guide to take us to the North RLC because that's where we believe the next piece of Godsbane is. And so when we got here, I went to the cartographer's cache. I got a custom map built, I also. Sold something and tried to sell something, and I can't remember if I sold something. Vy went to this area, and I believe, Farron kind of just wandered. Eventually, both Theren and I made our way to the Gilded Galleon, which is the casino. I played a quick hand of the weird betting game, and then we were talking with the owner. They appraised my key, which was really cool. And I think we just got into Theren's kind of perspective of him trying to figure out. Something. I'm pretty sure Vy really hasn't done much than wander and talk to the shops. Oh, she bought I'm so sorry. I'm so sorry. I'm so sorry. She first went to the weird pet store person and bought the three eyed salamander and named him Jim. No. It's Glimmer. She named him Jeff as Jeff Junior because she really loves me. Yeah. That's who Vy is in love with. Yeah. Yes. Outside of my recap, Miranda has tried to explain this now to three different people that I have seen at least. And she doesn't remember the name of this, and it's always really entertaining to try and hear her describe this exotic pet that she got.
 - **GM:** And yes. Very nice. Let's see. Vy, I knew you were at the current to get some, you bought some bracers for Roxy. Was there anything else you wanted to do at the current? K. Then we will hop over to the Gilded Galleon, which is actually to Waveheart's wonders, because I believe that Theren had a list of things he wanted to check out there.
-- **Jeff:** Can I can I go for the iPatch? Because that sounded the most interesting. We're doing them all sorry. If this is, a limited quantity, don't let me feel it.
-- **Jeff:** Hold on. I wanna get this straight. You're limiting your vision, but it benefits your vision.
-- **Jeff:** I've got your one.
-- **Jeff:** How big was the metal box?
-- **Jeff:** I have anything else in my inventory I wanted, Grace? I did look. Like, I have my key, which I'm happy about. Swiftly is gonna be expiring probably very shortly, actually, if I'm thinking about it. Swiftlyly?
-- **Jeff:** It only lasted, like, three days.
-- **Jeff:** To be fair, I haven't really needed it, so I might tell it. If anyone can do anything with it. I think I'm good for now. Probably chill where I'm at.
+- **Vy:** Can I can I go for the iPatch? Because that sounded the most interesting. We're doing them all sorry. If this is, a limited quantity, don't let me feel it.
 - **GM:** Miranda, was there a place or Vy, was there a place you wanted to go to?
-- **Jeff:** I know I wanted to ask the guys if they got a charter. We have not yet.
-- **Jeff:** That's what I was gonna do. Was gonna be like, okay, guys. Have we got a charter yet? Unfortunately not. The farthest I've gone is a map, and it's not even done yet. So An undone map? You have an undone map. I have a compass at Ports North points north. Don't all compasses point north? My compass points north. Okay. Theren?
-- **Jeff:** You get a charter?
-- **Jeff:** Didn't specify who was doing that. Why is this all of a sudden my responsibility? I also thought Vy was doing it, so I'm down to blame her.
-- **Jeff:** Bulldozer will bite you.
-- **Jeff:** Okay then. Guess I'm gonna head to the dock side.
-- **Jeff:** Hello? Did you just eat your mushroom? He's done. Are your mushroom. Mario.
-- **Jeff:** Oh, okay. Yeah.
-- **Jeff:** Nice eye, eyewear.
-- **Jeff:** We're losing Jacob. I win the bet. Alright. Does that count as falling off? I think it kinda No. I said it was gonna fall off. He said it was gonna come you said it was gonna come off. Gotcha. My god. You're now prince.
-- **Jeff:** Now you're Beethoven. Beethoven at Disney villain?
-- **Jeff:** When you went shit. What's there's a whole thing about it.
-- **Jeff:** It's Beethoven and her default silico there's a guy who literally wanted to kill Beethoven because he was the king's musician or musical guy. Oh, how am I the one who knows this?
-- **Jeff:** Yes. Isn't Salieri, like, the antagonist of that whole interaction? Like, he legitimately, like, wanted Beethoven to die? He wanted Mozart. Alright. Yes.
-- **Jeff:** I say Beethoven? Yeah. Damn. So I'm the dumbass. Got it. But, I mean, Mozart would also work. Mozart is depicted in red.
-- **Jeff:** It was just, to be fair, I was yes. I'm basing it on. Mix of movie knowledge and regular knowledge. Yeah. Because, sorry. It's Mozart and But it's not a Disney movie. No. It's not a Disney movie. But, yeah, he was the king's musician. He was paid handsomely. He wouldn't have given a shit.
-- **Jeff:** I love that for me. I'm looking to charter a vessel. To the middle of the c.
-- **Jeff:** Not Adrian. Hold on. Our.
-- **Jeff:** Rural. Rural. Say Carl from the phone?
-- **Jeff:** Say fuck everybody. Just look for trash. Become pirates ourselves. Right.
-- **Jeff:** I mean Take out my I would love to. Well, those are intriguing treasures. They're not the ones we seek. The ones the one we seek is in it's not the volcano. Right? This isn't the volcano one. Which one is this one? It's just under the sea.
-- **Jeff:** It's somewhere. Is it's in the lost city of Atlantis.
-- **Jeff:** I'm treasure we I my parties and I see is underwater in ruins. The treasure's not in ruins, I hope. Well, it kinda is, but that's besides the point. The ruins is a location underwater, and the treasure's in the ruins, like, the location of the ruins.
-- **Jeff:** No. I have, a half. Are you a half orc? Yes. A half orc and a half elf will be accompanying.
-- **Jeff:** I hope not either. I do.
-- **Jeff:** I grew up in Petersburg, which is on RLC, so I am choosing now to believe that I have very little.
-- **Jeff:** Yes. Yes. A crew as well.
-- **Jeff:** Is true. I don't know why I keep talking. I don't know. He's having a good I don't know. I'm having fun. I'm so sorry. Jeff teleports Jeff just teleports when he wants to.
-- **Jeff:** That includes, okay, that includes crew, so I don't have to go recruit crew. I wonder how long we're gonna be in the water. Doing so good. You're doing so good.
-- **Jeff:** Think my one friend is working on a map.
-- **Jeff:** It's a piece of a sword.
-- **Jeff:** Wish I could give you them.
-- **Jeff:** Yeah. Let's go ahead and put it down. Wait. Actually, let me let me check-in with my friends real quick. I'm gonna step away.
-- **Jeff:** No. I just realized a thing that's gonna happen, and it doesn't even matter. So it's fine. We shouldn't have sent we shouldn't have sent Via is actually where we're at. Hey, Fred. So I got us a ship and a crew for 1,400 gold pieces.
-- **Jeff:** Provide your own boat? Oh, I'd assume we'd have to get our own crew then.
-- **Jeff:** Excuse me. If we provided our own boat, would that change the price?
-- **Jeff:** Let me go check-in real fast. Take. Okay. So if we have our own boat, we have to go talk to a different person for crew.
-- **Jeff:** But this figure is it for us, guys, and then we don't have to worry about it anymore. Make sure you haggle. What's haggling? Damn it.
-- **Jeff:** What difference does it make if you talk to them versus if I talk to them?
-- **Jeff:** Is it haggling like stealing? Are you sure? It feels like it. Like, somebody's doing their price facing something's worth, and then you're just like, I don't think that. I am smarter than you, and I know better than you, that's just really rude.
-- **Jeff:** Wait. If I just talk yourself into a corner, if you ever counter someone, you're stealing from them. I know. I've heard a lot of quips from you before. Can't hear those no more. No. No. If I corner somebody, like, worth, like, monetary worth. Uh-huh. That's not how you screwed it. That's what I said. That way Calling them a liar. Okay. But, like Wait. You called me a liar?
-- **Jeff:** How can you know when something's actually worth unless you've, like.
-- **Jeff:** So you don't want me to secure us a ship?
-- **Jeff:** Not shopping for a house. We're shopping for a boat. You should do that.
-- **Jeff:** It's the boom in the crew.
-- **Jeff:** You know what? Why didn't you take care of this then? If you have a special way, you wanna do it.
-- **Jeff:** You're a little selfish. Oh, I got it. Okay. Goddamn. I'm trying to tear off the machine. You're over here. I need to you.
-- **Jeff:** You have to split. You won't get to go on this unless you care for it.
-- **Jeff:** Whatever. Okay. Fine. I won't put anything. I won't buy anything except I'm gonna go buy myself a drink because you all are very weird and confusing. So let me know when you're done, and I will be in the tavern.
-- **Jeff:** Laura, I'm Vy. It was lovely meeting you.
-- **Jeff:** Was heading towards the swaying deck.
-- **Jeff:** Oh, you wanna go see that?
-- **Jeff:** No. Just stop.
-- **Jeff:** I also thought he was coming here because of.
-- **Jeff:** Of course. The whole role.
-- **Jeff:** You did.
-- **Jeff:** No. I heard your wares. And while they are very, very impressive, I think they're outside the scope of what I need.
+- **Vy:** That's what I was gonna do. Was gonna be like, okay, guys. Have we got a charter yet? Unfortunately not. The farthest I've gone is a map, and it's not even done yet. So An undone map? You have an undone map. I have a compass at Ports North points north. Don't all compasses point north? My compass points north. Okay. Theren?
+- **Vy:** Think my one friend is working on a map.
+- **Vy:** It's a piece of a sword.
+- **Vy:** No. I just realized a thing that's gonna happen, and it doesn't even matter. So it's fine. We shouldn't have sent we shouldn't have sent Via is actually where we're at. Hey, Fred. So I got us a ship and a crew for 1,400 gold pieces.
+- **Vy:** You're a little selfish. Oh, I got it. Okay. Goddamn. I'm trying to tear off the machine. You're over here. I need to you.
+- **Vy:** Whatever. Okay. Fine. I won't put anything. I won't buy anything except I'm gonna go buy myself a drink because you all are very weird and confusing. So let me know when you're done, and I will be in the tavern.
 - **GM:** Alright. And we are going to hop back over to Vy at the swaying deck just in case there was something you wanted to do there.
-- **Jeff:** Who's in here? Because looks like, you know, one actually, the.
-- **Jeff:** Okay. And why does this. New England Patriot guy look familiar.
-- **Jeff:** Well, I'm gonna head out to the bar. Characters. Okay. This is me. SS に. I don't have a Glimmer token.
-- **Jeff:** If we could see he's four feet, isn't he now?
-- **Jeff:** Could attach those bad boys.
-- **Jeff:** I absolutely need a drink.
-- **Jeff:** Let's go with some weird.
-- **Jeff:** Let's go with rum.
-- **Jeff:** Put it on the table.
-- **Jeff:** Can I notice what Quackarton is drinking?
-- **Jeff:** Wanna out over to him. How's the beer?
-- **Jeff:** Oh, no.
-- **Jeff:** Why are you having so many feelings? What's your life's worth?
-- **Jeff:** Is it underwater?
-- **Jeff:** Oh, no. We don't need to make a mess. I am I too am looking for a temple that's underwater. That's why I ask.
-- **Jeff:** I'm currently looking for one very specific thing that's supposed to be there. But if nobody stops me, then probably we'll take something.
-- **Jeff:** There's a guy we were looking for?
-- **Jeff:** Goddamn it. Okay. Okay. Wait. Slow down. Slow down. Slow down. Slow down, nimbits. I'm Vy, and this is Bulldozer and Glimmer.
-- **Jeff:** He is so sweet. He's the best. Just follow-up questions. How long have you been looking for this temple?
-- **Jeff:** Awesome. So do you have, like So it's, fifteen duck years. So do you have, like, A map of where you've searched?
-- **Jeff:** Can I look at this? Nimbus.
-- **Jeff:** I do I have anything in my inventory to keep the bar from getting? Ah. No. Okay. So I just, kinda drape it down off of the bar.
-- **Jeff:** Come you've not gone up here yet?
-- **Jeff:** Zero currently, and I'm very sad about that. But I need you to, like, focus with me.
-- **Jeff:** Here, and I point gingerly at the spot.
-- **Jeff:** Is it beak, like, blocking it every time? Is that the difference?
-- **Jeff:** Oh, my perception was a nat one for a total of two.
-- **Jeff:** Hot stuff.
-- **Jeff:** Is the does it have a cork, or is it, like, opened? Can I try to pull out with my team?
-- **Jeff:** 30.
-- **Jeff:** Not yet. You have a shit that you go on these explorations in?
-- **Jeff:** Do you have a crew?
-- **Jeff:** You be interested in taking one last shot at this with me?
-- **Jeff:** I should have specified with I'm with two other adventurers, and they're the ones that handle the money. I just acquire prices. You know, I'm talking.
-- **Jeff:** But I'm not saying we won't pay. I'm just saying I'm not authorized to make payments on this level.
-- **Jeff:** I don't disagree. Can I buy you a soup or bread or something?
-- **Jeff:** Can I get the bind feathered falcon? Whirlpool is king.
-- **Jeff:** Oh, okay. I.
-- **Jeff:** Better be. I pull out five gold piece. This is the most expensive tavern we've ever been in.
-- **Jeff:** Usually, I pay in, like, silver, copper. I can live with a gold piece and feel rich.
-- **Jeff:** I grab a bottle. I grab the bottle of the whiskey before Nimbus has a chance and ask for a couple glasses.
-- **Jeff:** I pour a little for each of us and set the bottle on the opposite side of me than he is.
-- **Jeff:** Don't you tell me what might be your favorite journeys? Story, if you will.
-- **Jeff:** I go to my earpiece and be like, guys, I might have found another lead on a boat, but I haven't talked to money because it's not my job. I'm at the tavern. If you could visit sooner rather than later, this guy will A tavern. There is one tavern on this goddamn.
-- **Jeff:** I'm not at the restaurant, I'm at the tavern. I know the difference.
-- **Jeff:** Oh, yeah. You wanna sell and make money. Yeah. He's gotta buy more in I'll head over to the tavern.
-- **Jeff:** Forget your heart when you die, but then retcon yourself back to life and then die to you.
-- **Jeff:** 我 为 命.
-- **Jeff:** Hi, friend. Nice to meet you for the first time ever presumably. How did I steal your money?
-- **Jeff:** Not very far away, though.
-- **Jeff:** Listen, friend. It was a friendly game of cards. Theoretically, the house stole from you because they took your money. If it makes you feel any better, I am with this lovely lady on my right, and it seems like she has bought you a fair deal of whiskey, which might more than make up for what the pennies I stole.
-- **Jeff:** And I start to pour another drink and slide it over to him. Hey. Hey, Dungeon Master. Where's Karen?
-- **Jeff:** Well, I'm not allowed to, so we'll see if Jeff Oh, I don't have that authority either. I am not the leader of this party. It was established during the beating scene. Wins?
-- **Jeff:** Makes sense. Uh-uh. Is gonna take another shot of whiskey yourself. Can Jeff pour himself one? You don't have a glass. You have to ask me. It's my whiskey. Can I pour myself a glass of your wonderful whiskey? Yeah.
-- **Jeff:** Excuse you. Two more glasses, please, Elsa. How do I know her name? I don't know how you know her name.
-- **Jeff:** So sorry. You reminded me of someone else. My dear, we have two more glasses?
-- **Jeff:** Vy grabs her rum and pulls it very close to her dress.
-- **Jeff:** Yeah. This is the one that told me I'm not allowed to handle financial matters for the group, so he's the one we have to talk to.
-- **Jeff:** Then is the lab allowed?
-- **Jeff:** Just like half and half.
-- **Jeff:** Don't know what to do with that information, This looks like a map. This is the map. Nimbus has been all over this the Arle Arlean Sea RLC.
-- **Jeff:** Every inch you say.
+- **Vy:** Well, I'm gonna head out to the bar. Characters. Okay. This is me. SS に. I don't have a Glimmer token.
+- **Vy:** Oh, no. We don't need to make a mess. I am I too am looking for a temple that's underwater. That's why I ask.
+- **Vy:** He is so sweet. He's the best. Just follow-up questions. How long have you been looking for this temple?
+- **Vy:** Awesome. So do you have, like So it's, fifteen duck years. So do you have, like, A map of where you've searched?
+- **Vy:** Can I look at this? Nimbus.
+- **Vy:** Oh, my perception was a nat one for a total of two.
+- **Vy:** Better be. I pull out five gold piece. This is the most expensive tavern we've ever been in.
+- **Vy:** I go to my earpiece and be like, guys, I might have found another lead on a boat, but I haven't talked to money because it's not my job. I'm at the tavern. If you could visit sooner rather than later, this guy will A tavern. There is one tavern on this goddamn.
+- **Vy:** I'm not at the restaurant, I'm at the tavern. I know the difference.
+- **Vy:** Oh, yeah. You wanna sell and make money. Yeah. He's gotta buy more in I'll head over to the tavern.
+- **Vy:** And I start to pour another drink and slide it over to him. Hey. Hey, Dungeon Master. Where's Karen?
+- **Vy:** Well, I'm not allowed to, so we'll see if Jeff Oh, I don't have that authority either. I am not the leader of this party. It was established during the beating scene. Wins?
+- **Vy:** Don't know what to do with that information, This looks like a map. This is the map. Nimbus has been all over this the Arle Arlean Sea RLC.
 - **GM:** As you point there, go ahead and give me a perception check. Anyone who would like to can. And, Vy, you can also make a perception check. This is a new individual. Don't forget about your inspirations.
-- **Jeff:** I'm rerolling that with my inspiration. I got a nine. I'm okay with that. Rerolling that with my boon. Why? Somehow it's worse all Even the d four.
-- **Jeff:** What else am I gonna do with it? The session's almost over. I got a 13. You never know.
-- **Jeff:** I'm lost and thought reminded of Elsa.
+- **Vy:** I'm rerolling that with my inspiration. I got a nine. I'm okay with that. Rerolling that with my boon. Why? Somehow it's worse all Even the d four.
+- **Vy:** What else am I gonna do with it? The session's almost over. I got a 13. You never know.
 - **GM:** Yeah. There you go. Vy, you I'll say you notice you do notice this. Darren, you definitely notice that. Her as she's looking at it and you're pointing, her eyes aren't quite focusing on exactly where you're pointing. Like it's darting to the left and to the right but isn't focusing directly on it.
-- **Jeff:** I do, but there's no reason for me to use it.
-- **Jeff:** Have to spell? I thought you had one of them.
-- **Jeff:** Was it from the an item? The crown of some sort.
-- **Jeff:** I swear to god, yeah, because you definitely did a detect magic at one point. You know, it lasted for a long ass time.
-- **Jeff:** Lose a Captain Hook.
-- **Jeff:** Be careful on the white shirt. It's called dredged.
-- **Jeff:** I have something I have to tell Micah. I completely forgot about it.
-- **Jeff:** Actually, how are how's it going?
-- **Jeff:** Speak whimsical about a white chicken.
-- **Jeff:** It is a first level for me. I don't know about for you, though.
-- **Jeff:** Enchanting to me. Can I ask Quackertin how long it's taken him? Quackertin, how long has it taken you to make this map and fill in every available spot? Start with this. Wow. And we all have used the same map?
-- **Jeff:** Interesting. So there's two copies of this now?
-- **Jeff:** It's a grand goal for generations.
-- **Jeff:** Sit down. Sit back down.
-- **Jeff:** Splashes. Squish it.
-- **Jeff:** What's the marriage and nasty? I think it's one of those, like, high class people. They think they're really, like, rich and fancy. Look at Barron expectedly.
-- **Jeff:** 2. 11.
-- **Jeff:** I heard Aaron say this. Can I just quickly cast dispel magic on the.
-- **Jeff:** Rice.
-- **Jeff:** My spellcasting ability modifier is a plus four.
-- **Jeff:** Do ties go to me or to.
-- **Jeff:** Hold on. I'm trying to fit because.
-- **Jeff:** Yeah. So I rolled a 15, and I my spellcasting ability modifier is a four. So I'm pretty positive I rolled a 19. And so to b, the thing, it's d c 10 plus the spells level, or it could be 19.
-- **Jeff:** Super important. The first time we meet him, legitimately just passing by. That's Rob.
-- **Jeff:** Jeff plus ground, the group.
+- **Vy:** Have to spell? I thought you had one of them.
+- **Vy:** I swear to god, yeah, because you definitely did a detect magic at one point. You know, it lasted for a long ass time.
+- **Vy:** Enchanting to me. Can I ask Quackertin how long it's taken him? Quackertin, how long has it taken you to make this map and fill in every available spot? Start with this. Wow. And we all have used the same map?
+- **Vy:** I heard Aaron say this. Can I just quickly cast dispel magic on the.
+- **Vy:** My spellcasting ability modifier is a plus four.
+- **Vy:** Yeah. So I rolled a 15, and I my spellcasting ability modifier is a four. So I'm pretty positive I rolled a 19. And so to b, the thing, it's d c 10 plus the spells level, or it could be 19.
 
 ## Session 11-13-25
-- **Jeff:** Good. We got a. Roomba, a different brand, but a Roomba.
-- **Jeff:** And boy, do our cats hate it.
-- **Jeff:** I was really hoping for that, but no.
-- **Jeff:** The most likely to get to that point. Momo's the most likely to jump on it from above.
-- **Jeff:** Sure. I can. I refused, and so I had to put that on hold and said, I was just going to the tavern, and they could find me when they were ready to talk. They. We're buying, trading, selling stuff to some guy who has special things. And I was at the tavern and this very drunk feathered folk next to me, and I got in a conversation. It turns out he had a map because he was looking for the thing we were looking for, and it's the guy we were told to look for a while ago that none of us remembered. I bought him alcohol even though he was very drunk and wet. And then Jeff and Theren came in, and I told them I couldn't I told feathered friend I couldn't make an offer, that it had to be one of the other people in my party I was not allowed to handle money for the group. And Jeff said he couldn't handle money, so we had to wait for Theren to get done with his. Wheeling and dealing. And then we were gonna talk to the guy, and we showed him there was a hole in his map that he hadn't explored because he had a curse. All I remember.
-- **Jeff:** I'm heading to Roxy.
-- **Jeff:** I would just probably head back. I don't need to pay, but I don't wanna do anything, like, special. Think I said I was gonna meet Roxy at one of these places, but. Don't I don't think anything needs to happen with that.
-- **Jeff:** Olá, gente.
-- **Jeff:** Have a question.
-- **Jeff:** So the d and d Beyond update, I clicked take a long or I clicked long rest, and now it says long rest rules.
-- **Jeff:** We're doing twenty four rules where we recover all hit dice.
-- **Jeff:** Then second question.
-- **Jeff:** With my fabulous memory and telling of what we did last time, do I get a heroic inspiration?
-- **Jeff:** Ok, kai norėdami.
-- **Jeff:** On. Let me refresh. I was still in the tavern. Good. I'm here now.
+- **Vy:** Sure. I can. I refused, and so I had to put that on hold and said, I was just going to the tavern, and they could find me when they were ready to talk. They. We're buying, trading, selling stuff to some guy who has special things. And I was at the tavern and this very drunk feathered folk next to me, and I got in a conversation. It turns out he had a map because he was looking for the thing we were looking for, and it's the guy we were told to look for a while ago that none of us remembered. I bought him alcohol even though he was very drunk and wet. And then Jeff and Theren came in, and I told them I couldn't I told feathered friend I couldn't make an offer, that it had to be one of the other people in my party I was not allowed to handle money for the group. And Jeff said he couldn't handle money, so we had to wait for Theren to get done with his. Wheeling and dealing. And then we were gonna talk to the guy, and we showed him there was a hole in his map that he hadn't explored because he had a curse. All I remember.
+- **Vy:** Have a question.
+- **Vy:** So the d and d Beyond update, I clicked take a long or I clicked long rest, and now it says long rest rules.
+- **Vy:** We're doing twenty four rules where we recover all hit dice.
+- **Vy:** Then second question.
+- **Vy:** With my fabulous memory and telling of what we did last time, do I get a heroic inspiration?
+- **Vy:** On. Let me refresh. I was still in the tavern. Good. I'm here now.
 - **GM:** Oh, okay. That's good. I was I was wondering. I didn't realize it. Once you said that, I looked over, and I was like, oh, Vy's not in the room. It just says Theren and Brown Bear. So, yeah, you can dash. Dolphins can dash or allow their rider to remount. When your dolphin dashes, you have to succeed on either an athletics or acrobatic check-in order to stay mounted. If you are dismounted, you obviously do not move, and then your next turn is spent picking you up. Dolphin still gets their movement, so you could still, in theory, move six squares, but you won't be have the option to dash. You, on your turn, have three actions you can do. You can steady yourself to gain advantage on your next check to stay mounted. You can remount if you are dismounted, or you can spur your dolphin to try to get it to gain an additional. And feet of movement, from you. If you fail on the animal handling check for that, instead, your movement will decrease by 10 feet because the dolphin's annoyed with you. Any questions on that?
-- **Jeff:** Yeah. Can I use my bridal capture? Can I have that, please?
-- **Jeff:** Okay. Then can I ask a question?
-- **Jeff:** How long does it last? Ten minute.
-- **Jeff:** Same thing.
-- **Jeff:** Why are you? Fucking up.
-- **Jeff:** Fucked up. Okay? I I some. Here is this?
-- **Jeff:** I just thought I having a good time. If you can notice, there's a random dot of info in there. I physically can't delete it. I accidentally made it.
-- **Jeff:** Okay. So, apparently, if you make something, the map layer, as a player, I don't have access to that. So it immediately just, like, out of my control. And so I was in there trying to mess with it, and it just locked itself for eternity.
-- **Jeff:** Yeah. That's okay. There are mirrors or.
-- **Jeff:** There is a mirror. It's weird that it flips it for me, but not for you.
-- **Jeff:** I don't have anything fancy to do, but I'm going to. Guess. I understand this game correctly. I can dash for my dolphin and then spur for me.
-- **Jeff:** I'm gonna go for a big boy attack. I need to give you a athletics or acrobatics first, I'm assuming.
-- **Jeff:** Choosing a dash. Well, based on what I heard, no.
-- **Jeff:** Okay. I take it back. Can I remount? That's my.
-- **Jeff:** Well, good times had by all. Good luck, Theren.
-- **Jeff:** Watch Nimbus shoot ahead 40 squares somehow magically.
+- **Vy:** Yeah. Can I use my bridal capture? Can I have that, please?
+- **Vy:** Okay. Then can I ask a question?
+- **Vy:** Okay. So, apparently, if you make something, the map layer, as a player, I don't have access to that. So it immediately just, like, out of my control. And so I was in there trying to mess with it, and it just locked itself for eternity.
+- **Vy:** I don't have anything fancy to do, but I'm going to. Guess. I understand this game correctly. I can dash for my dolphin and then spur for me.
+- **Vy:** Okay. I take it back. Can I remount? That's my.
+- **Vy:** Watch Nimbus shoot ahead 40 squares somehow magically.
 - **GM:** Pull this up. He's gotta make a wisdom say or not wisdom. Making an animal handling child. That's wisdom. Oh, okay. Well, that makes that easy for me. Alright. Let's see how he does. That is an eight. So instead oh, so that should be happening together. So he starts moving and he gets close, but you realize he, I guess, wasn't very persuasive with his dolphins. So instead of moving 10 feet forward, he moves 10 feet less than he normally would have. So instead of 12 squares, he's moving 11. That is all from Nimbus. Vy, it's your go.
-- **Jeff:** Dolphin is gonna dash.
-- **Jeff:** That is a 28. Do I do, like, a backflip while he's moving or something?
-- **Jeff:** And then, I guess, I would like to try infer.
-- **Jeff:** Can use my inspiration to reroll that?
+- **Vy:** And then, I guess, I would like to try infer.
+- **Vy:** Can use my inspiration to reroll that?
 - **GM:** A 10 is not enough, unfortunately, so you're gonna end up in the same space as Nimbus. Anything else, Vy?
-- **Jeff:** Merci pour vous.
 - **GM:** Alright. The others are gonna go, and we're just gonna go ahead and do two rolls. First one, Is a five, so it ends up in the exact same space that Jeff is. Jeff, you have a friend who's at the beginning with you. The next person's gonna go ahead and do the role. And another one. Apparently, Neary is not very comfortable in the water. So that's it for them. We're back to the top of the round. Theren, you have so far, you are a 10 foot lead, but you have Vy and Nimbus right on your heels.
-- **Jeff:** Oh, so I failed the at the dash.
-- **Jeff:** Is just to get to the finish line. Right?
-- **Jeff:** See, you're making that joke, but I was.
-- **Jeff:** Can I can get there with my doc? It's often remaining in the water. It'll be fine. So I guess I'll move. And then I'll.
-- **Jeff:** Athletics, and I did got a 21.
-- **Jeff:** Yeah. So it's technically So it's half of that is what you.
-- **Jeff:** Doesn't matter. Think we're frozen. Are we frozen? Hello?
-- **Jeff:** А ти новий їси? Back. Oh, nope.
-- **Jeff:** Not us, but It's different. Our side.
-- **Jeff:** I make everything better or worse?
-- **Jeff:** Oh, I was muted. I'm so sorry. I'm joining on my phone so I can restart my Discord. No. Thank you.
-- **Jeff:** Onde vi alguém? An I n t one. One s iPhone two. IPhone. That means iPhone. Zip one s, like, Mandy's iPhone. Why do you have so many iPhones?
-- **Jeff:** I don't see that. Fair, this is the best I got. I don't know. Can you hear us? My computer just refuses to use Discord, so I'm just gonna blame my phone for a hot minute. So if you can hear, I can hear you. Do you want to try your original work? You want me to try my phone or this? Yeah.
 - **Vy:** Apparently, Miranda's is working fine, so we're just gonna steal hers. Do we have a mic? Mhmm. Yes. You have a mini USB cords? I have one more. Sure. No.
 - **Vy:** Ready to see you crit fail, by the way. I The animal handling test, and I got.
 - **Vy:** Myself 10 feet full. No. I'm not frozen. Can you please listen to that?
@@ -2068,2860 +643,818 @@
 - **Vy:** Awesome.
 
 ## Session 12-4-25
-- **Jeff:** There is a water race. I think Jacob's gone. Pick up. What do you do when your DM disappear? There you go.
-- **Jeff:** Someting si apre.
-- **Jeff:** Oh, you missed the whole recap. We said it we all took turns saying it, so we each get heroic inspiration, I believe. Can confirm that happened.
-- **Jeff:** Think we started off the session during the derby. There was six racers. Zane started off strong and actually stayed in the lead, played it safe. It was a photo finish with Zane and Miranda crossing the finish line in the same turn. There's a little bit of a kerfuffle, but Zane won. It was awesome.
-- **Jeff:** Got third. The undefeated champion became very defeated. And that means he's gonna let us on his ship. And then we used my map to compare with his map. And somewhere in, like, to the slightly left of Revels End Revels End? Mhmm. In the Aral Sea is where we are heading, have a square to look in.
-- **Jeff:** Have top pet fishermen.
-- **Jeff:** Think they grew up on the sea or near the sea. Right? I wanna say no.
-- **Jeff:** I think that okay. So Vy will calls over her two companion and. What? Sir, facts a lot. And I asked, okay. Anybody got any good sea adventuring stories to tell? Last time I was on a ship, it wasn't such a good story. K. What about the time before that?
-- **Jeff:** Not a legal story.
-- **Jeff:** Thrown overboard by my dad and left to die.
-- **Jeff:** Eu vou ligar o honorário. We've been on a boat. To revel's end. That's correct. Yes. Maybe Jeff's having a panic attack for a different reason.
-- **Jeff:** Nie bez!
-- **Jeff:** Do you have any good adventure sea adventuring stories?
-- **Jeff:** If it takes every ship, how did you survive?
-- **Jeff:** What area does he guard?
-- **Jeff:** Is my second time on a ship.
-- **Jeff:** Was just a fun little outing.
-- **Jeff:** I threw somebody in jail. Well, I kicked him, really. You're breaking someone out of here? Into well, no. I kicked him into the brig.
-- **Jeff:** Just want to get below deck. Is there, like, a door underneath this?
-- **Jeff:** Does Jeff run for it so he doesn't so he's not faced with getting pushed over the edge? With her entourage.
-- **Jeff:** That's scary. It wasn't me this time.
-- **Jeff:** There's five. Things in the water.
-- **Jeff:** How did the.
-- **Jeff:** I wanna try to sneak one to give to bulldozer.
-- **Jeff:** ¿Ivanni?
-- **Jeff:** Are you hungry, Glimmer?
-- **Jeff:** Gonna try to sneak another fish.
-- **Jeff:** natural 20 for a total of 30.
+- **Vy:** Oh, you missed the whole recap. We said it we all took turns saying it, so we each get heroic inspiration, I believe. Can confirm that happened.
+- **Vy:** Got third. The undefeated champion became very defeated. And that means he's gonna let us on his ship. And then we used my map to compare with his map. And somewhere in, like, to the slightly left of Revels End Revels End? Mhmm. In the Aral Sea is where we are heading, have a square to look in.
+- **Vy:** I think that okay. So Vy will calls over her two companion and. What? Sir, facts a lot. And I asked, okay. Anybody got any good sea adventuring stories to tell? Last time I was on a ship, it wasn't such a good story. K. What about the time before that?
+- **Vy:** natural 20 for a total of 30.
 - **GM:** There's a moment for the rest of you. You're standing here, you know, looking around, and Vy's gone. You don't know where Vy went, but she's gone. And then a moment later, she materializes next to bulldozer with a fish in her hand. They will look at it and very gingerly take it out of your hand and scamper back up on the back of bulldozer and kinda curl up and, like, start gnawing at it and kicking at it almost like a cat.
-- **Jeff:** Glad their diet is easy to accommodate.
-- **Jeff:** I'm sure I'm sure Vy got the information booklet on how to care for Glimmer.
-- **Jeff:** Jeff, the votes we keep are current for us. I always heard that you should be like buffalo and run through the storm instead of hiding like a cow. So I vote we go through the storm. Is that an actual thing? Yes.
-- **Jeff:** Yep. Buffalo run at storms? They run at the storm so they can get through it faster while cows try to run away or hide in the storm, and they get wet longer because they're not moving. And buffalo try to get to the other side of the storm.
-- **Jeff:** Might be bison instead of buffalo.
-- **Jeff:** I don't know about I only know water buffalo, to be fair. And those are definitely not.
-- **Jeff:** I would like to put glimmer and, bulldozer below deck so I don't have to try to rescue them.
-- **Jeff:** I stay, like, kind of where I'm at here? I'm not, like, below deck, but I'm not, like, in the middle. There any of, like this is a main mask in mast in front of me. Is there any kind of, like, rope on it or something like that?
-- **Jeff:** Was more of, like, like, a handhold rope of, like, you know, emergency, like.
-- **Jeff:** This there's an app that start.
-- **Jeff:** O da farklı farklı farklı farklı görmüş.
-- **Jeff:** Miranda's, for some reason, can't actually render the rain, and so it's just white squares flashing her screen.
-- **Jeff:** It's fine. Just do whatever you want for you all. If it's just me suffering, it's fine. Don't look at my screen.
-- **Jeff:** Yeah. I'm just chilling in the corner. Yeah.
-- **Jeff:** Gonna mix graham crackers and marshmallows with gluten in it. I felt like a lot of.
-- **Jeff:** Okay. 19.
-- **Jeff:** Mix. I let it melt when we.
-- **Jeff:** Long is my lifeline?
-- **Jeff:** Can I go and try and, like, grab this guy?
-- **Jeff:** Okay. Did this guy need assistance?
-- **Jeff:** Than my walking speed. We play our cards right, I guess, we could go for him. Well, I'll go to war I'll go towards him.
-- **Jeff:** Can I can I say I grab a lifeline on my way?
-- **Jeff:** Just ignore that bulldozer and glimmer are swimming. They're not actually there. It's not that close.
-- **Jeff:** 335.
-- **Jeff:** Y no sigo ayudar.
+- **Vy:** I would like to put glimmer and, bulldozer below deck so I don't have to try to rescue them.
+- **Vy:** Can I go and try and, like, grab this guy?
+- **Vy:** Can I can I say I grab a lifeline on my way?
 - **GM:** Alright. Theren. 21. You are you catch yourself this time as you wobble a little bit, like, not this time waves. Jeff, 18. Awesome. And let's check your friend. Oh, nice. Yeah. He's able to also maintain grip there. Vy. 18 is good enough, and you've got your friend nearby you. Let's see how well he does. You watch as he is grabbed by the ocean. Hold on. Yeah. He is grabbed by the ocean, and he begins to be swept overboard. He manages to reach a little clawed handover, but he is hanging from the edge of the boat as the final wave begins to approach. You have one round. What would you like to do?
-- **Jeff:** I would like to get him. Does everyone else look kind of sure footed to a degree?
-- **Jeff:** Okay. I'm gonna just, like, move to, like, here to be between them and then, like, chill.
+- **Vy:** I would like to get him. Does everyone else look kind of sure footed to a degree?
 - **GM:** So you've got your lifeline. You're reaching out to grab him. Right, Vy? At this moment, the third wave's gonna hit.
-- **Jeff:** Sie holen meine Hände nach.
-- **Jeff:** Waouh.
-- **Jeff:** Got 28.
-- **Jeff:** Oh, wow.
-- **Jeff:** So, what would you say they are?
-- **Jeff:** What's in front of us?
-- **Jeff:** Is gonna be interesting.
-- **Jeff:** Okay. I'm gonna just point at the two Bragos next to me, and I'm gonna say, one on the left, you're in charge of firing. One on the right, you're in charge of reloading. I'll aim.
-- **Jeff:** 19 is what I rolled. So plus it is 25.
-- **Jeff:** Dang. Oh, I guess I kinda missed.
-- **Jeff:** Was aiming, I believe.
-- **Jeff:** Be fair, I thought the aiming was the one that was gonna have the majority of the work. Because in my head, hiring was just like. Yeah. I would I would like to do the one that, like, lets me rock.
-- **Jeff:** Perfect. So many butt. 10.
-- **Jeff:** Like to blame the person who aimed.
+- **Vy:** 19 is what I rolled. So plus it is 25.
 - **GM:** Yeah. The fish, he he go to aim it. He just he mistimed it. He got a little scared and didn't aim it quite right. Alright. Your ship has got three ballista bolts coming at it. Let's see. That is a that's a 10, so that's a miss. That is a 17 so that's a hit. That's another 10, so that's a miss. So that's one hit of three d 10. So that'll be 13 points of damage to yeah. Math is hard. There we go. Alright. Next round, you closed it a little bit. You're still not quite within a 100 feet, though. Next initiative run. Vy.
-- **Jeff:** 19 total.
-- **Jeff:** I mean, assuming. Other people went at this point, and so, I'd like the fire.
-- **Jeff:** I just cast a spell at this point?
-- **Jeff:** The ballista is only what'd you say? Three D six or three D. I'm gonna go with mine. I'm gonna cast a fifth level guiding bolt.
-- **Jeff:** Says towards a creature act. She doesn't say you attack a creature. It's just like you attack towards a creature.
-- **Jeff:** Then I will I will do that. God, please roll well or else I'm using my inspiration. That's better. 27.
-- **Jeff:** 27. Switched my list.
-- **Jeff:** No. Spirit weapon attacking. It's on against creatures. Ah, I'm done.
-- **Jeff:** Now wooden ship plus fireball equals.
+- **Vy:** I just cast a spell at this point?
+- **Vy:** Says towards a creature act. She doesn't say you attack a creature. It's just like you attack towards a creature.
+- **Vy:** Then I will I will do that. God, please roll well or else I'm using my inspiration. That's better. 27.
+- **Vy:** No. Spirit weapon attacking. It's on against creatures. Ah, I'm done.
 - **GM:** 48 fire damage. Okay. And this guy here. Where are you? Did I miss you? Oh, I did. So then the other two take 24 of that damage. That was a very nice fireball there. Alright. So that's 24 onto the ship itself. Very nice. Alright. You have taken out some crew. As a result, they have one less ballista ready to go. So there are only two ballista bolts coming at your ship. That is an 11, so that's a miss. That is a natural 20, though. Co robi 34-Theymmage Against your ship? Šyps hengininį esant blogeikia. Alright. Top of the round, you're now within 75 feet. You can see the leering faces of the undead pirates as they hoist their sabers at you. Vy, it is your go.
-- **Jeff:** Yes. Wait. No. I wanna fire. Is my gun loaded and aimed?
-- **Jeff:** Not close enough or a role at disadvantage.
-- **Jeff:** Great. Last six is. 23.
-- **Jeff:** Is the is the captain of the zombies within 90 feet of me?
-- **Jeff:** Are there any of the zombies 90 feet?
-- **Jeff:** I would like to cast Hunter's Mark on him.
-- **Jeff:** I'm gonna use it as a spell slot instead of.
+- **Vy:** Not close enough or a role at disadvantage.
+- **Vy:** I would like to cast Hunter's Mark on him.
+- **Vy:** I'm gonna use it as a spell slot instead of.
 - **GM:** 34 points of fire damage. Even though it made its saving throw, Vy, you suddenly don't have hunter's mark, but you can shift it to another person in a moment as that particular creature is dead. The rest of them holy crap. That's it. That it for there and then? Oh, wait. Hold on. I forgot. The ship is now bloodied.
-- **Jeff:** Far away is the ship?
-- **Jeff:** So it does it doesn't need me to target someone. Okay. So I'm going to use my feet. To misty step onto the boat. And I can make that range because of spell sniper. What part of the ship is, like, 75 feet from us, I guess?
-- **Jeff:** Okay. So then from, like, me? Okay.
-- **Jeff:** So I'd like to step onto their ship. I have 90 feet, so I'll just go as far as I can. It should be around here, I think. Like, 20 feet onto their shift, five and it's about like, right about here.
-- **Jeff:** Assuming he's captaining the captain.
-- **Jeff:** Okay. I guess You jumped over? I jumped over. Oh, what do want from me? No. I'm in. I'm bored. So they're legitimately just a captain. I guess I will attack him because I didn't use a spell slot, so I theoretically can cast a spell. So I'll just do another guiding bolt.
-- **Jeff:** How do I make my dice better? Bardic inspiration do something that I can what does Bardic inspiration do for.
-- **Jeff:** Not a tack roll, or is, yes, a tack roll?
-- **Jeff:** Does metabol count? Yes.
-- **Jeff:** Cool. Well, let's confirm. Do I have to confirm that first? I'm 99% positive. I rolled a 10. Okay. I'm gonna roll bark inspiration. Oh, plus 10. So 20.
-- **Jeff:** Thank you. Varn:0.5 inspiration. Not all. 27 damage.
-- **Jeff:** And then that was technically. Action and bonus action. So just move behind the mask, hide from hide from everyone. Trying to act small to not get hit by a ballista from my own team.
-- **Jeff:** If I use the thingy in front of. Do I get.
-- **Jeff:** I've been doing pretty good at this. Make sure you aim for him. Tell the tell the froggo to aim for him, not me. Aim for the well, I've been just aiming at the ship, I suppose. So And you well, you have been Well, that's fair. I don't know what my guy's at. We're just hitting it.
-- **Jeff:** Oh, dang. Look at him go. You got two whole ships.
+- **Vy:** So it does it doesn't need me to target someone. Okay. So I'm going to use my feet. To misty step onto the boat. And I can make that range because of spell sniper. What part of the ship is, like, 75 feet from us, I guess?
+- **Vy:** Okay. I guess You jumped over? I jumped over. Oh, what do want from me? No. I'm in. I'm bored. So they're legitimately just a captain. I guess I will attack him because I didn't use a spell slot, so I theoretically can cast a spell. So I'll just do another guiding bolt.
+- **Vy:** How do I make my dice better? Bardic inspiration do something that I can what does Bardic inspiration do for.
+- **Vy:** Not a tack roll, or is, yes, a tack roll?
+- **Vy:** Cool. Well, let's confirm. Do I have to confirm that first? I'm 99% positive. I rolled a 10. Okay. I'm gonna roll bark inspiration. Oh, plus 10. So 20.
+- **Vy:** Thank you. Varn:0.5 inspiration. Not all. 27 damage.
+- **Vy:** If I use the thingy in front of. Do I get.
 - **GM:** I do have tool chips. They're a little different looking than what you just had, but they'll mostly be the same there. So, yeah, Jeff, you are currently hiding behind the mast there, and there's just dead zombies everywhere. And you see a caten and a flame skull. And we are gonna go ahead and continue with our initiative there. So, Vy, you were up first.
-- **Jeff:** Well, we're just shooting. Nobody's shooting at, but I'm ready to pull the trigger.
-- **Jeff:** Natural 20.
-- **Jeff:** Jesus Christ. I'm turning the sound on for this bad boy. Hear those dice clang.
-- **Jeff:** 50.
+- **Vy:** Natural 20.
+- **Vy:** Jesus Christ. I'm turning the sound on for this bad boy. Hear those dice clang.
 - **GM:** Holy cow. Very nice. Alright. The ship is really looking tough. Oh, I did the wrong thing. No. Stop that. Very good. Anything else from you, Vy?
-- **Jeff:** Can I switch my Hunter's Mark to the Captain?
-- **Jeff:** Alright. 90.
+- **Vy:** Can I switch my Hunter's Mark to the Captain?
 - **GM:** 90. Yep. So he is now hunter's marked, and we'll move this on over. Anything else for me to buy? Alright no he was a crispy critter alright up next. We've got this little flame buddy. He is going to look over the boat and see you all sitting there so nicely. What's the range on this? Oh, yes. So he. Retaliate in kind, I think. I need Vy and we're gonna have four of the Lolthakathas. Need to make a dexterity saving throw. And see if he's within range. Oh, you're like, I'm gonna be over there now. It's this guy right there. Yeah. Counterspell. Alright. Read me the ruling for the new counterspell,
-- **Jeff:** If I join the Nina curling. Why did you say curl? Sorry.
-- **Jeff:** Oh, I can try something.
-- **Jeff:** It definitely works. Why? What? Okay. I'm. I'm using this for the first time technically, probably properly, but I'm gonna use my jab kind of like. It does come back. Okay. Oh, that's so nice.
-- **Jeff:** Maybe where I'm not messing up. Yeah.
-- **Jeff:** Don't know how to oh, I am looking at the legacy one too. I get a new one? Lolohi seberapa.
-- **Jeff:** So this is both a good thing and a bad thing, actually. This is kinda weird for me. So the old one, technically, the lightning bolt only hit the people in a line, and then the person that I'm hitting is a weapon attack against them. The new one is lightning all the way, everyone involved. And so it doesn't turn into, like it's still it's a lightning bolt attack from everyone. I'm confused because is it a weapons attack? Even because the damage type is piercing. It's only piercing if I don't do.
-- **Jeff:** And that does not count as a weapon attack.
-- **Jeff:** That is less fun, but I'm gonna do it anyways because I can.
-- **Jeff:** Yeah. So I was hoping to be able to, I have. Which one do I have? Potent spell casting or divine strike. I have I have divine strike. So when I make a weapons attack, I can do the radiant. But I don't make a weapon.
-- **Jeff:** No. I'm good. I'm good with new. It's fine. I wanna use it. And to be fair, the reason I wasn't using it is because it didn't return. So now it does. I think that's fine. So, yes, I add. I have now a non legacy version in my hand, so I'm gonna use that one. And so I'm gonna need a DC dexterity saving.
-- **Jeff:** So captain would take the full 17. The spirit head would take half, which would be eight, six, eight. I'm right. That's myself.
-- **Jeff:** Examities are immune to necrotic syndrome? Yes. I do. If they're not, probably. K. If you think they'll head.
-- **Jeff:** O engraçado.
-- **Jeff:** Sorry. I've been hard.
-- **Jeff:** Believe no. How is your age? No. It's need it. My character.
-- **Jeff:** Matches. So.
-- **Jeff:** And is this a spell or magical effect?
-- **Jeff:** I quit failed for a ten.
-- **Jeff:** Well, Right, Faye. You go, Captain. Well, let's help Jeff out. I wanna tell I'm gonna say Sardine is aiming. I'm gonna tell Sardine to aim at one of the zombies attacking Jeff.
-- **Jeff:** 3020.
-- **Jeff:** Can I hold on? Hold on. I have a thing, I think. Swear to god I had silvery barbs. Just type this in? Is this It's first level spelled. Can I still read barbs at nat 20?
-- **Jeff:** क्या है यहां पर?
-- **Jeff:** That's not even bad. I'm still over a 100.
-- **Jeff:** I still have that 100 hit point.
-- **Jeff:** I guess just to make sure I can do this, h is the one frightening me. So I could I do this and, like, move past him?
-- **Jeff:** I will do that and then take some amount of attack of opportunities.
-- **Jeff:** Also, no. So I'm gonna get to here, which I think is where I want nope. I need one more. Okay. So this is where I wanna be. That should be my full movement, and then I'm gonna cast.
-- **Jeff:** So every undead within 30 feet of me must make a DC saving throw. And if it fails, It is frightened. It should be everyone if I did this correct.
-- **Jeff:** You said 16 for Greg? So DC is 16, so he's passed or failed.
-- **Jeff:** And incapacity. And then there's a 23 radian damage.
-- **Jeff:** Then hypothetically, undead or susceptible.
-- **Jeff:** I don't know if this is, an old version, but my friend here says they have to move like, they have to spend their turn moving as far away from me as possible. You come out? No. That's what I'm confused about.
-- **Jeff:** It's an and. So it's I thought that I thought of explaining fright. I now understand. Okay.
-- **Jeff:** 23 points of radiant.
-- **Jeff:** So, yes, they are frightened and incapacitated until they take damage. The damage I just did doesn't count. So the next time they take damage, are no longer frightened and incapacitated, but they still have to try and move away from it, I think.
-- **Jeff:** Yeah. Well, they just can't take any action or do anything.
-- **Jeff:** The baby. It's just all parked. Yeah. Oh, that's so much.
-- **Jeff:** Yeah. Brenda legitimately looked at me and just said, I accidentally knocked out my nose ring. Please help. Oops. No. Keep finding this rock. I just found a rock. Jesus Christ.
-- **Jeff:** Can I ask? It truly doesn't matter and affects nothing. How did I start going ahead of Theren?
-- **Jeff:** I think it was it was supposed to be just one turn because he held his action, and then from then on, in just one second,
-- **Jeff:** Everyone is there. 111 hit points. I mean, I'm slightly hurt, but not very.
-- **Jeff:** Probably fine bolting it.
-- **Jeff:** Lies goecho. She's going to attack the fiery thingy that attacked her.
-- **Jeff:** Why has new weapon. 24 to hit.
-- **Jeff:** 27. It's not double.
-- **Jeff:** I could just hit it with a quick 54 points of damage.
+- **Vy:** And that does not count as a weapon attack.
+- **Vy:** Yeah. So I was hoping to be able to, I have. Which one do I have? Potent spell casting or divine strike. I have I have divine strike. So when I make a weapons attack, I can do the radiant. But I don't make a weapon.
+- **Vy:** Believe no. How is your age? No. It's need it. My character.
+- **Vy:** And is this a spell or magical effect?
+- **Vy:** So every undead within 30 feet of me must make a DC saving throw. And if it fails, It is frightened. It should be everyone if I did this correct.
+- **Vy:** And incapacity. And then there's a 23 radian damage.
+- **Vy:** So, yes, they are frightened and incapacitated until they take damage. The damage I just did doesn't count. So the next time they take damage, are no longer frightened and incapacitated, but they still have to try and move away from it, I think.
+- **Vy:** Can I ask? It truly doesn't matter and affects nothing. How did I start going ahead of Theren?
+- **Vy:** Everyone is there. 111 hit points. I mean, I'm slightly hurt, but not very.
+- **Vy:** Why has new weapon. 24 to hit.
+- **Vy:** I could just hit it with a quick 54 points of damage.
 - **GM:** Very nice. Anything else from you, Vy?
-- **Jeff:** Jacob, one turn later. Never mind to a double damage.
-- **Jeff:** I believe in you all.
+- **Vy:** Jacob, one turn later. Never mind to a double damage.
 - **GM:** Vy's version of, Bardic inspiration. It's Vy inspiration. Vy inspiration, if you will. Or the inspiration. Anyway. Very nice. Alright. I believe the next person up, because everyone else is dead, is the pirate captain. In a fit of rage, he's going to make three attacks against Theren. Gonna get you a little for down for calling me captain bad, c bad.
-- **Jeff:** But would you disconnect?
-- **Jeff:** I'm confused that you said 19, which I thought hits, question mark.
-- **Jeff:** Be fair, I have no idea what he's doing.
-- **Jeff:** I I thought shield would block one of the attacks, not make him invincible.
+- **Vy:** I'm confused that you said 19, which I thought hits, question mark.
 - **GM:** Yes. Well, I mean, they were making their way towards you with hostile intentions. I think, technically, Vy shot first, but they were making their way towards you.
-- **Jeff:** I'm interested to see if this. Is where I get confused. If so I'm using I wanna use the javelin of lightning. Right? And I'm trying to figure out how this works because I wonder if this works between my, like, feet. So it says when I attack with the weapon and I do, like, the lightning bolt, you know, it foregoes making a range attack roll and instead just turns the bolt of lightning into a five foot line between me and the target, and it's a DC check. So, like, is it a spell because it's a lightning bolt, or is it just an effect almost and it doesn't matter that he's in by feet for me? Like, do I have there's no disadvantage because there's no attack.
-- **Jeff:** It is once per dog. Technically, I have two. Yeah. You gave me two I had two Legacy Javelin of Lightning. So I'm assuming now I have two.
-- **Jeff:** What was this for?
-- **Jeff:** Yeah. It was like my whole special thing was just two javelin lightning.
-- **Jeff:** Be fair, I didn't realize this once per dawn, I'm not gonna use it as a.
-- **Jeff:** Yeah, I mean, I would.
-- **Jeff:** I'm just gonna take a step back, take the attack of opportunity, and just throw the javelin at him because I can.
-- **Jeff:** When does my reaction come back.
-- **Jeff:** Silvery Oh, I technically didn't do it before, so it doesn't really matter. But I'm just silvery barbs at the hand. I don't like him.
-- **Jeff:** One time you got it, you didn't get to use it.
-- **Jeff:** Vau, nää hisingi mä täi.
-- **Jeff:** I'm trying to so I'm just doing a regular ranged attack. So one d four plus piercing is six damage, but I'm trying to find my thing because it technically a weapon. It's one d six plus four is.
-- **Jeff:** It's damaged, and then I'm technically trying to find my feet for the. When I make a weapons attack, I get I think it's just one p four with radiant. I'm not mistaken for divine strike. Once on each of your turns, when you hit a creature with an attack roll using a weapon, I can do one d eight of radiant or. Necrotic, and I'm choosing radiant in this case. So I did that.
-- **Jeff:** Did an extra six, so 12 total.
-- **Jeff:** Wait, miss. Sorry. Gonna get the model.
+- **Vy:** I'm interested to see if this. Is where I get confused. If so I'm using I wanna use the javelin of lightning. Right? And I'm trying to figure out how this works because I wonder if this works between my, like, feet. So it says when I attack with the weapon and I do, like, the lightning bolt, you know, it foregoes making a range attack roll and instead just turns the bolt of lightning into a five foot line between me and the target, and it's a DC check. So, like, is it a spell because it's a lightning bolt, or is it just an effect almost and it doesn't matter that he's in by feet for me? Like, do I have there's no disadvantage because there's no attack.
 - **GM:** And that's an 11, so he misses again. He just, has one hand on your shoulder as he's crying and just stabbing repeatedly into your chest plate. Top of the round, Vy.
-- **Jeff:** I think it's fun. I put it put one of I found Picasso's whisker on the ground. I put it in Micah's beard.
-- **Jeff:** Kitty cat. I'm gonna use this big giant thing to shoot the last remaining. Damn.
-- **Jeff:** I love this thing. Why use own thing when I can destroy with his thing? 23.
-- **Jeff:** 15. But if you're doubling it still, that's 30.
-- **Jeff:** Just heard I just hear ping ping.
-- **Jeff:** Emotional damage,
-- **Jeff:** I do, he has merde. Yeah. I'll give Theren map.
-- **Jeff:** Oh, boy.
-- **Jeff:** I thought, yeah, I thought they were invincible. Like, I thought necrotic damage would ping off of them, which is crazy to me it doesn't.
-- **Jeff:** Okay. Okay. But is he hot?
+- **Vy:** Emotional damage,
+- **Vy:** I do, he has merde. Yeah. I'll give Theren map.
+- **Vy:** I thought, yeah, I thought they were invincible. Like, I thought necrotic damage would ping off of them, which is crazy to me it doesn't.
 
 ## Session 12-18-25
-- **Jeff:** De bolddolth: De boldted fabric. Fabric and then what's used for fabric? More fabric? Fabric. Fabric. I don't think that's fabric. I think that's a that's not fabric.
-- **Jeff:** Is a is that a Nerf gun behind you?
-- **Jeff:** Therefore, I don't I don't got one.
-- **Jeff:** Are Nerf guns supposed to like, does the army sponsor Nerf guns? Uh-uh. Like, is that how they're actually funded? No.
-- **Jeff:** Like, the connection between Nerf guns and people who go into the military. Not that hot. No. I don't think it is that hot. This is, like, real shit weaponry. I mean Have you ever been hit by one of those giant bullets from a Nerf gun? The thick No. Or those hurt. Those can leave a bruise.
-- **Jeff:** I've always wanted a modern Nerf gun.
-- **Jeff:** Okay. Wait. I'm so sorry. I have I have one more thing. Is that a genome sewing machine? It is it's not a Singer. Right? It's going pain. Yeah.
-- **Jeff:** Oh, okay. The knob in the front looks more genome than.
+- **Vy:** Like, the connection between Nerf guns and people who go into the military. Not that hot. No. I don't think it is that hot. This is, like, real shit weaponry. I mean Have you ever been hit by one of those giant bullets from a Nerf gun? The thick No. Or those hurt. Those can leave a bruise.
 - **GM:** I for a second, I thought you were saying gnome with a funny thing, and I was like, I don't think I have any minis of gnomes that you can see from here, but okay. That makes a lot more sense. Alrighty. Last session, you guys fought against some very scary, not so scary undead pirates. Maybe a little disappointed in how terribly the captain performed, but that was because it was a dupe. And now you stand before lieutenant Maz Terrell, the true captain of the Blood Rider. Really quick before we get started, Vy, we've had fun with our ballista, and you can still continue to use the ballista. Going and it will still deal double damage, but going forward, you target anything smaller than a large sized creature, your attacks will be a disadvantage. You can still make that choice if you want to. We're gonna take it at disadvantage if it is not a larger and larger feature.
-- **Jeff:** What size is the person we're about to fight?
-- **Jeff:** And what about his tentacle friends?
-- **Jeff:** I think it's been, like, cop not for me that Oh. Does it. Are for you.
 - **GM:** Yeah. The top knot's a little odd. I feel like if it was they were just bald, like, whatever. That's actually kinda cool looking. But then they get the top knot, it was like, ugh. It's like a horribly mutated genie. And, like, I'm looking at the picture. They've got, like, sideburns that look like actual hair, and then they have tentacle, like a tentacle beard. So is it like Anyway, if we can figure out the physio not physiology. Whatever it is of these creatures at another time. But starting on off, we're actually at the top of the round, and they are gonna make their move first. They're gonna move five, ten, fifteen, twenty, 25, 30. What's up? And they will level their glades at you, but move no further. Up next though is Vy. Oh, there's a Picasso all of a sudden there. Oh, am I freezing?
-- **Jeff:** K. What? Let's do it. Let's go test our balance. Someone who was freezing?
-- **Jeff:** It's me. Is it your app again?
-- **Jeff:** No.
-- **Jeff:** Zraz!
-- **Jeff:** I move out of plank.
-- **Jeff:** I'm gonna specify I'm using the blades of drake. 16.
-- **Jeff:** I'm gonna swing again for my second action. That's a 12 damage.
-- **Jeff:** That was stupid. Oh, well. And for my bonus action, I will do two weapon fighting. Straight p 20. 17to hit.
-- **Jeff:** No. Does that one add the plus whatever, or is it just the.
-- **Jeff:** No. This is two handed. So then just six.
-- **Jeff:** Okay? I would. I'm interested if I can. I'm gonna try and cast whole person on him flying. Maybe. Is he is humanoid ish.
-- **Jeff:** Looking a little humanoid.
-- **Jeff:** On Mississippi.
-- **Jeff:** What's is higher? They're the same.
-- **Jeff:** I guess I will go for the other thing I thought would be funny. Can I. Walk up here and kick the plank.
-- **Jeff:** Wavens.
-- **Jeff:** Our sea creature will eat them. I'm good.
-- **Jeff:** Oddlbyd Dragonborn.
+- **Vy:** I move out of plank.
+- **Vy:** I'm gonna swing again for my second action. That's a 12 damage.
+- **Vy:** That was stupid. Oh, well. And for my bonus action, I will do two weapon fighting. Straight p 20. 17to hit.
+- **Vy:** Our sea creature will eat them. I'm good.
 - **GM:** Lovely. Okay. That's it for Theren. Back to the top of the round. Purple dudes. The one in front of you, Vy, is not very happy that you smacked him, so he's gonna try to return in kind. You've got two attacks coming at you. First one is a natural one. You watch as his beard tries to lunge out and grab you, but gets, like, tangled up in the, for some reason, real hair that's there, because I'm mad about it. And then decides, you know what? Let's use the weapon in my hand, and he's gonna swing his glaive at you. That is a natural 20 to hit. 11 points of slashing damage, and I need you to give me a constitution saving throw, please.
-- **Jeff:** This is with blind colors.
-- **Jeff:** I'm not as being coming back as Roxy.
-- **Jeff:** Company in South Carolina.
 - **GM:** From the edge there, and that'll take his entire turn to get up there. So he's still he's still moving up. But that's it for him. Vy, at the beginning of your turn, your infernal wound comes into play. You suffer.
-- **Jeff:** 97.
-- **Jeff:** Just gone.
-- **Jeff:** Well, with that, I'm gonna swing my blades again. I'm gonna use my beat that lets me reroll damage. Savage attacker.
-- **Jeff:** Good. What a risk kid. 29 to hit.
-- **Jeff:** And then my blade are short sword. They have the Vex property, which I've got about for my last turn. So before the end of my next turn, I have advantage. And since I'm doing two handed weapon fighting and I don't get my plus whatever, I'm going to take my advantage on this role. Both were in 18, so that was useful.
-- **Jeff:** 36 to hit, first of all. Let's just I didn't get it right. I'm sorry. Oh. Feel cute. Yes. I was like, why did I see a 30 six pop? That's impressive if I could do that without a plus of anything. And a d six. Another five.
-- **Jeff:** This is our local station.
-- **Jeff:** Big tall. Area real high.
-- **Jeff:** Does the reaction catch it? Yo.
-- **Jeff:** Okay. I'm basing this on the fact that I can still see him because he is higher than 10 feet and not, like, absurdly far away.
-- **Jeff:** This a spell or a magical effect?
-- **Jeff:** So dexterity saving throw with advantage.
-- **Jeff:** Okay. Are orcs not, like, immune to You know what? I am sorry. Okay. So my turn official now. I am going to cast, arm on him. I have a oh, what saving throw is this? Constitution saving throw?
-- **Jeff:** I silvery barbs that.
-- **Jeff:** Interesting. Well, then he succeeds, unfortunately. He'll still take. How do I get a cocked dice in this game? 24 points of damage.
-- **Jeff:** Lerol?
+- **Vy:** Well, with that, I'm gonna swing my blades again. I'm gonna use my beat that lets me reroll damage. Savage attacker.
+- **Vy:** And then my blade are short sword. They have the Vex property, which I've got about for my last turn. So before the end of my next turn, I have advantage. And since I'm doing two handed weapon fighting and I don't get my plus whatever, I'm going to take my advantage on this role. Both were in 18, so that was useful.
+- **Vy:** This a spell or a magical effect?
+- **Vy:** So dexterity saving throw with advantage.
+- **Vy:** Okay. Are orcs not, like, immune to You know what? I am sorry. Okay. So my turn official now. I am going to cast, arm on him. I have a oh, what saving throw is this? Constitution saving throw?
+- **Vy:** Interesting. Well, then he succeeds, unfortunately. He'll still take. How do I get a cocked dice in this game? 24 points of damage.
 - **GM:** Top of the round. Bearded guy's turn. He's gonna make a last desperate attempt to hurt Vy as much as possible, so you're gonna get a beard attack coming at you. That is a 12 to hit. And then he's gonna try to glaive attack you. That's a 10 to hit. He will very frustratedly make very weird tentacly noises. Up next, this guy's gonna use 10 of his feet 10 of his feet of movement, pardon. He does not have 10 feet. To get up to here, and then fifteen, twenty, 25, 30, and you're just out of range. So he's gonna stop right there, right in front of the wall of fire. Alright. Vy, your turn. At the start of your turn, Will take another three points of infernal wounds damage.
-- **Jeff:** I'm gonna swing my blades. 27 to hit.
-- **Jeff:** 10 points of damage. I want to, like, swing and hit so hard that it pushes them into the water.
-- **Jeff:** Roast. Ela. Five, ten, 15. And Vy, jump to jump across 20 feet.
-- **Jeff:** Gonna go with no unless walk around just as Well, not as badly. K. Know what? Fair. Got me there. Then fifteen. I'd have to go through the wall of fire. I have to go through the wall of fire. Yeah. Got me there. Got me there. Got me there. Thought standing lunge up, we talked about at one point.
-- **Jeff:** Vonyone.
-- **Jeff:** That's a bummer. You how far away is it? 20. Theoretically, you could just move 10 feet and then long jump. Horizontally.
-- **Jeff:** Well, I could. I could move back to this square, and then it's, like, more at a diagonal I'm jumping. Sure. Right? Well, I don't know if I don't have that much movement. Only have 35.
-- **Jeff:** And moving by pen.
-- **Jeff:** 15. Well, just do, like, a like, a shimmy. Like, a five feet five feet jump. I don't think that counts as the 10 feet run. Why not? It's it didn't mean say it didn't say it needs to be in the same direct.
-- **Jeff:** I'd like to move 10 feet that way to jump 25 feet behind me.
-- **Jeff:** So, technically, I could go five Yeah. 20. Yes. 30, technically. Yes.
-- **Jeff:** Alright. You should just draw it out. Here, here, here. I'm drawing. Hold on.
-- **Jeff:** Nope. That's a triangle. I don't know. Oh, yeah. Yeah. Yeah. I see it. I see it.
-- **Jeff:** Oh, can't do it. It's the wood's in the way. The wood is above legitimately everything on the map. My No.
-- **Jeff:** So 5105101520. It's blue. I'm seeing it. So it's something weird with I think you have, like, a check off. Yeah.
-- **Jeff:** We can see that.
-- **Jeff:** Technically, two blue ones. Zane, do you see blue and white? Oh, okay.
-- **Jeff:** I'd like to do that, please.
-- **Jeff:** Just for fun. She just does She's at 26. Do I do a flipping there?
-- **Jeff:** Okay. Great. I still have my other swing action, so I'm gonna swing.
-- **Jeff:** Yes. I'm one character.
-- **Jeff:** Oh, you're nothing's moving for you. That's weird that you can draw. You can see it.
-- **Jeff:** Might have had to do when he checked me.
-- **Jeff:** Alright. How's that? Okay. Great. I want that. I wanna get that on. 26 to hit.
-- **Jeff:** Gonna use my savage attacker roll. Doesn't matter. I got the same thing. So nine. And then I'm going to do my two handed weapon fighting straight on you, but with advantage. Ich er seinem Werks. 16.
-- **Jeff:** Cross it off the bucket list, my man.
-- **Jeff:** Okay. Well, before, before that happens, I wanted to ask this on my turn, but now it's kinda more prevalent. Did the ring of fire that was magically, hypothetically burning everything affect the wooden plank it was on at all?
-- **Jeff:** Yeah, the wooden or the wooden ship.
-- **Jeff:** Why are just dripping wet? Because it's, Quackarton's boat. Don't that mean he dripping alcohol? No. He's always dripping.
-- **Jeff:** It's a flower of magical.
-- **Jeff:** natural 20 for 22.
-- **Jeff:** Mention I became a monk over the weekend?
-- **Jeff:** Fire resistant replaced. Yeah.
-- **Jeff:** Do I get an advantage on attack against me because I have a Theran on top of me?
-- **Jeff:** Does not hit.
-- **Jeff:** Guess I'm just gonna cast fifth level guiding bull. Thirty twenty to hit.
-- **Jeff:** Okay. As soon as this dice moves. 19 points of so many 19 points of damage.
-- **Jeff:** Rule against them has advantage. Yes.
-- **Jeff:** Was radiant damage too if it makes a difference.
-- **Jeff:** Have a quick question. If you are prone, can you still cast spells?
-- **Jeff:** It doesn't be able to move with much. If you are mastered in, like, a longbow or a shortbow, can you shoot it while being prone?
-- **Jeff:** Realistically, you can just stand up, shoot, lay back down real fast. It takes half your movement speed to stand up. So, like, it's not like does it take your movement speed to lay back down? There you go. You can technically go down, up, down, up.
-- **Jeff:** Oh, is this guy coming back from, everywhere?
-- **Jeff:** Just sitting there, like, looking down at me, like, whatever.
-- **Jeff:** It's probably, like, half his abilities, but the point.
+- **Vy:** 10 points of damage. I want to, like, swing and hit so hard that it pushes them into the water.
+- **Vy:** Oh, can't do it. It's the wood's in the way. The wood is above legitimately everything on the map. My No.
+- **Vy:** Gonna use my savage attacker roll. Doesn't matter. I got the same thing. So nine. And then I'm going to do my two handed weapon fighting straight on you, but with advantage. Ich er seinem Werks. 16.
+- **Vy:** Okay. Well, before, before that happens, I wanted to ask this on my turn, but now it's kinda more prevalent. Did the ring of fire that was magically, hypothetically burning everything affect the wooden plank it was on at all?
+- **Vy:** It's a flower of magical.
+- **Vy:** natural 20 for 22.
+- **Vy:** Do I get an advantage on attack against me because I have a Theran on top of me?
+- **Vy:** Okay. As soon as this dice moves. 19 points of so many 19 points of damage.
+- **Vy:** Rule against them has advantage. Yes.
+- **Vy:** Was radiant damage too if it makes a difference.
+- **Vy:** Have a quick question. If you are prone, can you still cast spells?
 - **GM:** Which seems to hurt him quite a bit. And you watch as these orbs begin to glow and pulse with a red energy. And that is the end or that's the end of his action his villain action there. We're back to the top of the round. One purple guy dead. The other one is going to try to focus in on Vy again. Actually, why not? He's gonna make a tentacle attack at you, Vy. Oop. I have the wrong stat block up. That was almost very weird. Need to get a third monitor. That's a 15 to hit. No. Frustrated, he's gonna make a swing backwards towards Jeff since his oh, let me check, though. Yes. You are within range.
-- **Jeff:** 大きい です.
 - **GM:** That's an 18. That doesn't hit. I don't know what I was thinking. Oh, well. Just wanted to dice things up. Top of the round, Vy. You're going to be taking another. One point of infernal wound damage.
-- **Jeff:** How's it looking?
-- **Jeff:** Great. I'm gonna start my turn by casting a hunter's mark on him.
-- **Jeff:** Here's my little marker. Then I'm gonna swing my two blade, my two attack. No. 12 hit.
-- **Jeff:** That's the twenty sixth. Hold on, please.
-- **Jeff:** I think casting Hunter's Mark is a bonus action. So that is all I can do.
-- **Jeff:** Boy, it's got nothing. Okay. Wisdom saving throw with advantage. 25. Like, where are you?
-- **Jeff:** I see him.
-- **Jeff:** Math do we wanna do? I can step up onto the plate and get a little taller, like, hippy.
-- **Jeff:** Awesome. I'm gonna just keep attacking it because why not? I'm gonna cast fourth level this time. Guiding pole. Oh, that was a nat '20 428.
-- **Jeff:** How are we okay. I got two questions. Because I've been reading my character periodically now, and I wanted to make sure I'm doing all the things correctly. I have savage attacks. So when I score a critical hit, I can roll one of weapons dice? Oh, it's not a weapon.
-- **Jeff:** You have the mailing weapon attached. Stupid descriptions don't tell you all the things. Okay. And how are we doing, crits? Because, obviously, my, D and D Beyond is just telling me to roll 14 fucking dice, which I'll do, but just making sure.
-- **Jeff:** No. I thought we just double died.
-- **Jeff:** Holy shit. 52 points of damage.
-- **Jeff:** I see what the.
-- **Jeff:** Wow. That's a lot of sixes and fives. I'll do it this time. Bonus, action, spiritual weapon. I'm gonna just summon it on him. Think he can fly. Can he fly? I thought I could fly. It sucks.
-- **Jeff:** And measure rate.
-- **Jeff:** Who put the freaking thing on top of me?
-- **Jeff:** The measure tool service. This a magical effect? I don't know what this world considers. Is it dexterity saving to that, like you said?
-- **Jeff:** I feel that bad boy. I think I'm good.
+- **Vy:** Great. I'm gonna start my turn by casting a hunter's mark on him.
+- **Vy:** I think casting Hunter's Mark is a bonus action. So that is all I can do.
+- **Vy:** Boy, it's got nothing. Okay. Wisdom saving throw with advantage. 25. Like, where are you?
+- **Vy:** How are we okay. I got two questions. Because I've been reading my character periodically now, and I wanted to make sure I'm doing all the things correctly. I have savage attacks. So when I score a critical hit, I can roll one of weapons dice? Oh, it's not a weapon.
+- **Vy:** Holy shit. 52 points of damage.
+- **Vy:** Wow. That's a lot of sixes and fives. I'll do it this time. Bonus, action, spiritual weapon. I'm gonna just summon it on him. Think he can fly. Can he fly? I thought I could fly. It sucks.
+- **Vy:** The measure tool service. This a magical effect? I don't know what this world considers. Is it dexterity saving to that, like you said?
 - **GM:** Okay. So what I'm gonna do, and I'll look into this in the future so we don't take up too much time, I'm gonna let you add his proficiency bonus to your saving throw, but I'm gonna have you still make the saving throw. Will, again, I will look into that. We'll start with Vy. What's your save and throw? 24 is a success. Jeff.
-- **Jeff:** Hot, stick, and eat. Wait. Is this a d 20 rule you can add your Varnik inspiration to? I don't think it matters. Okay. How much is the bardic inspiration?
-- **Jeff:** Gonna save it. I'm good. I'll find bailing.
+- **Vy:** Hot, stick, and eat. Wait. Is this a d 20 rule you can add your Varnik inspiration to? I don't think it matters. Okay. How much is the bardic inspiration?
 - **GM:** Okay. So that is a fail. So we have Vy succeeded, Jeff, Theren, and Kasajic's fail. If you succeeded, you are taking six points of fire damage. If you failed, you're taking 12. That was really crappy rolls on those, but it is what it is.
 - **GM:** Top of the round. It is tentacly dude's turn, and he is going to forego and forget Mr. Jeff, and he is gonna focus on you, Vy. You're the one who has caught him the caused him the most issues. Beard attack first. That's a 22 to hit. Alright. You take.
 - **GM:** So 13. 13 does not hit because whatever you say causes them to lash back as the tentacles almost surround you. He is then going to attack you with his glaive. 14 to hit. Cannot seem to catch a break as he's gonna. Anyway, that is it for him. Vy, it's your turn. Before you start, you take another two points of infernal wounds damage.
-- **Jeff:** I'm going to swing my blade.
-- **Jeff:** Oh, hey. I would just tag roll that one. 12.
-- **Jeff:** 29 to hit. Oh, I forgot to roll my d six. So that let me roll it. This is. This one just is 10.
-- **Jeff:** And then what? Yeah. I didn't do that, but I yes. Another four.
-- **Jeff:** And then I'm gonna do my two up and fighting.
-- **Jeff:** That would have been better with an unarmed strike.
-- **Jeff:** I don't feel like wasting a spell slack. So can I just. Awesome. I'm going to there it is. Kendi hep.
-- **Jeff:** When you wanna use your bark inspiration? If you're not gonna use it then, it's gonna expire.
-- **Jeff:** Fine. I'll use it. Can I use it on this? Is that a thing?
-- **Jeff:** I use it when I have it. I don't. I had a 5. So what did I say? 10? 15. That's it.
-- **Jeff:** Well, I'm using a divine strike. So, probably, can I just, like, smite him from, like, to nothing? You have a bait,
-- **Jeff:** Hear a faint quacking noise?
-- **Jeff:** How do I get rid of this condition I have?
-- **Jeff:** Det varigare bendel.
-- **Jeff:** 3020.
-- **Jeff:** Four.
-- **Jeff:** Knows when she needs to take a break.
-- **Jeff:** Goodbye, fake captain. That was unconscious on deck. Have fun drowning.
-- **Jeff:** That's good. It's fine. He's good. It you know, I only paid attention to the dresses.
-- **Jeff:** I would agree that a long rest is beneficial.
-- **Jeff:** And if there is something there waiting for us, we at least have a short rest.
-- **Jeff:** Back to my tip points after a short rest, so I'm good. Yeah. Yeah. Yeah. Yeah. Yeah.
+- **Vy:** I'm going to swing my blade.
+- **Vy:** Oh, hey. I would just tag roll that one. 12.
+- **Vy:** 29 to hit. Oh, I forgot to roll my d six. So that let me roll it. This is. This one just is 10.
+- **Vy:** I don't feel like wasting a spell slack. So can I just. Awesome. I'm going to there it is. Kendi hep.
+- **Vy:** When you wanna use your bark inspiration? If you're not gonna use it then, it's gonna expire.
+- **Vy:** Fine. I'll use it. Can I use it on this? Is that a thing?
+- **Vy:** I use it when I have it. I don't. I had a 5. So what did I say? 10? 15. That's it.
+- **Vy:** I would agree that a long rest is beneficial.
+- **Vy:** And if there is something there waiting for us, we at least have a short rest.
+- **Vy:** Back to my tip points after a short rest, so I'm good. Yeah. Yeah. Yeah. Yeah. Yeah.
 
 ## Session 1-8-26
-- **Jeff:** Reino raío. You started back yet?
-- **Jeff:** Vikepää kyllä se.
-- **Jeff:** I let I down for long rest. I need spell sauce.
-- **Jeff:** Get the long rest first.
-- **Jeff:** Skye has a question. Jeff has one too. What's up, everyone? Yeah.
-- **Jeff:** Micah knows, but Jeff does.
-- **Jeff:** So which primordial trapped in the lightning?
-- **Jeff:** Trust them.
-- **Jeff:** So if we if we rescue, primordial Probably die. Will they help us beat the shadow queen of glass or whatever?
-- **Jeff:** But can I twist their chaotic energy to disrupt the gods instead of us?
-- **Jeff:** You're really good at persuading people. Yeah. You could talk your way into that one.
-- **Jeff:** No. Because a fire isn't a thing I can talk to. It doesn't have a I can't talk back. No. I do talk to my animals. So I guess there's that, but they have mouth.
-- **Jeff:** So we can't go get shiny thing?
-- **Jeff:** But do they still do where's the other primordial now? What if he got sealed away by the third primordial? And the third primordial won't care.
-- **Jeff:** Can I or can I not go touch the shiny thing?
-- **Jeff:** Would like to go towards the lightning bolt. She gonna swim, or how are you getting there? I don't know how I'm getting there. You're gonna have to tell me. Oh, fuck. You have to tell him. I'm not following on.
-- **Jeff:** We can just send that in Hindi. Okay. I guess I will take bulldozer and glimmer with me to go touch shiny thing.
-- **Jeff:** How far away are we from the beach, I guess?
-- **Jeff:** How far away are we from the cove?
-- **Jeff:** Hoinin siis aisoita circle.
-- **Jeff:** I was trying to help.
-- **Jeff:** How cold is the water?
-- **Jeff:** O que é isso? Vy knows that.
+- **Vy:** I let I down for long rest. I need spell sauce.
+- **Vy:** Get the long rest first.
+- **Vy:** Skye has a question. Jeff has one too. What's up, everyone? Yeah.
 - **GM:** Yes. You do. You have six on your crew, not including Nimbus. So fair. Five does know that. Absolutely. What was the name of the fish guy that you what was the name I gave him for you, Vy? I don't remember. Oh, wait. Did I put it on the I'm gonna pull up the other combat thing. I did not name them. Okay. Well, you will just say that you bring up one of the fish. Are you yes, sir.
 - **GM:** Sure. Absolutely. If the captain says it's alright, and then it's just like hand wave like, yeah. Yeah. Sure. Whatever. And we'll take Billy here, because he's closest to you, and he will, jump into the water. Can I go ahead and give a little rolly roll? It takes a long time. The minutes tick by, Vy has already left in the dinghy unless you're holding off for any reason, Vy. Yep. Vy has left in the dinghy. You're pacing back and forth. It's getting to the point you're like, oh, shoot. I just sent Billy to his death, when finally he reemerges, and kind of pulls himself up out of the water under the boat. I saw some caves, but every time I tried to go into them, it was covered with this glass. No. No. Shipwrecks.
-- **Jeff:** Just gonna be hanging out.
-- **Jeff:** Actually, can I can I pull out my map that I got and because I know that this is different than Quackarton's? Does mine have any, like, details kind of about, like, the coastline or any, like, structures kind of on the near the caves?
-- **Jeff:** Just a blank spot for everything up here. Right?
-- **Jeff:** I actually go with Vy, or can I can I recommend that?
-- **Jeff:** Want I also wanna go check out, like, the coast. Oh my god. This pointer is so heavy. Like, above the cave on the coast is where I kinda wanna go.
-- **Jeff:** Yeah, se está haciendo el conteo. Oh, yeah. Like, hard. Okay.
-- **Jeff:** I don't need to, like, climb it. So, like, wherever the cove is, I'm assuming there's kind of, like, a mountain on the side. I would just kinda like to investigate that.
-- **Jeff:** Got a cold. Sam has a cold.
-- **Jeff:** In my head, there's gonna be, like, a crevice or something like that you can kinda spy on inside the cove. It doesn't have to be, but more just like, yeah, that kind of thing.
-- **Jeff:** Fair. Well, in that case, I'll just hang out over kind of by the lightning bolt. I Bye.
-- **Jeff:** It's a lot bigger than I thought it was.
-- **Jeff:** I would like to summon Fallen as a lightning.
-- **Jeff:** Sorry. Let me go put all in that one. Okay. He's lightning. I'm trying to read my character sheet because I thought at one point, depending what he is, I get something. I mean, yeah, he can breathe, like Oh. You gain resistance to the damage type chosen for drach's draconic acid.
-- **Jeff:** I'm gonna take tell bulldozer and glimmer to hold back, and I'm going to Mount Tawan. And we're going to approach. Questionable end point here.
-- **Jeff:** Would like to throw it at the lightning bolt.
-- **Jeff:** Okay. Paula, do you think you can touch that without getting hurt?
-- **Jeff:** Resistance.
-- **Jeff:** Hello, mister Lightning Bolt. Are you sentient? Ain't there water at it? Why not? Water and electric do I know what electricity is?
-- **Jeff:** You know what does. So can I be Ben Franklin right now and harvest the power of this lightning bolt to make money?
-- **Jeff:** Yeah. I threw a glass shard at the lightning bolt, and it and the lightning bolt, broke up the little piece of glass into a bunch of places. The lightning bolt does not talk, however. Well, it's okay. Oh, might not just talk to me. That's a good point, Jeff.
-- **Jeff:** Or do you want to? Yeah. Then touch it. How one can we generate? That face for sure seen Tawan die.
-- **Jeff:** It's a big shiny piece of whitening. Every kid's drawing of a thunderstorm that kills their brother. Sends a rescuer to there to save them.
-- **Jeff:** You know how when tall one comes with the lightning, you your, like, neck hair stands up? That's what it's like being next to the lightning bolt. Not surprising.
-- **Jeff:** That's how it made the piece of glass explode.
-- **Jeff:** Well, I was gonna see if Tawan could touch it. But I hate asking him to sacrifice himself for. I could just touch it.
-- **Jeff:** What? Water fish to touch electricity. Know, and so might I.
-- **Jeff:** I'm going to.
-- **Jeff:** Jeff, did you see anything by the cove of interest to share with us? I saw little cracks and crevices, but nothing big enough that'd be worthwhile. We have the large l. Can is it, like, glass we could break, or is it, like, glass that shocks you if you touch it and it kills everything in the ocean? Because that's how that works.
-- **Jeff:** Let's try something. Okay. So Vy gets off of Tawin and walks up and touches it.
-- **Jeff:** Was like, dang, that sucks. I was like, wow. That's really useless.
+- **Vy:** Actually, can I can I pull out my map that I got and because I know that this is different than Quackarton's? Does mine have any, like, details kind of about, like, the coastline or any, like, structures kind of on the near the caves?
+- **Vy:** Want I also wanna go check out, like, the coast. Oh my god. This pointer is so heavy. Like, above the cave on the coast is where I kinda wanna go.
+- **Vy:** I would like to summon Fallen as a lightning.
+- **Vy:** Sorry. Let me go put all in that one. Okay. He's lightning. I'm trying to read my character sheet because I thought at one point, depending what he is, I get something. I mean, yeah, he can breathe, like Oh. You gain resistance to the damage type chosen for drach's draconic acid.
+- **Vy:** I'm gonna take tell bulldozer and glimmer to hold back, and I'm going to Mount Tawan. And we're going to approach. Questionable end point here.
+- **Vy:** I'm going to.
 - **GM:** 13 to six. I meant to say six, not 12. Yeah. Had you only reduced it by one point? No. No. You take six points of lightning damage. Yeah. Your hands head stands up on end, and you see or hair stands up on end, and you see that electricity, those beams of of from, like, that plasma ball zap to your hand. And, Jeff, you look and see some electricity even zapping between strands of Izzd hair as it stands straight up on end as she is electrocuted just a little bit. It's actually really poor rolls on my. Damage there. So it's good for you. You do notice that the energy within the lightning go actually, give me a perception check, Jeff and Vy. 14. Vy, you notice the energy in the lightning bolt itself seems to dissipate a little bit.
-- **Jeff:** Ayrıca sadece saç var. I just have to touch it a bunch? Okay. Let's try. I want to talk to Istin.
-- **Jeff:** Hey, Izzdyn. How's it going?
-- **Jeff:** Well, right now, I'm standing in front of a giant lightning bolt that's glass but still light. You know anything about that in legend?
-- **Jeff:** Well, I touched it, and it shocked. Hold on. I'm talking to my sword.
-- **Jeff:** Thank you.
-- **Jeff:** No, I touched it.
-- **Jeff:** Istud had no idea about it, about Loltho. Really I don't wanna ruin one of my good sorts, though.
-- **Jeff:** Which way is the cove on this map? This way.
-- **Jeff:** You see anything weird about this lightning bolt?
-- **Jeff:** Wow. I have no idea what that means. Is there anything about that in the manual, the really handy person gave me about Glimmer?
-- **Jeff:** So Glimmer's frills just changed color as she approached it, which, to my understanding from my manual means that this has magic. Her she changed to red, but, I don't know what that means. It's supposed to signify the type of magic. However, each glimmer is different.
-- **Jeff:** The, scar on my hand shoots acid splash. I can do psalmaturgy. I have a Chaos Bolt. That comes from my hand as well. I can't speak with animals. Do you think that would be helpful? Do you think she would know? Is she an animal or a bee?
-- **Jeff:** Operation. Talk to her. I do. Okay. Hold on. I have a DM question. I have a player quest. So the helm of comprehending languages. It says that I understand the literal meaning of any language you hear or see sign. You also understand any written language that you but you must be touching the surface on which the word is written. It takes about one minute to read a page to type. The spell does not decode symbols or If glimmer were to make a sound, would I be able to literally translate it?
-- **Jeff:** Are you telling Aberrations don't have a language. Communicate with each other.
-- **Jeff:** Telling me Google is not intelligent?
-- **Jeff:** Yeah. Oh, fine. Fine.
-- **Jeff:** Theren't understand me. I have a pretty low intelligence.
-- **Jeff:** So by that logic, I sure you understand her.
-- **Jeff:** Okay. Momo. Okay. I cast thaumaturgy as a cantrip, and I. Cause fault. I I changed my eye color to pink.
-- **Jeff:** Her thrills changed to orange.
-- **Jeff:** Well, I'm gonna aim my acid splash straight at the lightning bolt. It's another cantrip.
-- **Jeff:** Her thrills turned red again. That is not a cantrip. That's a first level spell. But, yes,
-- **Jeff:** Mending sacred flame, pray the dying, 000methurgy, and pull of the dead. Can just rattle them off real fast. Try them off. Mending sacred flame, spare the dying, paumigurgy, toll the dead. How come that the lightning bolt have executive?
-- **Jeff:** Can try both in a row. That'd be easy. I'm gonna try and toll the dead first. Kinda lightning bolt gave me a wisdom saving throw. Well, it didn't have to do with a deck saving throw. So Make it smart.
-- **Jeff:** The liver spins are now green. Hey. It's necrotic. Can I do sacred flame now? Have a taxi.
-- **Jeff:** It's red. The gradient is red.
-- **Jeff:** The shelf. What's a what okay. What is foreign?
-- **Jeff:** Ready location? I need to take notes in my journal. I need you to just spell this out for me.
-- **Jeff:** Well, it did hurt a little when I touched it.
-- **Jeff:** However, it does seem like there's less energy here in that well, since I touched it. Should I touch it again?
-- **Jeff:** Other than my sword,
-- **Jeff:** I was saying I could poke it with a javelin of lightning.
-- **Jeff:** I throw the Javelin Lightning at it to try and, like, stick it into the Lightning?
-- **Jeff:** I'll just throw it as its normal Javelin board.
-- **Jeff:** Wanna touch it again.
-- **Jeff:** Oh, it did not it bounced off and went into the distance. I touched it again. And that fiber, you touch it so many times. Do it. He's all here.
-- **Jeff:** Micah. I was hearing Oh, I'm sorry. I didn't know if they could hear you. No. I'm sorry. I just had to get something. Yes. Sorry. But I put you had to ask me what the javelin of lightning?
-- **Jeff:** Jeff gave it more charge. Can I also hit it with. I'd like to hit x and get the content menu and see what this is made out of. Like, I'm in Boulder State.
-- **Jeff:** Can hit examine, and it could tell me what its weaknesses are and all that, that'd be.
-- **Jeff:** Can we can we just take the robot out to get him and then go back?
-- **Jeff:** Wanna touch it again.
-- **Jeff:** Touch hurt a little bit more, guys.
-- **Jeff:** Can I take my crowbar? Place it down in the sand and let it go where it would fall onto the lightning.
-- **Jeff:** We'll all hold hands and touch it together. What if we, like, roll and touch it as a Yeah.
-- **Jeff:** Well, don't you magic users do something that gets rid of other magic?
-- **Jeff:** Sen päässä tuo?
-- **Jeff:** We could all just hold on.
-- **Jeff:** Hold hands and touch each other.
-- **Jeff:** Os alunos da Henk lá vão se falar.
+- **Vy:** Ayrıca sadece saç var. I just have to touch it a bunch? Okay. Let's try. I want to talk to Istin.
+- **Vy:** Which way is the cove on this map? This way.
+- **Vy:** So Glimmer's frills just changed color as she approached it, which, to my understanding from my manual means that this has magic. Her she changed to red, but, I don't know what that means. It's supposed to signify the type of magic. However, each glimmer is different.
+- **Vy:** The, scar on my hand shoots acid splash. I can do psalmaturgy. I have a Chaos Bolt. That comes from my hand as well. I can't speak with animals. Do you think that would be helpful? Do you think she would know? Is she an animal or a bee?
+- **Vy:** Okay. Momo. Okay. I cast thaumaturgy as a cantrip, and I. Cause fault. I I changed my eye color to pink.
+- **Vy:** Her thrills turned red again. That is not a cantrip. That's a first level spell. But, yes,
+- **Vy:** Can try both in a row. That'd be easy. I'm gonna try and toll the dead first. Kinda lightning bolt gave me a wisdom saving throw. Well, it didn't have to do with a deck saving throw. So Make it smart.
+- **Vy:** Ready location? I need to take notes in my journal. I need you to just spell this out for me.
+- **Vy:** Other than my sword,
+- **Vy:** Can I take my crowbar? Place it down in the sand and let it go where it would fall onto the lightning.
+- **Vy:** We'll all hold hands and touch it together. What if we, like, roll and touch it as a Yeah.
+- **Vy:** Well, don't you magic users do something that gets rid of other magic?
 - **GM:** You don't seem to see any of these things. Vy:0.5 touch it and nothing happens.
-- **Jeff:** My other hand on it.
-- **Jeff:** Wanna knock on it.
-- **Jeff:** Where did it fall?
-- **Jeff:** Want to look at Glimmer and see what Glimmer looks like.
-- **Jeff:** От плюмінь! От плюмінь!
-- **Jeff:** Why did you do her third she was blue.
-- **Jeff:** So is that duration? Put her along.
-- **Jeff:** Well, I can't breathe underwater.
-- **Jeff:** Let's go to the breaking this up is gonna take forever.
-- **Jeff:** Just trying to break the lagging pole.
-- **Jeff:** It's not her it's just glass. Right? I'm gonna hit it with the blade of Drake.
-- **Jeff:** Alright. I'll swing again if I can get my sword out.
-- **Jeff:** I have mace. I hit me. I can it quacks.
-- **Jeff:** I'm moving away. You're standing right next to me? You're gonna give me emotional support? Not gonna stand right under it. As soon as I find the button.
-- **Jeff:** I'll pay it. Is it? Five bludgeoning damage? Ship.
-- **Jeff:** Like, to backtrack a little bit there. Maybe get to the sand. Considering you never moved your token. Yeah. Well, okay. Everyone knew where I was. I mean, I knew where I was. Thank you. Right here. Don't give him the credit he doesn't deserve.
-- **Jeff:** Α, ερε! I just wanna come up and stomp really hard. Will that count as an unarmed strike?
-- **Jeff:** Jeff, you're take a crack at it. Can I can I can I just walk up and hit the sand, like, right here?
-- **Jeff:** Own rope. I bought rope. Please let me buy rope.
+- **Vy:** Alright. I'll swing again if I can get my sword out.
+- **Vy:** I have mace. I hit me. I can it quacks.
+- **Vy:** I'll pay it. Is it? Five bludgeoning damage? Ship.
+- **Vy:** Like, to backtrack a little bit there. Maybe get to the sand. Considering you never moved your token. Yeah. Well, okay. Everyone knew where I was. I mean, I knew where I was. Thank you. Right here. Don't give him the credit he doesn't deserve.
 - **GM:** Alright. You hit, and as you smack with this natural 20, the glass shatters and gives way. Theren, you stay where you're at because you have a fly speed right now. Vy, however, falls. I needed to give me a dexterity saving throw, Vy, as a 10 foot by 10 foot section of this glass has given way.
-- **Jeff:** 20 4. He can't fly with me. Can you fall slower? He can fly. He can't fall with fly with you. But can you fall slower? I fall slower. Like, buzz light you. Slow me down. Falling in style. I rolled a 24.
-- **Jeff:** I have a question.
-- **Jeff:** What size is Bulldozer?
-- **Jeff:** Glimmer is small. 5 Firway εδώ! Oh.
-- **Jeff:** Yeah. Whatever, asshole. Can somebody put Glimmer on Theren and send there or not Theren. I can do that. Can I pick Glimmer up and put him on Theren?
-- **Jeff:** And then oh, with Darren's flying, isn't he? Yeah. Can I, like. Swear to God if you've heard Glimmer. K. Never mind. I'll just I'll put him down. Can you put Glimmer on Talwyn? It's in Talwyn flying down.
-- **Jeff:** Doesn't want to.
-- **Jeff:** Well, I think so. I mean, he gets summoned within 30 feet of me. I just don't know if I can command him from more than 30.
-- **Jeff:** Can I also tell to nudge bulldozer and lay down? Like, he can.
-- **Jeff:** Burrow down. Right?
-- **Jeff:** I don't want him to get hurt, and he can't be carried. There is there. And can you carry bulldozer down?
-- **Jeff:** Push your window.
-- **Jeff:** Have a lot of rope. I think I just bought, like, 200.
-- **Jeff:** I'm down. In theory.
-- **Jeff:** I was so happy. I was gonna do the big dog thing of just.
-- **Jeff:** Yay. Jeff's just getting the light roller coaster.
-- **Jeff:** Remember, it's gray. Got bit by that last time.
-- **Jeff:** Seems great.
-- **Jeff:** I know it's blood if it's gray?
-- **Jeff:** What what language is it is it written in?
-- **Jeff:** One of my precious, precious ration sauces in the pool.
-- **Jeff:** I'm down to a 194.
-- **Jeff:** Όπου άνοιγε να είναι η φορά.
-- **Jeff:** Is it are we surrounded by glass or stone? What does my stone cunning know?
-- **Jeff:** Sure could. Let me find it. Whenever you make an intelligent check relates to the origin of stonework, you are considered proficient in the history skill and add double your proficient bonus to the check. I guess this isn't really stonework.
-- **Jeff:** You're done so that means this is a naturally made cave.
-- **Jeff:** Creio que foi.
-- **Jeff:** Can I take out my, take out Istin and ask her about this maiden of the water or whatever?
-- **Jeff:** How do I pay for SafePass?
-- **Jeff:** So Istyn said that this refers to Umbrly, and, sailors would pay by dumping all of their gold overboard on their maiden voyage. All of them? All of their gold.
-- **Jeff:** Mean, I can try Revivify. I'm sure he's only been dead for a minute.
-- **Jeff:** Persuading a pool of water.
-- **Jeff:** Yeah. Come and where? Jump in Whirlpool. Big happy.
-- **Jeff:** Got Where did he just what? Don't think I can see that far. Which pool did he jump into?
-- **Jeff:** You don't see him on yours. He jumps in this one. Oh, yeah. No. Well, so him Theren's character moved at light speed and then just teleported back instantly. So I was like, I don't know, like, where he.
-- **Jeff:** Stop touching my people. Everyone just keeps rubber banding back, and so I just, like, click on them and they probably teleport back for you too.
-- **Jeff:** All I'm seeing.
-- **Jeff:** Just gone? Yeah. Just.
-- **Jeff:** To note, I technically did not jump in, but no. I'm kidding. No. No. I cannot. Now I'm panicking.
-- **Jeff:** This a spell or magical effect?
-- **Jeff:** Have inspiration.
-- **Jeff:** Heck yeah. What else did I use it on? 19 instead.
-- **Jeff:** I do have it, I don't have it prepared.
-- **Jeff:** That sucks for me.
+- **Vy:** 20 4. He can't fly with me. Can you fall slower? He can fly. He can't fall with fly with you. But can you fall slower? I fall slower. Like, buzz light you. Slow me down. Falling in style. I rolled a 24.
+- **Vy:** I have a question.
+- **Vy:** You're done so that means this is a naturally made cave.
+- **Vy:** Can I take out my, take out Istin and ask her about this maiden of the water or whatever?
+- **Vy:** This a spell or magical effect?
+- **Vy:** Have inspiration.
+- **Vy:** Heck yeah. What else did I use it on? 19 instead.
 
 ## Session 1-26-26
-- **Jeff:** Eye touch lightning.
-- **Jeff:** Well, I guess you could technically say we started off on, like, a hard thing on a soft wet, and then we got off the hard thing on a soft wet onto a smaller hard thing on a soft wet. And then we walked her on a hard wet for a while, and then we broke the hard wet. And then we went down a hole into Soft wet. Soft wet. Therein blessed a goddess that we wouldn't drown. And end the campaign immediately.
-- **Jeff:** Roll new characters. Back as Roxy. Thank you. I'd come back as Roxy. Actually, no. Can I come back as glimmer?
+- **Vy:** Roll new characters. Back as Roxy. Thank you. I'd come back as Roxy. Actually, no. Can I come back as glimmer?
 - **GM:** Just we're after this campaign, we're gonna have a mini campaign where you all just play as the pets that Vy has collected.
-- **Jeff:** Can we play, though, the campaign? And I know you got it because I was there with you, but you got the cooking module of just all, like, food based animals and stuff like that. Can we have our campaign be us as buys pets, but somehow transported to a food based world?
-- **Jeff:** We're actually the apex predators because we eat food and they think that's cannibalism. We're the bad guys.
-- **Jeff:** Just don't understand why they're trying to kill us.
-- **Jeff:** Sounds kind of fun, actually. Is it defend the tower D and D based? Oh my god. While we're underwater, we have resistance to fire damage? That's so nice.
-- **Jeff:** Thank you for clarifying. I was confused when crossbows don't have disadvantage, but then it just said ranged weapon attacks automatically miss. I didn't at long range. That makes sense. Do lightning based attacks have a special property happen underwater?
-- **Jeff:** That'd be good to know since someone is lightning.
-- **Jeff:** Don't remember anything either, but then.
-- **Jeff:** Makes sense. Well, it doesn't make sense, but I can accept that. Can we all just die? I would say you get, like Bird damage.
-- **Jeff:** Okay. So who's infused strike, bites a character, deals lightning damage. Does that up the lightning damage to the person he bites? And does get lightning damage? I think he's resistant because he has lightning. He does lightning. A light. Somebody standing next to them, did they take, like, a third damage? Just three. Are there any big boy weapons I can use?
-- **Jeff:** Question. Are these is he classified as an animal or a beast?
-- **Jeff:** Get to use wisdom.
-- **Jeff:** Probably not either of them.
+- **Vy:** Sounds kind of fun, actually. Is it defend the tower D and D based? Oh my god. While we're underwater, we have resistance to fire damage? That's so nice.
+- **Vy:** Thank you for clarifying. I was confused when crossbows don't have disadvantage, but then it just said ranged weapon attacks automatically miss. I didn't at long range. That makes sense. Do lightning based attacks have a special property happen underwater?
+- **Vy:** Makes sense. Well, it doesn't make sense, but I can accept that. Can we all just die? I would say you get, like Bird damage.
+- **Vy:** Okay. So who's infused strike, bites a character, deals lightning damage. Does that up the lightning damage to the person he bites? And does get lightning damage? I think he's resistant because he has lightning. He does lightning. A light. Somebody standing next to them, did they take, like, a third damage? Just three. Are there any big boy weapons I can use?
 - **GM:** Right. For our initiative, Vy. Right? Oop. I stopped that. Okay. Jeff, 17. Awesome. Let's get this party started. Alright. Up first, Jeff. Yeah. I'd say within angry fishy range.
-- **Jeff:** I don't have glimmers token. If you could put glimmer down at some.
+- **Vy:** I don't have glimmers token. If you could put glimmer down at some.
 - **GM:** Glimmer on down. And I will send that to you. I keep saying I'm going to. Put them right put it right on bulldozer. Yes. You do have reduced speed. I don't know Vy, do you have a swim speed?
-- **Jeff:** The hell is my movements? Where Yo. Where would where would speeds be? What about the topic? Next to proficiency. Oh, thank you.
-- **Jeff:** I have more than you? God. I can move 15 feet, you say. Okay. I hate this with the passion. So if I understand five and six, I think so if I go here 15 feet, I think this means that I can throw my javelin of lightning as a lightning bolt. It's not a weapon attack. It's technically now a spell attack. So I can do the full 120 without doing disadvantage, and I hit all three of these guys.
-- **Jeff:** You do. And this is my last javelin of lightning because I only had two, and I haven't long rested. No. We technically long rested right before we came down here. Mhmm. I have two.
-- **Jeff:** Я с amild d с. 13, dexterity saving throw.
-- **Jeff:** Not the best, but we'll live with our lives.
-- **Jeff:** I'm not even gonna need the calls out for these, by the way. 11 damage if they fail. Five rounding. Do we round? How do we round? Is it five or six? I rolled an 11. Okay. So five if they pass, 11 if they fail for damage.
-- **Jeff:** 13. Sorry. DC 13.
-- **Jeff:** I guess I don't know the best way of handling multiple roles like this. So I'm trying to make it as easy for you as possible so I don't have to sit there and, like, call out every single one. Yeah. It's just baby.
-- **Jeff:** Stopped her from eating my damn.
-- **Jeff:** Yes. But I can't.
-- **Jeff:** And Lightning. Yeah. That's the other one.
-- **Jeff:** Is always on the table.
-- **Jeff:** No. Microsoft Office is still done.
-- **Jeff:** That's a message I've provided.
-- **Jeff:** What is this a static issue I should check?
+- **Vy:** The hell is my movements? Where Yo. Where would where would speeds be? What about the topic? Next to proficiency. Oh, thank you.
+- **Vy:** Я с amild d с. 13, dexterity saving throw.
+- **Vy:** I'm not even gonna need the calls out for these, by the way. 11 damage if they fail. Five rounding. Do we round? How do we round? Is it five or six? I rolled an 11. Okay. So five if they pass, 11 if they fail for damage.
 - **GM:** You have a no status condition yet. He is just swarming around you. Let's see. What do we have? Alfalfa. See how far away. Is going to also dash. And is going to surround Vy. And good old Charlie did not like that moat one bit, and he is going to move up to Theren, and he's gonna make an attack on you since he did not need to dash.
-- **Jeff:** Brother, I thought you were asking because you were concerned you were about to, like, one shot him.
 - **GM:** Yeah. I mean, these guys do a ton of damage, totally. All these little fish. You are all swarmed by these fish. Vy, it's your turn.
-- **Jeff:** No way. I would like to cast Speak With Animals.
-- **Jeff:** And then I would like to speak out to the fishy forming us and the big one. Please, let's just talk this out. My friends are scared. You're scary.
-- **Jeff:** Yeah. Okay.
-- **Jeff:** What can I do with my bonnet?
-- **Jeff:** I'm gonna tell my Drake to. Attack as my bonus action. And so that means, Darwin's turn is up. And he is going to. Melee attack by the fishes swarming me.
-- **Jeff:** Yeah. As soon as I find that button. Where did those stat go? Where's your tag? Okay. Plus three or three plus proficiency bonus. My proficiency bonus, it doesn't happen. Right?
-- **Jeff:** 21. A two piercing. And. Five lightning.
-- **Jeff:** Is this a spell or magical effect?
-- **Jeff:** Of 25 work.
-- **Jeff:** Could do that. Did does this water count as. Object. What is water in this?
-- **Jeff:** I, either way, was thinking of just casting thunder wave because that sounds funny. However, I'm interested in if object equals water because would water be pushed? I'm assuming not, but it'd be really funny if just a random 15 or 10 foot it is 15 foot. A 15 foot cube of just air appeared.
-- **Jeff:** It's not yes. That was the how do I make a view? I don't remember where shapes are. I.
-- **Jeff:** To tool, top right. Right. Well, thank you so much.
-- **Jeff:** Just pretend this was holy moly. This is not what I wanted. Thank you, Kate. What let's just pretend that some you can move them? How did you slip these? Oh, I gotta do okay. I messed up all of these. Thank you. Okay. I inclined to say, though, 15 feet is just this the cube that you have right there. Right? Is this not this is Okay. Just it's just the one over me. Okay. I'm gonna move can I move in this Does something happen if I move in this form?
-- **Jeff:** Makes sense. I wanna make myself on you guys. Only one square. Okay. That's fair. I am I'd have to move up right next to the big guy. So I think and if I move I didn't mean to move that,
-- **Jeff:** No way for me to hit both of them is, I think, where I'm at, though.
-- **Jeff:** Yeah. Well, yes. 15 foot cube originating from you. I don't know if that means I'm dead center of it, though.
-- **Jeff:** I don't I think it's weird. I don't I just I don't think it's possible. Just pretend it's not, and I'll move on with my life. Uh-uh. I don't wanna hold up everything on this. I'll just hit the boil.
-- **Jeff:** It's some sort of save, constitution saving, Joe.
-- **Jeff:** He succeeds and will take, six points of damage. It is not pushed away.
-- **Jeff:** I believe in you. Why does he believe in yourself and not anticipate?
-- **Jeff:** Technically calamorik.
-- **Jeff:** No.
+- **Vy:** No way. I would like to cast Speak With Animals.
+- **Vy:** And then I would like to speak out to the fishy forming us and the big one. Please, let's just talk this out. My friends are scared. You're scary.
+- **Vy:** Is this a spell or magical effect?
+- **Vy:** Just pretend this was holy moly. This is not what I wanted. Thank you, Kate. What let's just pretend that some you can move them? How did you slip these? Oh, I gotta do okay. I messed up all of these. Thank you. Okay. I inclined to say, though, 15 feet is just this the cube that you have right there. Right? Is this not this is Okay. Just it's just the one over me. Okay. I'm gonna move can I move in this Does something happen if I move in this form?
+- **Vy:** Makes sense. I wanna make myself on you guys. Only one square. Okay. That's fair. I am I'd have to move up right next to the big guy. So I think and if I move I didn't mean to move that,
+- **Vy:** He succeeds and will take, six points of damage. It is not pushed away.
 - **GM:** That'll be it for boil then. Next, alfalfa. Vy, do you have all of your hit points? Right then. So it gets to make this attack with advantage. And that is a natural 20 on that. Alfalfa is currently in half their hit points, so that does do some good for you. So you are taking 16 points of piercing damage as you get many, many fish bites. And that's it for alfalfa. Charlie is crispy fried. Vy, it's your turn.
-- **Jeff:** I'll swing my blade of the drake by short sword.
-- **Jeff:** 26 to hit. That's a bummer. Eight points of damage. Actually, no. Stop. I'm gonna reroll that because I have my, what's it called?
-- **Jeff:** Thank you. That was attacker. Oh, I'm sorry. You're rerolling the damage specifically. 11. Point of damage.
-- **Jeff:** Okay. Okay. 37 or 35 halved is 17 and a half.
-- **Jeff:** I only need 10. It's fine. Coming up here to big boy. Gonna take my second attack.
-- **Jeff:** And my artic inspiration gives me a d are you a d 10 now or a d eight? And that goes to my attack roll or my damage? Attack roll. Right?
-- **Jeff:** Are you is my Varn: eight Inspiration a d eight still, or is it a d 10? Thank you. Extrecente här.
-- **Jeff:** Okay. That's 11 damage with the blades. And then because I'm within 30 feet of pollen, he's gonna infuse my not infuse. What does he do? Kind of. He can well, yeah, it does whatever he is. So it'll be like He gives me another thing. Right? Yeah. Think it's yeah.
-- **Jeff:** That's true. Another creature within the three feet. Yeah. One despate lightning. Onlist tead.
-- **Jeff:** One point of lightning damage. Heck yeah. The damage.
-- **Jeff:** And then decide, do I want two up and fighting, or do I want a command to all one to bite? Gonna command to bite as my bone infection. He moves. He's got that much better. He was here. He's gonna bite, big boy. No. Big boy.
-- **Jeff:** 17 to hit. Nine piercing. And five light.
-- **Jeff:** Guys. It's been fun knowing you, honestly.
-- **Jeff:** I'm still standing. Sure.
-- **Jeff:** Do that much damage again, but I can get at least one more hit.
+- **Vy:** I'll swing my blade of the drake by short sword.
+- **Vy:** 26 to hit. That's a bummer. Eight points of damage. Actually, no. Stop. I'm gonna reroll that because I have my, what's it called?
+- **Vy:** Thank you. That was attacker. Oh, I'm sorry. You're rerolling the damage specifically. 11. Point of damage.
+- **Vy:** And my artic inspiration gives me a d are you a d 10 now or a d eight? And that goes to my attack roll or my damage? Attack roll. Right?
+- **Vy:** Are you is my Varn: eight Inspiration a d eight still, or is it a d 10? Thank you. Extrecente här.
+- **Vy:** Okay. That's 11 damage with the blades. And then because I'm within 30 feet of pollen, he's gonna infuse my not infuse. What does he do? Kind of. He can well, yeah, it does whatever he is. So it'll be like He gives me another thing. Right? Yeah. Think it's yeah.
+- **Vy:** That's true. Another creature within the three feet. Yeah. One despate lightning. Onlist tead.
+- **Vy:** One point of lightning damage. Heck yeah. The damage.
+- **Vy:** Do that much damage again, but I can get at least one more hit.
 - **GM:** 18, you said? Alright. That is a success. Getting a little frustrated with that. And we'll turn his attention back to Vy. Top of the round, Jeff. It's your turn. You're still surrounded by some boil.
-- **Jeff:** Well, okay. You well, you see, I will do. Something with that information. Does me being surrounded affect, like, spellcasting? I'm assuming.
-- **Jeff:** I'm assuming it's just the one where you get disadvantaged if you're trying to do. Like, trying to do ranged spell cast within someone being within melee.
-- **Jeff:** Mean, that would that would be true, though, if I wasn't a war caster and had combat casting.
-- **Jeff:** No. I don't. Which is nice. I was just wondering if there was gonna be any other thing.
-- **Jeff:** Yeah. The reason I did that is because I got the one where I can use a spell as an attack of opportunity. And then every time I did it, it was at disadvantage because, you know, we were then right next to each other. So I was like, there's gotta be a way. Like, so I'm gonna use a second level guiding bolt on a big boy.
-- **Jeff:** A natural one that is going to be do we have inspiration? Don't have a chat. I don't think so then. Well,
-- **Jeff:** I've natural one for a total of nine. So I hit a 100%. Right?
-- **Jeff:** I did zero damage, unfortunately, but I hit. I will do you know what? I'm good. I can't. I can't do what I was gonna do. I'm gonna do nothing as my bonus act. So I'm I'll sit here and die.
-- **Jeff:** Can I take oh, never mind? I'm sorry. No. I cannot do that because it spells lot still. I will do nothing. Gonna try and heal, but I think everything is either an action or a spell slot.
-- **Jeff:** What? What are you doing?
-- **Jeff:** Jesus Christ. Why did you have that ready? You got it that fast in the time in this number Jesus Christ. Impressive.
-- **Jeff:** Know what have been cooler to have done, Jacob, is that you would've just you just needed to say that you had planned out a underwater portion of this campaign four weeks ago, and you just knew Zane so well that four weeks ago that you prepped this token because you knew he would be a psychopath and do that.
-- **Jeff:** Yes. For now? Question mark? There we go. Does not.
+- **Vy:** Well, okay. You well, you see, I will do. Something with that information. Does me being surrounded affect, like, spellcasting? I'm assuming.
+- **Vy:** I'm assuming it's just the one where you get disadvantaged if you're trying to do. Like, trying to do ranged spell cast within someone being within melee.
+- **Vy:** Yeah. The reason I did that is because I got the one where I can use a spell as an attack of opportunity. And then every time I did it, it was at disadvantage because, you know, we were then right next to each other. So I was like, there's gotta be a way. Like, so I'm gonna use a second level guiding bolt on a big boy.
+- **Vy:** A natural one that is going to be do we have inspiration? Don't have a chat. I don't think so then. Well,
+- **Vy:** I've natural one for a total of nine. So I hit a 100%. Right?
+- **Vy:** I did zero damage, unfortunately, but I hit. I will do you know what? I'm good. I can't. I can't do what I was gonna do. I'm gonna do nothing as my bonus act. So I'm I'll sit here and die.
+- **Vy:** Can I take oh, never mind? I'm sorry. No. I cannot do that because it spells lot still. I will do nothing. Gonna try and heal, but I think everything is either an action or a spell slot.
+- **Vy:** Know what have been cooler to have done, Jacob, is that you would've just you just needed to say that you had planned out a underwater portion of this campaign four weeks ago, and you just knew Zane so well that four weeks ago that you prepped this token because you knew he would be a psychopath and do that.
+- **Vy:** Yes. For now? Question mark? There we go. Does not.
 - **GM:** That's a 22. I don't believe that hits. Okay. That's it for him. Alfalfa and Charlie are down. Vy, it is your turn. There's suddenly a gigantic whale above you.
-- **Jeff:** I don't like that. I'm gonna hit the thing that just did a lot of damage to me. So. 에프팀 새해.
-- **Jeff:** 12 piercing damage. Swinging again.
-- **Jeff:** Average attack or reroll. Okay. Nice. Always important. Always important. Five lightning because I wanna infuse it. And then I'm commanding Talend to bite.
-- **Jeff:** All hit the whale? Oh, no. That's his AC.
-- **Jeff:** He's dead already. Damn.
-- **Jeff:** That would have been so fun. I don't understand how that would have worked.
-- **Jeff:** I saw on the list of does not incur disadvantage that Javelin was on there. So can I use my Javelin as a melee? Just poke.
-- **Jeff:** Okay. Great. It's interesting. So six plus four is 10, but I swear to God, I have it to like, a SMITE now. Let me find that.
-- **Jeff:** Gonna give you an additional d h Let's make it radiant. So 13 to old 10 piercing, three radiant.
-- **Jeff:** Yes. And then I am going to. I did not cast a spell, so I should theoretically be able to bonus action with healing work. And I thought I had mast. Do I have mastoid? Is that a spelling of this, or am I thinking Boulder.
-- **Jeff:** It is. I have mass healing word and mass cure wounds, technically, except once in action, which does not help me in this exact scenario. So let us everyone is kinda healed, but whatever. We'll just do it at third level for now. So I'm on a bonus action mass healing word. It is 60 feet. I'm inclined to say it's everyone who needs it. I'm not gonna even bring out a ruler. Everyone heals 15.
-- **Jeff:** Theoretically, stopped that. Theoretically, I heal something, but I'm also full, so it doesn't matter to me.
-- **Jeff:** Esta perfume.
-- **Jeff:** No. That's it.
-- **Jeff:** Chocolate. This isn't hitting the fuel on it.
-- **Jeff:** Really thought you were gonna pick a JAWS one, but this is good too. Nice. Well played. How did you do that? I want the oh, you just have such as tokens for them.
-- **Jeff:** Darn it. I did guiding bolt. I suck.
-- **Jeff:** Hey. Does it can you do vocal components underwater? How does that work?
-- **Jeff:** For the water.
-- **Jeff:** Thirty? Thirty? Three how? What? How? How do I get the railing to drop? I'm over here from,
-- **Jeff:** Was gonna say technically, yeah. I don't know if that counts, but I do have a lot of hit points.
-- **Jeff:** Should check. Do those become temporary hip points if I overheal? I don't think so, but that'd be.
-- **Jeff:** Yeah. You just mean, crap. You would just constantly heal and become the world's greatest tank.
-- **Jeff:** Like, so we Fuck 13.
-- **Jeff:** 17 does. This chocolate smells delicious. 10 piercing.
-- **Jeff:** Bonus action command Drake. Where'd my go? Seven. Nine piercing and.
-- **Jeff:** Wiggles his butt and reaches in like, you hurt my person.
+- **Vy:** I don't like that. I'm gonna hit the thing that just did a lot of damage to me. So. 에프팀 새해.
+- **Vy:** 12 piercing damage. Swinging again.
+- **Vy:** I saw on the list of does not incur disadvantage that Javelin was on there. So can I use my Javelin as a melee? Just poke.
+- **Vy:** Really thought you were gonna pick a JAWS one, but this is good too. Nice. Well played. How did you do that? I want the oh, you just have such as tokens for them.
 - **GM:** It rips and tears, and the dark red mist fills the immediate area. You watch as a big boy turns belly up and is no more. Very nicely done. Anything else for you, Vy?
-- **Jeff:** Boy. Boy, I have round up 45 bitcoins. There's so many. That's all I could do. Do you even need coins?
-- **Jeff:** I would like to just poke them again.
-- **Jeff:** It hits immediately and a lot and super hard.
-- **Jeff:** Heck yeah. I will let's. I'm fine. I'm gonna end it there. I don't even wanna bone sac the deal, then we'll figure it. I taunt him actually really quick. This I wanna taunt him. Like, I wanna do emotional damage.
-- **Jeff:** Yeah. So how I would like to accomplish this, emotional damage? Can I move here real fast? And I would like to take an attack of opportunity.
-- **Jeff:** 51015.
-- **Jeff:** Can do it twice, so I'd like a second attack of opportunity. I can't hear you? All with reaction.
-- **Jeff:** Can I fork funsies and it's not real? Can I bonus action dash because I'm a monk randomly now and just go back and forth again? All I got, though. I'm done.
-- **Jeff:** Really hard to control that mouth.
-- **Jeff:** Jesus Christ. This is awesome.
-- **Jeff:** Wait. I had to call you. Please do that again. I was super zoomed in as well. Oh, like, way up there? Okay. Okay. Okay.
-- **Jeff:** Down a fair distance. Okay.
-- **Jeff:** I'm trying to double check that. О, а й тiль мiть!
-- **Jeff:** Let's get on there, and come on, everybody. Every yes.
-- **Jeff:** Wait. I had meant to ask this during our previous session. Do the bends exist in D and D? Like, do we all fucking just take, like, liver damage from going down so fast?
-- **Jeff:** What is your I would say fours.
-- **Jeff:** Theoretically, the benz is just all of the nitrogen in your blood expanding your blood vessels.
-- **Jeff:** Shark Baron, what is your what is your swim speed? I was really I'm really interest 60? I mean, it's more than my 15. It's my 17 and a half. We're flying now. Slimbers on your back.
-- **Jeff:** Oh, Glimmer's on Glimmer is on Bulldozer's back who's on your back.
-- **Jeff:** Color change.
+- **Vy:** I would like to just poke them again.
+- **Vy:** Heck yeah. I will let's. I'm fine. I'm gonna end it there. I don't even wanna bone sac the deal, then we'll figure it. I taunt him actually really quick. This I wanna taunt him. Like, I wanna do emotional damage.
+- **Vy:** Yeah. So how I would like to accomplish this, emotional damage? Can I move here real fast? And I would like to take an attack of opportunity.
+- **Vy:** Can I fork funsies and it's not real? Can I bonus action dash because I'm a monk randomly now and just go back and forth again? All I got, though. I'm done.
+- **Vy:** Wait. I had meant to ask this during our previous session. Do the bends exist in D and D? Like, do we all fucking just take, like, liver damage from going down so fast?
 - **GM:** It's one you already knew. Glimmers, frills, or orange. Hey, Vy, really quick, can you click on your character sheet, it should have movement. Can you click on that real quick for me?
-- **Jeff:** Oh, I do have swimming?
-- **Jeff:** I also have a climbing speed.
-- **Jeff:** Maybe this one doesn't. Why? Why? In my brain, Vy has never been to a large body of water for an extended period of time. So I was like, of course, she doesn't know how to swim.
-- **Jeff:** Like, Theren had.
-- **Jeff:** Can you become a dolphin?
-- **Jeff:** More polymorphs for funsies. Cycle through all of the aquatic animals you know. Do I have any healing potions?
-- **Jeff:** I'm gonna pop a healing potion real quick while we're traveling.
-- **Jeff:** I heal my full amount because it's my action. I go from 45 to a 136 with a swig.
-- **Jeff:** How many potions did you take? How many potion what? What? What was the max? On a healing potion? I'm confused. Let me be clear here.
-- **Jeff:** Oh, I see. I see. I see. I can only.
-- **Jeff:** Did you take did you, like, roll all of your fucking, like, short run? Never mind. I'm so sorry. I understand now.
-- **Jeff:** Well, I understand. 34.
-- **Jeff:** I could, but I don't want to waste them. Don't know how long we're gonna be at. At the at the helm? Could be months or years, honestly.
-- **Jeff:** Gonna go back to the prison.
-- **Jeff:** Has loaded, but okay. Yeah. I was gonna say I don't know.
-- **Jeff:** It was a whale of a time, if you will.
-- **Jeff:** 10 had a vial. Fantastic. It was fantastic. These are the shark names. These are the animal names we should have been using. You let me go with alfalfa.
-- **Jeff:** It's been more than ten minutes now. Right? Yeah.
+- **Vy:** More polymorphs for funsies. Cycle through all of the aquatic animals you know. Do I have any healing potions?
+- **Vy:** I'm gonna pop a healing potion real quick while we're traveling.
+- **Vy:** I heal my full amount because it's my action. I go from 45 to a 136 with a swig.
+- **Vy:** How many potions did you take? How many potion what? What? What was the max? On a healing potion? I'm confused. Let me be clear here.
+- **Vy:** Did you take did you, like, roll all of your fucking, like, short run? Never mind. I'm so sorry. I understand now.
 - **GM:** Vy takes four points of psychic damage. I'm just kidding. You enter this area that seems, teeming with aquatic, fauna or flora. Not fauna. There's no fish to be seen. I would say you're it's probably been about it's getting close to that. You probably have about another minute or two of your spell. But this place is teeming with different corals and, whatever, I was about to say underwater mushrooms. But I think that's just coral as well. As you see a brazier sitting on a raised platform in the middle of the room, eight pillars surrounding it. Across the far wall, see three doors that are sealed. The braze in the middle is emitting a soft blue. Blue green glow.
-- **Jeff:** Question. Ignore that for life, you say? Aren't there an an The anemone. Anemones.
-- **Jeff:** And let me ask them where the door goes, where the doors go. Because they're not playing on their animals.
-- **Jeff:** Over there.
-- **Jeff:** Well, why is intelligence of negative one doesn't know that?
-- **Jeff:** I'm so sorry. I have oh, let me let me ask a different question. Is anyone else that's more human shaped than fish shaped been through recently based on water vibes?
-- **Jeff:** Has anybody else talked to you recently?
-- **Jeff:** That is so fascinating. What do you do every day?
-- **Jeff:** I admire that so much.
-- **Jeff:** My role model. I'm five.
-- **Jeff:** It is a pleasure, Chad. I hope you have the best day ever.
-- **Jeff:** Pierce. So, like, obviously, I was standing Jeff was standing next to Vy, and obvi like, I don't think sea anemones make animal sounds. So I just hear, like, Vy's side of that conversation. Well,
-- **Jeff:** She's intently staring at a wall, to my knowledge.
-- **Jeff:** The big thing in the bottom in the center here, it looks like a ball of yarn.
-- **Jeff:** The thing in the center, apparently. Is that.
+- **Vy:** Question. Ignore that for life, you say? Aren't there an an The anemone. Anemones.
+- **Vy:** I'm so sorry. I have oh, let me let me ask a different question. Is anyone else that's more human shaped than fish shaped been through recently based on water vibes?
 - **GM:** Yeah. The pillars themselves. Don't seem don't have any kind of markings on them. Some of them are well, actually, I'll say they seem in remarkably pristine condition given the rest of the, the rest of the temple area here. But other than that, there's no define there's no, like, markings or symbols or anything on them that you can see. Vy or Jeff, are you looking at this thing? K. Jeff, you see a right on the side of it, you see something scrawled in a language that you do not understand. It does look like words or a word.
-- **Jeff:** What color is glimmer?
-- **Jeff:** The orange is transmutation. What? Sorry. Tell is pink. You can talk to him. Can I? Yeah. No. Can I talk to Oh, he's monster?
-- **Jeff:** What you do is, pull out a whiteboard. Are we still in our water? Not water based Sharpie. Make sure it's pink. Draw a pink circle and hold it out to glimmer and just, like, tap it a few times and see what happens. No. Okay, Theren. Let's see. We have red for evocation, orange for transmutation, green for necrotic, blue for abjuration. What could pink be?
-- **Jeff:** Well, it could be transportation. Yes. That's blue.
-- **Jeff:** Yemek kolay kolay.
-- **Jeff:** I probably do, but I don't have.
-- **Jeff:** Is there anything on the door that I'm standing under?
-- **Jeff:** Am I the one saw the words?
-- **Jeff:** Oh. I was looking at glimmer. That's fair. Hold on. It's okay. Fine. Fine. And to be fair to be fair, I it's passive perception is a lot lower than yours. Maybe that's what you mean. Door keeps moving.
+- **Vy:** The orange is transmutation. What? Sorry. Tell is pink. You can talk to him. Can I? Yeah. No. Can I talk to Oh, he's monster?
 - **GM:** Beneath the map here, Vy, you see the door that stands before you.
-- **Jeff:** Okay. So those symbols look like it could be words, and I'm wearing my helm of comprehended languages. If I touch it, I should be able to read it.
-- **Jeff:** Those aren't words. Speaking of words, it looks like there's some writing on the side of this brazier here, at least a word, but I can't read it because Jeff is apparently illiterate.
-- **Jeff:** I'll come over and I read it. What It Eyes teleported your ass. Yeah. I.
-- **Jeff:** I love you. You're like, yeah. It looks like a language. It's literally a sword star monster. Bram, why? Fire is apparently awful. It stupid. I'm not touching it.
+- **Vy:** I love you. You're like, yeah. It looks like a language. It's literally a sword star monster. Bram, why? Fire is apparently awful. It stupid. I'm not touching it.
 - **GM:** Vy, you said you're looking at the words the word? To you, it's clear as day as to what this is with your helm of comprehend languages. This is oh, that's fair. It looks like gibberish to you.
-- **Jeff:** Okay. What so I didn't pay attention to what Theren can speak because we were talking about how dumb Vy is. So Vy can speak common, draconic, dwarvish, elvish, and under common.
-- **Jeff:** Alright. I'm gonna touch it so I can read it.
-- **Jeff:** It says infuse.
-- **Jeff:** It's a burning abrasion. Right? Someone talked us in one of their sentient swords so we can hear if it burns. Jeff, what is wrong with you today?
-- **Jeff:** Would like to I'm impressed, but mind you, but, like, holy shit. I would like to walk the brazier to see if there's more words.
-- **Jeff:** Infused.
-- **Jeff:** Just to just to confirm, because I don't want it to accidentally be wrong, two of the doors are the same. Wanna make sure you basted the right doors.
-- **Jeff:** What's Swordstar Square.
-- **Jeff:** That is three different doors. That makes more sense. Okay. Cool.
-- **Jeff:** Butterfly? It'd sure be looking like one. So only Door 1 And 2 have the little monster guy.
-- **Jeff:** Butterflies call looks sore.
-- **Jeff:** I wanna look at specifically, if I can, this column just because the blue looks interesting. Is it, like, growing up from the ground kind of around it, or is it, like, off the pillar or, like, growing on.
-- **Jeff:** And then since I'm over here, I also wanted to know, can I just look down this hallway? Does it end at the end, or is it kinda keep going?
-- **Jeff:** Remember as we were coming through, there were two options? Oh, to be fair, no. I was on I kinda was just on Erin, so I was just going along for the ride. But thank you for that. Okay. That makes sense. Oh, so there's eight pillars and only eight symbols. Okay. So hypothetically, each pillar might correspond to a. Symbol. And if we press.
-- **Jeff:** Correct. So if we figure it out, theoretically, if we do something to a pillar in the order that the door asks for, maybe it'll open.
-- **Jeff:** No. I didn't real I thought these were huge. Like, to the point that this is a comical.
-- **Jeff:** Didn't see any inscriptions. So the. Brazier said in views, you can I oh, interesting? So that's I'm gonna just beat Micah for a second. One of these is a sword, and I own a sword. So can I, like. Take my sword out, and I just wanna, like, tap on just start with this one. I own a sword actually. Start there because I might not.
-- **Jeff:** This door looks.
-- **Jeff:** Can I touch the blue flames?
-- **Jeff:** Ready to revive me? You're not needed. Do I have to say?
-- **Jeff:** Zaś śnił.
-- **Jeff:** I've already gotten that. Okay. I would like to go touch the door that has a shield symbol. I'm not gonna lie. My first thought was that man mask. Ah, nosso.
-- **Jeff:** Can I can I, theoretically, since I'm still holding a sword, poke the fire with the sword?
-- **Jeff:** That's doing that next if that helps with what you're rather looking at. We'll be doing that next if you need to look both of it helps.
-- **Jeff:** The brazier? Oh, yeah. Yeah. Yeah. Good.
-- **Jeff:** How many schools of magic did you just write down? Eight? Mhmm. No. But I was just wondering.
-- **Jeff:** Put my hand in at the same time as this to see if both will appear?
-- **Jeff:** And can you put a paw over the into the flame? It won't hurt.
-- **Jeff:** Do you two other friends? Yeah. You all touched the fire.
-- **Jeff:** Medical Center.
-- **Jeff:** Dang. Who got the sword? Shot it with flames.
-- **Jeff:** My ten minutes is up. Right? Are these fish actually here? Are these fish actually here, or is it just the map?
-- **Jeff:** Bummer.
-- **Jeff:** So it's blue or the sword lit up hypothetically because it was the first one on the far left door. I'm assuming. So it's an order thing. Now I'm gonna say something, and I'm I'm gonna hope it's us doing it wrong. When Darren puts his hand in and butterfly, the right door is the first one. Did that light up blue because it started its sequence or no? Okay. It does.
-- **Jeff:** I see. So I had to pee in him. I so he put something in the fire, and it kind of now is now it lit up. Okay.
-- **Jeff:** So it could be schools of magic.
-- **Jeff:** I I wanna involve myself. So we did. I don't know actually what your first spell was, but then you did, astatidigitation, which is something. I wanna see what necrotic is. Can I do told well, no? Because it's a creature. Darn.
-- **Jeff:** Because my only other option was spare the dying, which is also a creature. I would like to cast toll of the dead on this object, please.
-- **Jeff:** Oh, yeah. I have a roof. Now it's where I'm using it. And also Rectangle. It's booked. I would okay, Miranda. You're the one who wrote down all the schools of math. Do any of them sound like a book?
-- **Jeff:** Divination. Divination sounds like book. Well, do you want the Beat School some magic, and you can pick? No. I'm I'm trusting you. What do you think is book? I don't know if I have divination. I feel like divination is the most book one. Heck yeah. Okay. That's fair. Mean, this do I actually do I you allowed to look up.
-- **Jeff:** Oh, I was gonna ritual cast commune for a divination spell, but I'm feeling that's ten minutes wasted when we could just.
-- **Jeff:** Randall. Bye. What do you think sort is? Technically, you're getting down to. One I said it can't be three now. I don't know what sword is. Okay. So we've done divination. We did Necrotic. Necrotic.
-- **Jeff:** Oh, it was the first one we did. I missed it. You got me there.
-- **Jeff:** No. I'm sorry. I thought you were I'm sorry.
-- **Jeff:** Kinda wanna figure out what's We do. Limination, when true strike was cast, what color did glimmer turn?
-- **Jeff:** Divination is gray. Cast sacred flame, the candor, into the flame.
-- **Jeff:** Also creature based on its theoretically unique location.
-- **Jeff:** K. Well, now let's work on the I'm gonna go push that door open. No fun. Well, listen. I want it to stay unlocked, so I'm gonna push it open. Oh, okay. Okay. You can keep working.
-- **Jeff:** Would like to go up to the files.
-- **Jeff:** Hey, guys. Do you want these vials?
-- **Jeff:** Le.
-- **Jeff:** Do they heal you still, or do they harm you? When a healing potion becomes exploding. It's just less potent. Right?
-- **Jeff:** It's golden offering.
-- **Jeff:** I have I only have two schools through can trips. I'd have to start casting spells.
-- **Jeff:** K. Okay. The one I bought I have that you don't is necromancy.
-- **Jeff:** I have acid splash, enthalmeturgy. Thank you very much. That's ass.
-- **Jeff:** Very, very evocation.
-- **Jeff:** Well, can I because I'm gonna charge you a transmutation? It's gonna be interesting. Can I just start ritually casting silence? Because I'm interested to know what it is.
-- **Jeff:** I'm curious what colors conjure conjugation and enchantment make glimmer.
-- **Jeff:** Following through with the.
-- **Jeff:** You didn't burn me.
-- **Jeff:** I did. What color did glimmer turn?
-- **Jeff:** I asked at what point during my ten minute casting did he I under can I know when like, at what point during my ten minute casting did he mock the flame incorrectly, apparently?
-- **Jeff:** I would like to kick that as, speak with animals.
-- **Jeff:** Hi there. My name is Vy. What if we don't fight?
-- **Jeff:** That's unfortunate. Oh, can I uncast that?
-- **Jeff:** Well, but stone, am I even gonna be able to attack you? It's not attacked me. How do I know it's hostile? I don't know. Would like to ready an action. I would like to ready swinging my blade if I am attacked.
-- **Jeff:** I don't command Talend to do anything.
+- **Vy:** It's a burning abrasion. Right? Someone talked us in one of their sentient swords so we can hear if it burns. Jeff, what is wrong with you today?
+- **Vy:** Would like to I'm impressed, but mind you, but, like, holy shit. I would like to walk the brazier to see if there's more words.
+- **Vy:** What's Swordstar Square.
+- **Vy:** Butterfly? It'd sure be looking like one. So only Door 1 And 2 have the little monster guy.
+- **Vy:** Didn't see any inscriptions. So the. Brazier said in views, you can I oh, interesting? So that's I'm gonna just beat Micah for a second. One of these is a sword, and I own a sword. So can I, like. Take my sword out, and I just wanna, like, tap on just start with this one. I own a sword actually. Start there because I might not.
+- **Vy:** I've already gotten that. Okay. I would like to go touch the door that has a shield symbol. I'm not gonna lie. My first thought was that man mask. Ah, nosso.
+- **Vy:** Can I can I, theoretically, since I'm still holding a sword, poke the fire with the sword?
+- **Vy:** Dang. Who got the sword? Shot it with flames.
+- **Vy:** My ten minutes is up. Right? Are these fish actually here? Are these fish actually here, or is it just the map?
+- **Vy:** So it's blue or the sword lit up hypothetically because it was the first one on the far left door. I'm assuming. So it's an order thing. Now I'm gonna say something, and I'm I'm gonna hope it's us doing it wrong. When Darren puts his hand in and butterfly, the right door is the first one. Did that light up blue because it started its sequence or no? Okay. It does.
+- **Vy:** I I wanna involve myself. So we did. I don't know actually what your first spell was, but then you did, astatidigitation, which is something. I wanna see what necrotic is. Can I do told well, no? Because it's a creature. Darn.
+- **Vy:** Because my only other option was spare the dying, which is also a creature. I would like to cast toll of the dead on this object, please.
+- **Vy:** Oh, I was gonna ritual cast commune for a divination spell, but I'm feeling that's ten minutes wasted when we could just.
+- **Vy:** Also creature based on its theoretically unique location.
+- **Vy:** Do they heal you still, or do they harm you? When a healing potion becomes exploding. It's just less potent. Right?
+- **Vy:** Well, can I because I'm gonna charge you a transmutation? It's gonna be interesting. Can I just start ritually casting silence? Because I'm interested to know what it is.
+- **Vy:** I asked at what point during my ten minute casting did he I under can I know when like, at what point during my ten minute casting did he mock the flame incorrectly, apparently?
+- **Vy:** I would like to kick that as, speak with animals.
+- **Vy:** Well, but stone, am I even gonna be able to attack you? It's not attacked me. How do I know it's hostile? I don't know. Would like to ready an action. I would like to ready swinging my blade if I am attacked.
 - **GM:** Okay. Alright. That is anything else for you, Vy? Alright. The beluga turns his attention towards you, Theren. You watch as its, star glows. I need you to give me a wisdom saving throw, please. It is not a charm effect.
-- **Jeff:** Can roll that low?
-- **Jeff:** So just understand how ritual casting works during combat.
-- **Jeff:** So, yeah, that's what I was gonna ask. So, technically, it's from my understanding, if you're casting.
-- **Jeff:** Yes. But can I like, as combat starts, is it like, you get to choose if you wanna just, like, break that? Or I guess that's where I'm.
-- **Jeff:** Okay. And I'm gonna cancel it given that I will apparently lose out on three seconds worth of this ritual. And I get an attack of opportunity. And as I've stated, I'm a war mage, so I get to use a spell as my attack of opportunity because I'm just gonna cast level one guiding bolts because fuck you, whale. I, either way, don't get disadvantage on.
-- **Jeff:** 24 to hit.
-- **Jeff:** Goddamn it. What school of magic do we do to activate this?
-- **Jeff:** This game sucks. Do I even own an enchantment spell?
-- **Jeff:** Probably not. I'm just saying I don't even think I have one to even try. Screw it. I'm silvery barbing him to death. Can I hit him with my spear?
-- **Jeff:** I'm gonna obviously have to move a step forwards. 16 to hit.
-- **Jeff:** Okay. I don't know. I'll be done.
+- **Vy:** Can roll that low?
+- **Vy:** So just understand how ritual casting works during combat.
+- **Vy:** Okay. And I'm gonna cancel it given that I will apparently lose out on three seconds worth of this ritual. And I get an attack of opportunity. And as I've stated, I'm a war mage, so I get to use a spell as my attack of opportunity because I'm just gonna cast level one guiding bolts because fuck you, whale. I, either way, don't get disadvantage on.
+- **Vy:** This game sucks. Do I even own an enchantment spell?
+- **Vy:** Probably not. I'm just saying I don't even think I have one to even try. Screw it. I'm silvery barbing him to death. Can I hit him with my spear?
 - **GM:** Okay. Vy, it is your turn.
-- **Jeff:** What's the opposite of enchantment? I mean, based on maybe the order that matters, I think necrotic and or whatever the sort, which is the vocation, might be our best bet. Underwater, what does that do to spills? Nothing. Oh, okay. I don't know if I ever paid attention because that part Oh, I have an acid splash do something. Well, acid splash is an evocation Yeah. Though, but, it does a five foot radius sphere of acid damage. Outside the person you hit,
-- **Jeff:** That would hit you. Technically, yes. But, I mean, Fuck it. I'll do an acid splash attack on it.
-- **Jeff:** It's a dex save.
-- **Jeff:** So, okay, you create an acidic bubble at a point within range where it explodes in a five foot radius sphere. Each creature in that sphere must succeed on a dexterity saving throw or take three d six acid damage. So your boys can make a dexterity saving here as.
-- **Jeff:** Six. Good job. You failed.
-- **Jeff:** 13. That's a good turn.
-- **Jeff:** I am not gonna tell Pawan to do anything, and that's my turn.
-- **Jeff:** I swap initiatives.
-- **Jeff:** I'll hold my action. I don't know what for, but, boy, howdy. There's a trigger in there somewhere.
-- **Jeff:** I was gonna do one of the first of the adore book highlights.
-- **Jeff:** Be what I held my action for to go quickly steal the pearl?
+- **Vy:** What's the opposite of enchantment? I mean, based on maybe the order that matters, I think necrotic and or whatever the sort, which is the vocation, might be our best bet. Underwater, what does that do to spills? Nothing. Oh, okay. I don't know if I ever paid attention because that part Oh, I have an acid splash do something. Well, acid splash is an evocation Yeah. Though, but, it does a five foot radius sphere of acid damage. Outside the person you hit,
+- **Vy:** So, okay, you create an acidic bubble at a point within range where it explodes in a five foot radius sphere. Each creature in that sphere must succeed on a dexterity saving throw or take three d six acid damage. So your boys can make a dexterity saving here as.
+- **Vy:** I am not gonna tell Pawan to do anything, and that's my turn.
+- **Vy:** I swap initiatives.
+- **Vy:** I'll hold my action. I don't know what for, but, boy, howdy. There's a trigger in there somewhere.
+- **Vy:** Be what I held my action for to go quickly steal the pearl?
 - **GM:** Maybe normal clams. Vy, it's your turn.
-- **Jeff:** What's the point, guys? What are we doing now? What are we what is our goal, friends? I don't know what to do. That's all I'm gonna do. I'm gonna ready in case I'm attacked to swing with my blade.
-- **Jeff:** I pet the clam. He's a he's a good boy.
-- **Jeff:** I don't know if Jeff understands what's going on either, but it's weird. Don't know if I don't have the evocation ready as a I'd have to do a. Gonna just hold my action again. Therein will figure it out. Therein will save us.
-- **Jeff:** Theren will save us. All praise Theren.
-- **Jeff:** Yeah. That one's fine with me.
-- **Jeff:** Are you strong enough too? At this point, yes.
-- **Jeff:** Instead of being a red one, it's the faint one that'll go away eventually.
-- **Jeff:** Are we No.
-- **Jeff:** It's fair. It's fair. I mean, you did technically offend a Griatus multiple times, though.
-- **Jeff:** Did get lucky a couple of times.
-- **Jeff:** So since there are eight pillars and eight schools of magic, we are gonna eventually need hypothetically, unless you have an a different illusion spell, I'm gonna still need to ritual cast that size. To learn to learn what school like, to learn what thing will light up so we can eventually do it in the sequence that we are we're learning.
-- **Jeff:** You could search.
-- **Jeff:** I mean, that's fair. Honestly, I've never paid attention.
-- **Jeff:** I enjoy. Speaking of that yawn I just did, it is technically past eight. I'm good to still go, but I'm just, you know, I didn't really know.
-- **Jeff:** Sure. Canceled.
-- **Jeff:** Can I so we're good with I'm just gonna start going back to ritually casting silence? Let's just let's just go there. Yes. So, I mean, theoretically, we know what star is. We know what book is. So illusion. Just lit up Star.
-- **Jeff:** It a red star a second ago?
-- **Jeff:** So, I mean, unless you have a what monster face is. A crawdad? That's all. Know what shield is too.
-- **Jeff:** I don't know if you write it down, but we have activated.
-- **Jeff:** Yeah. Let me know book two, we can get that one.
-- **Jeff:** Yes. It is divination? Yes. It's divination.
-- **Jeff:** So now I'm still gonna I'm in the middle of this ritual casting of silence, and it's either going to be the only ones we don't know right now are monster face and sun, actually. So.
-- **Jeff:** I'm just saying, like, we at this point, have a fifty. So we can try conjuration, or I guess I can just finish off this ritual cast so we can see which one happens. Theoretically now, though, we know how to fix it if it goes wrong and we can get back to this point. So are we all good with the ritual cast of silence going? Okey dokey. Well, that's, that's fair. I. Isn't this a one time you scroll, I thought?
-- **Jeff:** Oh, I see what you're saying. Sure. Sure. I'm down. Whatever. Fifty.
-- **Jeff:** Palm of Turkey. Sanitation.
-- **Jeff:** Well, it lit up when, Tawan put his hand in the brazier. So I assuming it's a symbol that can light up. Because that wasn't my only guess.
-- **Jeff:** Didn't even think that I didn't even put two and two together that conjuration that summons and tawins is summoned. That's kinda cool.
+- **Vy:** I don't know if Jeff understands what's going on either, but it's weird. Don't know if I don't have the evocation ready as a I'd have to do a. Gonna just hold my action again. Therein will figure it out. Therein will save us.
+- **Vy:** Can I so we're good with I'm just gonna start going back to ritually casting silence? Let's just let's just go there. Yes. So, I mean, theoretically, we know what star is. We know what book is. So illusion. Just lit up Star.
+- **Vy:** So, I mean, unless you have a what monster face is. A crawdad? That's all. Know what shield is too.
+- **Vy:** So now I'm still gonna I'm in the middle of this ritual casting of silence, and it's either going to be the only ones we don't know right now are monster face and sun, actually. So.
+- **Vy:** I'm just saying, like, we at this point, have a fifty. So we can try conjuration, or I guess I can just finish off this ritual cast so we can see which one happens. Theoretically now, though, we know how to fix it if it goes wrong and we can get back to this point. So are we all good with the ritual cast of silence going? Okey dokey. Well, that's, that's fair. I. Isn't this a one time you scroll, I thought?
 - **GM:** Vy as you head over.
-- **Jeff:** Talking sword, you say?
-- **Jeff:** Guys, there's a sword and I won it. All three of us could take curse. We can all be cursed together. Can I approach this? I don't wanna touch it. I wanna see if there's any words on it.
-- **Jeff:** I'm say I can forget real fast. I just go back, say she touched it, and then also give it a curse. Well, I don't well, I mean, I Yes. Because I want it, but I don't have anything to offer besides an astral crystal.
-- **Jeff:** And a hammer. And give it a broken like, a wilted swiftly. I'm not giving out of my wandrous power figurine, my little elephant.
-- **Jeff:** Ritual caster's feet.
-- **Jeff:** That's kinda cool.
+- **Vy:** Talking sword, you say?
+- **Vy:** Guys, there's a sword and I won it. All three of us could take curse. We can all be cursed together. Can I approach this? I don't wanna touch it. I wanna see if there's any words on it.
+- **Vy:** Ritual caster's feet.
 
 ## Session 2-5-26
-- **Jeff:** I think I bought.
-- **Jeff:** Is that great sword having, like, seven abilities seems really cool. But is it a trap?
-- **Jeff:** Nothing that you've noticed. Shit. I forgot. I'm down to 55 bitcoin.
-- **Jeff:** Thank you so much. Okay. But what's the equip like, what do we leave as tribute? Because I didn't take a health potion because I didn't have I didn't wanna leave tribute.
-- **Jeff:** Has decided I don't have a lot worth the rating.
-- **Jeff:** Mean, how much is an astral crystal worth? Astral crystal.
-- **Jeff:** I got it as an award for one of the show like, cooking ones, I think, where we were taken to a different plane.
+- **Vy:** Is that great sword having, like, seven abilities seems really cool. But is it a trap?
+- **Vy:** Thank you so much. Okay. But what's the equip like, what do we leave as tribute? Because I didn't take a health potion because I didn't have I didn't wanna leave tribute.
+- **Vy:** I got it as an award for one of the show like, cooking ones, I think, where we were taken to a different plane.
 - **GM:** Yeah. You were taken took you to the Astral Sea to get you to the cooking competition. And while there while in the Astral Sea, Vy, you were able to pull and break off a piece of an Astral Crystal.
-- **Jeff:** Like, I'd like to not drown. Probably one way to find out. Who can use a greatsword well? Yeah. I guess that is a good question. Who can use a greatsword?
-- **Jeff:** Is this, like, where you can't use the bonus things on it if you're not proficient?
-- **Jeff:** Yeah. I have used all three of my attunement spots. Same. Well, you can change your tools.
-- **Jeff:** Micah, would you like a talking short? I guess I could use it. Because even though it requires two hands, I have. Somatic component part of WarCaster, which lets me. Still do spells with two handed weapons.
-- **Jeff:** Was gonna say, however, I don't know if I wanna give up on Entunement. Make my AC go down. That's blasphemy.
-- **Jeff:** I just wanted to change the champion pendant, I guess.
-- **Jeff:** I legitimately have it attuned just because it gives a plus one to armor class. That's. Technically, it gives me access to the OneSpell. Mean, I would take it if no one else wants it.
-- **Jeff:** Will take it if no one else wants it. Okay. See. Alright. But I I would take it, but I'm attuned to my belt of hill giant strength. Mhmm. And I'm not coming down on strength. Blades of Drake Awakened used those a lot and Izzdyn Yeah. Who makes Jacob talk in a Russian accent.
-- **Jeff:** And that's hard to give up. That's where I'm at.
-- **Jeff:** We all proficient with martial weapons? I am. I am. Okay. Okay. I will. It up because I wanna see what happens.
-- **Jeff:** I would I would like to make an offering. At least start off by putting down my SwiftLily. Pretty sure it probably is, wilted at this point, but it's still getting put.
-- **Jeff:** That's all I got. But, you know, I said I can put something else down. I don't think it's worth it.
-- **Jeff:** Inspired healing motion. Lesser. Lesser.
-- **Jeff:** Okay. Just the great mother question.
-- **Jeff:** I can't wait to find out if the great mother talks to him.
-- **Jeff:** Great sort of great mothers.
-- **Jeff:** Wave mother's great sword.
-- **Jeff:** Everyone okay with just taking a nice short rest so I can walk?
-- **Jeff:** Haven't we waited on you to finish a spell before? You definitely waited on me. Yeah. I was gonna say.
-- **Jeff:** That's you're not wrong. No. We can keep going. It's fine.
-- **Jeff:** I need to use legitimately all of her head dye. It's fine. We're fine. Just open the next door and how we die.
-- **Jeff:** I'm gonna go take those.
-- **Jeff:** And you're gonna need those for when he hits you with the fucking curse that's coming. Yeah. Well, I believe that. But somehow I'm now blood cursed because I drank the potion.
-- **Jeff:** Something. Cool. Cool. Cool. Can't wait to be.
-- **Jeff:** Okay.
-- **Jeff:** Guess we can we can Let's work on this middle door as he does that. I don't know if we figured out all. I remember we had most of the symbols figured out, but I'm not positive we figured out.
+- **Vy:** Like, I'd like to not drown. Probably one way to find out. Who can use a greatsword well? Yeah. I guess that is a good question. Who can use a greatsword?
+- **Vy:** Micah, would you like a talking short? I guess I could use it. Because even though it requires two hands, I have. Somatic component part of WarCaster, which lets me. Still do spells with two handed weapons.
+- **Vy:** We all proficient with martial weapons? I am. I am. Okay. Okay. I will. It up because I wanna see what happens.
+- **Vy:** I would I would like to make an offering. At least start off by putting down my SwiftLily. Pretty sure it probably is, wilted at this point, but it's still getting put.
+- **Vy:** That's all I got. But, you know, I said I can put something else down. I don't think it's worth it.
+- **Vy:** Okay. Just the great mother question.
+- **Vy:** Wave mother's great sword.
+- **Vy:** Everyone okay with just taking a nice short rest so I can walk?
+- **Vy:** Haven't we waited on you to finish a spell before? You definitely waited on me. Yeah. I was gonna say.
+- **Vy:** And you're gonna need those for when he hits you with the fucking curse that's coming. Yeah. Well, I believe that. But somehow I'm now blood cursed because I drank the potion.
 - **GM:** Vy, I need you to give me a constitution saving throw, please.
-- **Jeff:** Is it if it's gets po.
-- **Jeff:** Now I get advantage.
-- **Jeff:** Good. Thank you for calling. Dat is niks.
-- **Jeff:** Now I get the high numbers. Nine.
-- **Jeff:** I lose another one? No. You gained you lost technically one total. So you.
-- **Jeff:** I lost 10. You lost 10 from taking the full thing instead of regaining all 10 back. You just Oh. Like, it was not, like, a perfect So I need to gain nine. You gain nine right now. Yeah. So.
-- **Jeff:** Yeah. It was just like a not up like, it was an amazing it wasn't a It was expired. Yes.
-- **Jeff:** The small black circle is just the separator.
-- **Jeff:** Son, we I don't know if he figured out. I'm being honest.
-- **Jeff:** Figured out a lot of them. I don't know if you figured out.
-- **Jeff:** Mean, based on what I remember, the only one we didn't have through hand trips was the star for illusion, which is why I had to do. So, theoretically, we just have to ask a butt ton of.
-- **Jeff:** I get the discount.
-- **Jeff:** Yes. Hell, no. Yeah. Yes. Which is on me. So I'm gonna cast was it told to dead?
-- **Jeff:** What is it? Abduration. I have a first level abduration spell, but I would not know how to cast it onto the fire.
-- **Jeff:** I have a spell slot for ab duration, but. I'm gonna lay out hands.
-- **Jeff:** Hey. Is illusion, monster?
-- **Jeff:** Oh, well, then maybe that's why I had to. Mean I'm gonna have to, ritual cast silence again? In a ritual cast silence because I don't really feel like losing a spell slot for this.
-- **Jeff:** Can we just add another fifty minutes onto that ten minutes and make sure?
-- **Jeff:** No. It's fine. Okay. So ten minutes later.
-- **Jeff:** A slowness popsicle stands. The door is open.
-- **Jeff:** Does it look about the width of a great sword that's also blue called wave?
-- **Jeff:** Well, I would say I could take it out and slide it in, but, I am not attuned to it, so I don't know if it'll work. So it might hurt. I know. I can't. Can I can I take out the wave mother's greatsword and try and slot it into the hole?
-- **Jeff:** What? natural 20 for 20 5.
-- **Jeff:** Twist it. Since I've I don't know where I got that idea from.
-- **Jeff:** I walk up to, like, this table to see what's on it.
-- **Jeff:** Touching anything. I'm like, you keep it gone. I, honest with god, kinda forgot that we were here for a piece of God's pain, and I was like, dang. That's a really cool thing. I wonder what that is.
-- **Jeff:** Was like, hey. That's cool. I wonder why you just described that so in detail.
-- **Jeff:** Apparently sprinted for it.
-- **Jeff:** Oh, yes. Sway. The eye is guarding the door.
-- **Jeff:** You want glimmer to come up next to you?
-- **Jeff:** Glimmer, can you lick that? You. You know, I don't think he has to lick it. I think he just has to be near it. Wanna be funnier. Summer, go over there and see what colors you would prompt. See what you become.
-- **Jeff:** Write down what color of liver churn for conduration or illusion in the other room.
-- **Jeff:** For illusion. That was illusion.
-- **Jeff:** Red was evocation.
-- **Jeff:** Need part of this file.
-- **Jeff:** Might be an allergy technically.
-- **Jeff:** Iballowly.
-- **Jeff:** I wanna compare the color of God's Bane slash the conch shell to the color of my sword slash its conch shell, if I remember correctly, that the hilt is a conch shell.
-- **Jeff:** You lose those gauntlets of vogra power.
-- **Jeff:** How did it blast me 15 feet? It was your Oh, I was like, excuse me.
-- **Jeff:** Hello. She's screaming from the door. Glimmer. Why don't you come back here?
-- **Jeff:** I make sure I'm, like, touching the health of the sword that I apparently have and say hello.
+- **Vy:** Now I get advantage.
+- **Vy:** What is it? Abduration. I have a first level abduration spell, but I would not know how to cast it onto the fire.
+- **Vy:** I have a spell slot for ab duration, but. I'm gonna lay out hands.
+- **Vy:** Hey. Is illusion, monster?
+- **Vy:** Oh, well, then maybe that's why I had to. Mean I'm gonna have to, ritual cast silence again? In a ritual cast silence because I don't really feel like losing a spell slot for this.
+- **Vy:** Does it look about the width of a great sword that's also blue called wave?
+- **Vy:** What? natural 20 for 20 5.
+- **Vy:** Twist it. Since I've I don't know where I got that idea from.
+- **Vy:** I walk up to, like, this table to see what's on it.
+- **Vy:** I wanna compare the color of God's Bane slash the conch shell to the color of my sword slash its conch shell, if I remember correctly, that the hilt is a conch shell.
+- **Vy:** I make sure I'm, like, touching the health of the sword that I apparently have and say hello.
 - **GM:** Okay. And, Vy, you would hear this as well. Jeff, you have no idea what these individuals are saying. You have no idea what Theren just said. A bit droll, but I suppose it should do after these very many years. Greetings to you as well.
-- **Jeff:** What do you have disadvantage of creams?
-- **Jeff:** I hope so as well. This is the best weapon I've seen and owned before.
-- **Jeff:** I'm sorry. There's four of us chilling back here.
+- **Vy:** What do you have disadvantage of creams?
+- **Vy:** I hope so as well. This is the best weapon I've seen and owned before.
 - **GM:** Hello, Vy. I am neighbor, admiral of the invincible fleet, ambassador to the genie races, commander of the enlightened Jan, and adviser to the grand caliph.
-- **Jeff:** Your title at one point Dragon Slayer two, was that.
-- **Jeff:** Prince. I'm not a print well, I was a prince, excommunicated prince.
 - **GM:** Nobility walks amongst us. And in the very far back, Vy, what titles do you bear?
-- **Jeff:** Lover. Wow. I am the lover of Roxy and friend to all who want to be friend.
-- **Jeff:** What about the other two wishes?
-- **Jeff:** Another wish you say.
-- **Jeff:** Madison and Kristen come back, and it's not been changed for two years.
-- **Jeff:** The demon's name Oddlwin?
-- **Jeff:** Fun of you for running away then runs away himself.
-- **Jeff:** His name somehow Captain Quackarton?
-- **Jeff:** Is why he never wanted to find the.
-- **Jeff:** Telling the secrets. He got caught.
-- **Jeff:** Is winter over yet? It hasn't even it's just, like, just begun. No. It's February. Grad school going?
-- **Jeff:** Just additional responsibilities for funsies.
-- **Jeff:** That's, sounds terrifying.
-- **Jeff:** You understand what you're.
-- **Jeff:** Didn't realize you didn't have to have that, like, ready going in.
-- **Jeff:** Will you give us any advice or assistance with taking this demon down? Is this just something that we will work towards helping you?
-- **Jeff:** Destroy our worlds,
-- **Jeff:** I was just thinking the same thing.
-- **Jeff:** Does anyone have a desire or need for the champions pendant? The only thing that I could see you needing is that it gives you plus one AC, and you can also set your AC to 18 once per. It requires attunement. Take that at risk.
-- **Jeff:** Can't take short rest, but I didn't roll the eyes.
-- **Jeff:** Just close the.
-- **Jeff:** More. You already used those. Yeah. Did we short rest? I don't know. Don't know when you short rested, but you did. I did. Maybe it was when you accidentally took those short rest things during the potion.
-- **Jeff:** Yes. So it gives you plus one armor class, and your armor class becomes 18. I don't know if it technically becomes.
-- **Jeff:** So, theoretically, as long as you don't reaction to the ages of wardings, whatever, you can just forever have 18 BC.
-- **Jeff:** Bad. I didn't realize you would have wanted to use that. I would have given it too earlier, but Yeah. Probably could have pieced it together that your AC was lower than 18, but, like, everyone else is pretty high.
-- **Jeff:** Now my goal of 25 AC is now one step further.
-- **Jeff:** Meat. I have any, like,
-- **Jeff:** Any chance you'll allow me to cast sacred flame towards the darkness?
-- **Jeff:** Okay. That's fair.
-- **Jeff:** The sea anemone starts to transform into the big bad.
-- **Jeff:** That'd be nice. Like swiper, no swiping.
-- **Jeff:** You know how funny that would be if Oddlwin was, like, swiper. If we ever saw him, we could just say his name three times.
-- **Jeff:** They treat themselves like rumble stillskins, but they don't tell anyone their names so they can become invincible.
-- **Jeff:** This campaign just got a lot harder.
-- **Jeff:** I will swim right up to the edge and kinda, like, peek in kind of thing just to, like, see if it help, like, I clears anything or if I can, like, see anything.
-- **Jeff:** Thinking of a tuning to a blade. Does the Wavemother's blade speak to me?
-- **Jeff:** Sorry. I was just clicking around random things. I'll start swerving towards the opening.
-- **Jeff:** I see.
-- **Jeff:** I see a path. I see a map, and I see the three of us. He sees the whole thing. And I see a dragon.
-- **Jeff:** Gonna quit looking at it to not ruin any surprises.
-- **Jeff:** No. It's reloading. I can refresh. That's in. Now it's all black. Nope. It's there. I can see it all still.
-- **Jeff:** Oh, wait. Maybe I need to be signed in. I didn't realize it signed me out.
-- **Jeff:** I was not signed in. I was using a guest account, and now that I'm signed in, I can't see anything.
-- **Jeff:** Can't see anything still. I've No.
-- **Jeff:** I can now see stuff.
-- **Jeff:** Right. Can you put down I'm gonna put down my.
-- **Jeff:** No worries. I just also had to cut my stuff down.
+- **Vy:** Can't take short rest, but I didn't roll the eyes.
+- **Vy:** More. You already used those. Yeah. Did we short rest? I don't know. Don't know when you short rested, but you did. I did. Maybe it was when you accidentally took those short rest things during the potion.
+- **Vy:** I see a path. I see a map, and I see the three of us. He sees the whole thing. And I see a dragon.
 - **GM:** And link to bulldozer. Alright. Vy, what's your initiative? 9. Alright. Jeff. 17. Theren. I gotta switch up my music real quick. Right. Starting at the top of the round. Neither of none of you. You hear almost like a chittering chomping sound. You see a rush of what seems to be water, in a very shark like form that comes into view. But it has used all of its movement to get to this point. So that is all that it can do is just look mean. Until another one also comes into view. Jeff, it is your turn.
-- **Jeff:** Okay. But do they look angry?
-- **Jeff:** Oh, that's really cool.
-- **Jeff:** I didn't realize that was gonna happen. I am going to five and fifteen twenty five here and hit with greatsword.
-- **Jeff:** I didn't. I was turning around and leaving. Give me a second. I mean, slashing, and then I gotta go find my feature because I guess I get to finally consistently use my smite type thing. Just don't remember. I think it's a D 8, but I wanna now have to verify. Right. Is each of your turns. That's kind of awesome.
-- **Jeff:** 13 slashing, three necrotic or radiant, I guess, would be. So 16 total.
-- **Jeff:** I will bonus action cast spiritual weapons. Might as well. And I will put down. It has been because I usually just use spells all the time. It's technically supposed to be gloves, but I don't have gloves. So, I mean, luck is good enough.
-- **Jeff:** It does get into 19.
-- **Jeff:** It's close then. Eight damage.
-- **Jeff:** We come out of the water when we pop through, or are we still.
-- **Jeff:** Is this happen to be a spell or magical effect.
-- **Jeff:** A shield? Yes.
-- **Jeff:** I have technically got it in this trade saving through. I don't know how that works.
-- **Jeff:** Technically, my if it was not the disadvantage, it would have been a.
-- **Jeff:** 11. I don't know if that makes a difference. Okay. Fair enough. 18. Constitution. Constitution same throw 18.
-- **Jeff:** Meets beats. So, yeah, cannot believe me giving away the champions pendant immediately harms me.
-- **Jeff:** I do have everything.
-- **Jeff:** Yeah.
-- **Jeff:** I still get the cartoon mint bonus, but not the. It's weird because I.
-- **Jeff:** Cannot do it. I'm gonna have to manually do it because the second I un have it equipped, it unattunes it immediately. Can I unequip it?
-- **Jeff:** Yeah. It's probably what I'm gonna have to do. So I'm gonna keep it equipped and attuned and then just give myself with a fundsies minus two AC.
-- **Jeff:** And, like, demolish, by the way. Actually, we can't see, Jeff.
-- **Jeff:** A Izzy apanhou, hein?
+- **Vy:** It's close then. Eight damage.
+- **Vy:** Is this happen to be a spell or magical effect.
 - **GM:** Right. Up next. Another fishy. He's gonna swim up, but that's about as much as he can do right now. End of his turn. Vy, it's your turn. Last but not least.
-- **Jeff:** Gonna go here, and I'm gonna check this fishy.
-- **Jeff:** Have a question. Technically, I'm in the middle of my action. Can I bonus action? Great. I would like to bonus action. Honor's mark. On the thing attacking Jeff.
-- **Jeff:** Can I change that for my bonus action to just that I can do that because I'm a ranger or whatever?
-- **Jeff:** Wanna use her bonus action because she thinks as a ranger, she can just do it. Am I wrong? I don't know. I might be wrong. No. It's without using hold on.
-- **Jeff:** It is a bonus action. Never mind. I will not undo that. I will leave that. Need some mark. Finish marks. Okay. Now I'm gonna finish this action with a second swing. 12 piercing and a t six for toluene reaction. So that is one.
-- **Jeff:** That's it. I cannot command to win. So that's all I got.
-- **Jeff:** I would like you because.
-- **Jeff:** Yeah. I could. I'm just I was checking divine strikes to make sure it's it's once per. So I would only get to use it once. I'm going to probably use a spell. So I'll just hit it with a guiding bolt because why.
-- **Jeff:** That's what I love to hear.
-- **Jeff:** Since I missed but still made the attack against it, does do I still get the advantage part of this, or does it have to hit? Oh, I'm here. Yes. Yes. Yes. Yes. Yes.
-- **Jeff:** Okay. I'm here. I might as well hit it with an attack before I try and run for my fucking life. So I'm going to cast. Okay. I'm gonna cast my sixth level spell slot harm. I need a constitutional moving throw.
-- **Jeff:** So it fails. Please tell me it's not immune to necrotic damage. It takes 53 points of damage.
-- **Jeff:** Was scared. I was scared. It's also.
-- **Jeff:** And that is technically also 53 points of damage to its max HP as well. Like, he can't his hit maximum is now reduced by that amount.
-- **Jeff:** Can't reduce his hit point maximum below, which I'm assuming didn't happen. Okay.
-- **Jeff:** So I think I can do this. I know I cast a spell, but I have a touch. This lets me do one time silvery bars and misty steps for free. So theoretically, I can misty step bonus action, not casting a spell slot so I can just do it and get the fuck out of here. Awesome. Misty Steps is how I think it's not super far, but Kind of far. 30 feet. Okay. Cool. Right here. And, basically,
-- **Jeff:** I'm gonna just also now use some movement to get here. Maybe here. I'm gonna a little bit. We're gonna get Okay. So, never mind. I was gonna say I can move my sword, but I have to do that as a bonus action, which and to do both, which is fine. I'd rather run for my life. Yes. I cannot move my I cannot move my spiritual weapon, which is it's all good. Okay. I'm done.
+- **Vy:** That's it. I cannot command to win. So that's all I got.
+- **Vy:** Yeah. I could. I'm just I was checking divine strikes to make sure it's it's once per. So I would only get to use it once. I'm going to probably use a spell. So I'll just hit it with a guiding bolt because why.
+- **Vy:** Since I missed but still made the attack against it, does do I still get the advantage part of this, or does it have to hit? Oh, I'm here. Yes. Yes. Yes. Yes. Yes.
+- **Vy:** Okay. I'm here. I might as well hit it with an attack before I try and run for my fucking life. So I'm going to cast. Okay. I'm gonna cast my sixth level spell slot harm. I need a constitutional moving throw.
+- **Vy:** So it fails. Please tell me it's not immune to necrotic damage. It takes 53 points of damage.
+- **Vy:** So I think I can do this. I know I cast a spell, but I have a touch. This lets me do one time silvery bars and misty steps for free. So theoretically, I can misty step bonus action, not casting a spell slot so I can just do it and get the fuck out of here. Awesome. Misty Steps is how I think it's not super far, but Kind of far. 30 feet. Okay. Cool. Right here. And, basically,
+- **Vy:** I'm gonna just also now use some movement to get here. Maybe here. I'm gonna a little bit. We're gonna get Okay. So, never mind. I was gonna say I can move my sword, but I have to do that as a bonus action, which and to do both, which is fine. I'd rather run for my life. Yes. I cannot move my I cannot move my spiritual weapon, which is it's all good. Okay. I'm done.
 - **GM:** Okay. Alrighty. Next is the demon's turn. It's gonna move. Five, ten, fifteen, twenty, 25 feet up, which only gets, Vy right now. Vy, I need you to make a constitution saving throw, please.
-- **Jeff:** It's a spell that affects you. No. Okay. Constitution.
-- **Jeff:** Imagine I'm poisoned. Yeah. I do. It makes fun. Of being a dwarf. I hate my life. 10. Now we get to see what happens.
-- **Jeff:** I like that. I'm poisoned. I can't swing my. Oh my god.
-- **Jeff:** Rather run for your He knows. He knows what he's doing. He was paying attention all along.
+- **Vy:** It's a spell that affects you. No. Okay. Constitution.
 - **GM:** Alright. Vy, you are no longer protected. Second attack or final attack from his claw. Second attack from the claw. It's a 21 to hit.
-- **Jeff:** You say 60?
-- **Jeff:** It was okay. Jeff almost got one shot.
-- **Jeff:** Apparently, he also needs a constitution saving throw because I see he's concentrating. I think he lost it. Okay.
-- **Jeff:** Okay. Mississippi. Mississippi. Mississippi. Why not go what happened?
-- **Jeff:** That was more than five Mississippis, just so you know. You got to 13.
-- **Jeff:** Wait. Why is it an option under water?
-- **Jeff:** I fucked up. No one told me that.
-- **Jeff:** It's terrifying and purple.
-- **Jeff:** Who cares if it's a. Not RC. What is the, yeah. Who cares if the CR is 40?
-- **Jeff:** Yeah. But Jin has his strength the entire time, and this is just funny to him.
+- **Vy:** Apparently, he also needs a constitution saving throw because I see he's concentrating. I think he lost it. Okay.
 - **GM:** I did too. Here, I'm gonna go ahead and mark your token with poisoned, and Vy is also poisoned. Way we remember. Alright. Anything else for you, Theren?
 - **GM:** Alright. Up next, buddy above Jeff. It's gonna circle around and charge at you to attack. That is a 15 to hit. Does that hit? Alright. That is all for him then. Vy, it is your turn. Got an angry sharky boy in front of you. You are poisoned. Things are looking grim.
-- **Jeff:** No. I'm just gonna swing.
-- **Jeff:** And four lightning.
-- **Jeff:** How is big boy big not big boy. That's now Theren, but big boy looking.
-- **Jeff:** I'm commanding Dawin to come to me to bite the shark.
-- **Jeff:** Why is it so hard to find my drink companion information?
-- **Jeff:** Plus three plus proficiency. Seven. Okay. A bite is a melee attack. Is it disadvantaged?
-- **Jeff:** Nine piercing.
-- **Jeff:** Oh, I wait. Oh, I'm sorry. I forgot a lightning damage from him.
-- **Jeff:** K. So I am going to. I am going to channel divinity, I guess, divine intervention. I am going to, unfortunately, take a terrible opportunity because I now know for a fact that I can't see Theren. Because I can't see Theren.
-- **Jeff:** That hits. This is called a disadvantage.
-- **Jeff:** I am going to take it. Yeah. That's alright.
-- **Jeff:** That's fine. Good luck, Theren. I need the healing. Last or a healing word. So Vy plus me gains 16, and then I'm going to gain an additional, I think, award. Do I just gain I think I get the spells level plus something. Two plus the spells level four, so I can get another six. Okay. And then I'm done. That's well, hold on. No. I use bonus action. No. I'm done. But can I move, or am I still grappled? You're grappled. That's fair.
-- **Jeff:** Gotcha. Okay. Well, I'm.
+- **Vy:** Plus three plus proficiency. Seven. Okay. A bite is a melee attack. Is it disadvantaged?
+- **Vy:** Oh, I wait. Oh, I'm sorry. I forgot a lightning damage from him.
+- **Vy:** That hits. This is called a disadvantage.
 - **GM:** Right. It is the demon's turn. Demon's gonna turn to you, Vy, and it's gonna send some water at you. I need you to give me a strength saving through a disadvantage.
-- **Jeff:** Quite disadvantaged. Because you're underwater. Because I'm wasted. Underwater.
-- **Jeff:** I, let's see we just do some water walking 11.
-- **Jeff:** You get it. I'll arrange a bunch on my shelf up there. You get everything. The couple?
-- **Jeff:** Jesus Christ. My god, Christ.
+- **Vy:** Quite disadvantaged. Because you're underwater. Because I'm wasted. Underwater.
 - **GM:** Yeah. Just to measure. While you're doing that, the demon is going to whip back around and use its last attack on you, Vy. Is a 26 to hit. That'll be 23 points of slashing damage. And that is the end of its turn. Now human, Theren. It's your turn.
-- **Jeff:** I don't know where Perrin's at. So.
-- **Jeff:** I do I hear any I'm hearing stuff probably. Bushes. Bushes. Bushes. Burgles. Do I, like, feel the water moving?
-- **Jeff:** I have something to do. Yeah.
-- **Jeff:** You're, like, an endless canter of water into the ocean. How long.
-- **Jeff:** Mean, technically, instantaneously, ocean level by, like, a microscopic amount. Okay. Yeah. But for it to be, like.
-- **Jeff:** Right? I have to redo the stupid fucking poison check.
 - **GM:** You actually do not. Uninfected this poison check, if you succeed on it, you're immune to it for twenty four hours. So since you succeeded, you're okay. Vy, it's your turn.
-- **Jeff:** Damn. So what's this up, guys? Cool. I still don't know where they're.
-- **Jeff:** I have nothing better than banging my blade, so I'm attacking Giant Boy with my blade. You got disadvantage? Yeah. Okay. Making sure. I remember.
-- **Jeff:** I was gonna ask that, but because I'm poised and I figured I have disadvantage. But if I wasn't, you said piercing is not a disadvantage?
-- **Jeff:** Average attacker. So eight damage, eight piercing damage. I'm gonna go ahead and have infused dry. Which is another one lightning, but also could, like, hit.
-- **Jeff:** Oh, thank you. Yes. It's another decent. Another three. Also, because I hit with the blades of the drake, I'm gonna use one of my charges.
-- **Jeff:** That creature takes an additional five points of damage, that matches my. It has to do a constitution saving throw or suffer the effect. So.
-- **Jeff:** Don't know what it's trying to get, but.
-- **Jeff:** Like that. Keeps my spell safe DC. So.
-- **Jeff:** Cool. But it is a short sword, and I have mastery, so it's vex. I mean, I have advantage on my next attack. It's a straight roll down.
-- **Jeff:** That sucks. Well, that's my turn, and then I'm gonna command Tawin. To bite a shark next to him.
-- **Jeff:** Going to.
-- **Jeff:** Jacob's color.
-- **Jeff:** Well, I take my turn real fast.
+- **Vy:** I have nothing better than banging my blade, so I'm attacking Giant Boy with my blade. You got disadvantage? Yeah. Okay. Making sure. I remember.
+- **Vy:** I was gonna ask that, but because I'm poised and I figured I have disadvantage. But if I wasn't, you said piercing is not a disadvantage?
+- **Vy:** Average attacker. So eight damage, eight piercing damage. I'm gonna go ahead and have infused dry. Which is another one lightning, but also could, like, hit.
+- **Vy:** Oh, thank you. Yes. It's another decent. Another three. Also, because I hit with the blades of the drake, I'm gonna use one of my charges.
+- **Vy:** That creature takes an additional five points of damage, that matches my. It has to do a constitution saving throw or suffer the effect. So.
+- **Vy:** Like that. Keeps my spell safe DC. So.
+- **Vy:** Cool. But it is a short sword, and I have mastery, so it's vex. I mean, I have advantage on my next attack. It's a straight roll down.
+- **Vy:** That sucks. Well, that's my turn, and then I'm gonna command Tawin. To bite a shark next to him.
+- **Vy:** Well, I take my turn real fast.
 - **GM:** We can I mean, we could go up to your turn if you want to? The shark dude that Tahuen attacked is up, but if you want to, we can go up to your turn. It'll save where we're at. Alright. So shark that's next to Tawan is going to turn away from Tawan and move towards Vy. Vy, you've got a sharky boy who's attacking you. Apologize for the state of my camera. That's a 23 to hit. It is nine points of piercing damage, and you are currently grappled. Might just keep you here.
-- **Jeff:** What good does that do? He's gonna take you for a ride. But I'm next to the big bad. Where am I gonna go? He's gonna you he's gonna drag you. Actually, that isn't important. I was gonna say he's gonna drag you and make an attack about you.
-- **Jeff:** K. I so just before I do this, my entire life. He is a fiend. Right? Is that over?
-- **Jeff:** So I am going to take the second part of the spell evil and good and attempt to banish him back to his, home world, wherever he goes. Plane of origin.
-- **Jeff:** Does it's a charisma 16 saving throw.
-- **Jeff:** This one just sends you the magical action. You watch them and then Rizmo's zero.
-- **Jeff:** Yes.
-- **Jeff:** Charisma 16.
-- **Jeff:** I did at one point, but I also thought it's, a ten minute cast, if I remember correctly.
-- **Jeff:** Oh, that's what it was.
-- **Jeff:** Don't know why I had it prepared, but, you know, here we are. It might be one of those, like, always prepared kind of ones.
+- **Vy:** What good does that do? He's gonna take you for a ride. But I'm next to the big bad. Where am I gonna go? He's gonna you he's gonna drag you. Actually, that isn't important. I was gonna say he's gonna drag you and make an attack about you.
+- **Vy:** So I am going to take the second part of the spell evil and good and attempt to banish him back to his, home world, wherever he goes. Plane of origin.
+- **Vy:** Does it's a charisma 16 saving throw.
+- **Vy:** This one just sends you the magical action. You watch them and then Rizmo's zero.
 
 ## Session 2-18-26
-- **Jeff:** What's the highest it's rolled for us?
-- **Jeff:** 1022. Alright. 102. 25. Mean, most of the time, we don't really get above the freaking 10. Hey. We got a we got a we got one May 15 as well. We've had two nattys. We've had two nat twenties, an 18, and a 16 are our three highest rolls. The rest are legitimately, like, under, like, 10. I would say most of our rolls are. Can you check?
-- **Jeff:** I would say at least three.
+- **Vy:** What's the highest it's rolled for us?
 - **GM:** Okay. Shoot. Vy technically has two swords. We're up to five.
-- **Jeff:** I have three because I have two short swords and, Russian legs. Unthematic.
-- **Jeff:** Oh, and I have okay. Does a dagger count?
-- **Jeff:** By Put Away. You mean, like, in inventory and just not equipped?
-- **Jeff:** I'm only at three stores. You're good.
-- **Jeff:** Campaign again.
-- **Jeff:** Where's Was there and was there anything else over there that was really interesting that we should go check out?
-- **Jeff:** There anything over there that we should not go check out? Well, I would explore as adventure. I would love to go explore. As adventurous. Let me get my entourage with me. Mean, this is fun.
-- **Jeff:** But it's like Okay. Why don't you pretend to be with me, but I'm here. Wait. Is this another pool that goes somewhere else?
-- **Jeff:** Is this a flower, or is this blue thing? Is this a shell? A coral. Coral.
-- **Jeff:** Jeff found a duck in a wall. What does he do with that information?
-- **Jeff:** Damn. I kinda wanna un banish him. He we can be friends. He can't be that bad if it's he can't be that bad. Anyone who likes docs is a good man in my heart. I'm in the bottom left. These trunks.
-- **Jeff:** Would like to open them and see what's inside.
-- **Jeff:** Okay. Well, I'll open the unlocked one, and then I'll lock pick the other one.
-- **Jeff:** I'll try again.
+- **Vy:** I have three because I have two short swords and, Russian legs. Unthematic.
 - **GM:** Go ahead, Vy. Can you roll me, 2 D one hundreds, please, and tell me the individual results?
-- **Jeff:** First one's an 86. And the second one is a 38.
-- **Jeff:** Cool. I would like that.
-- **Jeff:** Guess you use wisdom on this one. Right?
-- **Jeff:** That's coming with me.
-- **Jeff:** In my earpiece to Theren and Jeff, I found some silver coins. I do not mention the amulet.
-- **Jeff:** I found cool carvings in the rocks. So, like, my days.
-- **Jeff:** Said 97 silver?
-- **Jeff:** Cigar box to my inventory. The whole box? Do each Yeah.
-- **Jeff:** Galiba atsın, n'oluyor? Now we should just head back to the gym. Him back his trident. Make a wish or two, possibly three, or betray him. I'm good as to try it.
-- **Jeff:** Well, I do not have identified. So.
-- **Jeff:** Just so I understand, like, our goal here. We are still trying just to get the peace of God's name and. Don't fully remember why we had to use the gin.
-- **Jeff:** And then and then, hypothetically, we would have. One more wish because we have to save a wish to free the genie, question mark, question.
-- **Jeff:** I yeah.
-- **Jeff:** Hi. I have a question. In this, can I wish to always be right?
-- **Jeff:** So Oh, man. Roll redo is legitimately only in the last round. I just that's weird.
-- **Jeff:** Yeah. Like, they only give Wish a singular use in combat.
-- **Jeff:** That's crazy. You can you want you get the twentieth level, which is already rare. You get this cool ass spell. There's a chance you can use it one time.
-- **Jeff:** On our on our journey back before we end up with birth, we should chat and decide what we're doing with our three wishes. Yeah.
-- **Jeff:** Think we should help, Jin with whatever he wanted. Ja, was wie nie.
-- **Jeff:** Would almost say we grant resistant us of something. Was gonna say the. The one where we get it permanently seems like to be the most. Yeah. That's the perfect. However, I wish I knew spells better, but good thing we have a in-depth spell nerd. Bard. Are there any cool ninth, eighth level spells that just would last. Forever, question mark. Yeah. I mean.
-- **Jeff:** Semi permanent, I guess. I mean,
-- **Jeff:** Form from ice or snow?
-- **Jeff:** Mighty Fortress.
-- **Jeff:** I'm seeing that too. So I'm kinda feeling that The questions. What about Mighty Fortress? Just make ourselves a big castle with a 100 servant. Just this interruption square out of your.
-- **Jeff:** Yeah. Okay.
-- **Jeff:** The poor people that we put in there.
-- **Jeff:** Well, it'd be a really good seven dish. God. That's crazy that you need to you can just Why is that stipulation? Who is doing that?
-- **Jeff:** Guess it's kind of cool in the sense of, like, yeah, you'd just be like, yeah, after every session when we have downtime, I'm gonna do this exact thing for a year. What about does Mordecaians magnificent mansion. I'm feeling that we just do the resist.
-- **Jeff:** Just blow the economy 25 thou.
-- **Jeff:** Do we need to go to the ethereal plane for any reason?
-- **Jeff:** We could also just have him send us to the BayWorld again.
-- **Jeff:** I'm all for it, but I'm having fun looking at spells I would never know existed otherwise. So if you have if you have bludgeoning resistance and then bludgeoning resistance from non magical attacks, does it add or multiply?
-- **Jeff:** What's it's what's looking at the d and d beyond checklist, it just says resistances can include bludgeoning resistance or bludgeoning from non magical attacks or bludgeoning from non magical attacks without the space.
-- **Jeff:** You probably wanted to lash ahead, I guess, though.
-- **Jeff:** Oh. Yeah. How many would we have?
-- **Jeff:** Would you even limit yourself? Just wish for all pieces of God's vein that exist.
-- **Jeff:** Okay. Well, how many more pieces do we need? One. One. And we do What we really need to.
-- **Jeff:** He took one of ours. I thought he has two, and there's one still out there.
-- **Jeff:** Yeah. We have health plus.
-- **Jeff:** I have no idea then. Never mind.
-- **Jeff:** Yeah. Stole one of ours. I we've seen Didn't he? God. God. How are we No. Yes. I need that.
-- **Jeff:** Ja, een e-commerce.
-- **Jeff:** Okay. Well, I'm going off the drop down in D and D Beyond. I don't know. I'm just reading one of them. Which one's that? It just says damage from spells. It sure does. You have to choose it. What is it? Subtype. You do have to choose a subtype? Não, você é esse dessa. I'm just letting you add a bunch. Never mind. I have.
-- **Jeff:** Damage from spells.
-- **Jeff:** No. So on your character okay. I guess whenever you're on your.
-- **Jeff:** There's just a Oh, you got it? I'm just saying a screenshot. There's just a fences portion of it. On your character sheet where you where it shows your defenses?
-- **Jeff:** Choose resistances, and these are just the ones populated by d and d b. But, yes, there is just straight up damage from traps, damage from spell.
-- **Jeff:** Yeah. So here's what's gonna happen though. You're gonna be like, yes. You are now resistant to all spells. For some reason, every single enemy you fight just has their spell damage doubled.
-- **Jeff:** What if we don't kill Oddlwin? We just wished away his existence.
-- **Jeff:** No. I think he no. I think he just always needs to have a rocking issue.
-- **Jeff:** I don't know who the, lady of pain is that is described in the spell, but all of the comments say that you should do it anyways and just get sent to the maze for funsies. So maybe we should do that. Just go to the maze, apparently. Spice up the campaign. Apparently, a five hundred year long torturous maze. Or we don't do that. That sounds awful, and I would probably die by then.
-- **Jeff:** I will just constantly go right.
-- **Jeff:** Welcome to this campaign. Same thing as last from this same thing as last time. We are not wasting it up.
-- **Jeff:** Before all of us quit the campaign.
-- **Jeff:** To start killing every color.
-- **Jeff:** The discussion is slowly deteriorating. And then by slowly, I mean, started off pretty much deteriorating.
-- **Jeff:** I am torn between the I'm torn between.
-- **Jeff:** One? I never knew this. Why? I watched them.
-- **Jeff:** Oh god. I did not.
-- **Jeff:** Was gonna say that would call that.
-- **Jeff:** I'm not gonna lie. It kinda does sound cool.
-- **Jeff:** I think we at least I think oh. Think we should do like the. Or pieces. Just because, like, I don't wanna have to fight Oddlwin before fighting Oddlwin a second time after we have God's faith.
-- **Jeff:** Oh. Oh. We replaced we wanna switch the blade the shard for a pile of sand that goes everywhere with him. Okay.
-- **Jeff:** But we need to reverse the order of that. We have to say we want to switch the shard with this rock that will stay in his shoe for.
-- **Jeff:** As a pilot.
-- **Jeff:** That would be so funny if it was in his pocket. We have to find a pile of shit, or can we just say?
-- **Jeff:** Does anybody need.
-- **Jeff:** Well, I'm sure bulldozer could use the bathroom.
-- **Jeff:** I don't know. Is it Drake's or a boule ship? Or can I do a nail care now?
-- **Jeff:** Don't worry. It's at disadvantage.
-- **Jeff:** A responsible.
-- **Jeff:** Yeah. But it's also gonna be, like, months from now whenever we see Oddlwin ever again, and we're gonna be like, what are you fucking talking about?
-- **Jeff:** We did send you a good day.
-- **Jeff:** Yeah.
-- **Jeff:** Oh, god.
-- **Jeff:** Fair share of damage to us emotionally.
-- **Jeff:** Yeah. I'm not positive they're gonna be able to keep up.
-- **Jeff:** Miranda and I are on one Discord, so it has zero chance of, like. Separating us. So a lot of a lot of the things it gets confused about because when we like talking back and forth, it just goes, she's crazy. I'm skipping some of that.
+- **Vy:** And then and then, hypothetically, we would have. One more wish because we have to save a wish to free the genie, question mark, question.
+- **Vy:** Hi. I have a question. In this, can I wish to always be right?
+- **Vy:** So Oh, man. Roll redo is legitimately only in the last round. I just that's weird.
+- **Vy:** That's crazy. You can you want you get the twentieth level, which is already rare. You get this cool ass spell. There's a chance you can use it one time.
+- **Vy:** Would almost say we grant resistant us of something. Was gonna say the. The one where we get it permanently seems like to be the most. Yeah. That's the perfect. However, I wish I knew spells better, but good thing we have a in-depth spell nerd. Bard. Are there any cool ninth, eighth level spells that just would last. Forever, question mark. Yeah. I mean.
+- **Vy:** I'm seeing that too. So I'm kinda feeling that The questions. What about Mighty Fortress? Just make ourselves a big castle with a 100 servant. Just this interruption square out of your.
+- **Vy:** I'm all for it, but I'm having fun looking at spells I would never know existed otherwise. So if you have if you have bludgeoning resistance and then bludgeoning resistance from non magical attacks, does it add or multiply?
+- **Vy:** What's it's what's looking at the d and d beyond checklist, it just says resistances can include bludgeoning resistance or bludgeoning from non magical attacks or bludgeoning from non magical attacks without the space.
+- **Vy:** Okay. Well, I'm going off the drop down in D and D Beyond. I don't know. I'm just reading one of them. Which one's that? It just says damage from spells. It sure does. You have to choose it. What is it? Subtype. You do have to choose a subtype? Não, você é esse dessa. I'm just letting you add a bunch. Never mind. I have.
+- **Vy:** Damage from spells.
+- **Vy:** Choose resistances, and these are just the ones populated by d and d b. But, yes, there is just straight up damage from traps, damage from spell.
+- **Vy:** Yeah. So here's what's gonna happen though. You're gonna be like, yes. You are now resistant to all spells. For some reason, every single enemy you fight just has their spell damage doubled.
+- **Vy:** I don't know who the, lady of pain is that is described in the spell, but all of the comments say that you should do it anyways and just get sent to the maze for funsies. So maybe we should do that. Just go to the maze, apparently. Spice up the campaign. Apparently, a five hundred year long torturous maze. Or we don't do that. That sounds awful, and I would probably die by then.
+- **Vy:** Don't worry. It's at disadvantage.
+- **Vy:** Fair share of damage to us emotionally.
 - **GM:** Yeah. It's like, this person is having conversation with themselves. I feel like it sometimes gets it. Like, sometimes it's like, Vy said this. And I'm like, wow. I'm surprised that it was able to figure that out considering Vy and Jeff are using the same mic.
-- **Jeff:** I also often talk in third person. Vaiwood laiku!
-- **Jeff:** Well, grammatically, it's incorrect. With the possession of having.
-- **Jeff:** Don't actually know who that is. Oh, is it? Okay.
-- **Jeff:** I have I have a question. So we obviously wanna screw her out of it. We're going with piece of shit because we want him to know that, like, we did that. And I'm all for that. Do I still have the wait. Shoot. It would, Zane would have it now. Does Farron still have the rock that I gave him that looks like a piece of God's pain? I'm 90% positive he just put it into his bag of holdings, so I'm gonna say yes. But I just I don't remember if he, like, threw it away, and I'm forgetting that. But know how funny it would be just to replace his shard of God's mane with a rock that looks like it, and he just maybe doesn't find out for a couple minutes?
-- **Jeff:** Okay. Real fast. Side tangent. So sorry. Side tangent to the side tangent? Yeah. Have you all seen the beef of Elmo and Rocco? Oh my god.
-- **Jeff:** Okay. I love that drama, and I introduced Micah to it this morning. And, honestly, Oddlwin having a beef with Bob.
-- **Jeff:** How's he gonna heat it, Zoe? Tell Elmo. Where's his mouth?
-- **Jeff:** Have you seen it with the with the Olympics recently?
-- **Jeff:** So there's one. We're almost talking to figure skater the figure skater, and almost like. Oh, I would need a partner. They were like, oh, we have somebody who wanted to be a partner, and they pull out Rocco. And he's like, who put you up to this? I don't know, but that's a rock. And they're like, but he has his skates ready. And I was like, Kate. And then he goes, actually, I don't wanna do partner skating anymore. I'm gonna move into singles.
-- **Jeff:** Would say this pile of shit. Otherwise, it could be a very tiny. A wish perspective.
-- **Jeff:** What shard do we even have? We have two Well, we have the hilt, which came from, those vaults of. King or someone or another, like, Art that they. Have the shard from Lady Moon. With the JFe world. I thought what we gave to Oddlwin.
-- **Jeff:** Not a bad plan. Since we know which one. Well, yeah. Just and just to confirm that not all like, they all weren't there at one point.
-- **Jeff:** I say yes. Yeah. Might as well. There's no harm. What was that? Might as well.
-- **Jeff:** You're actually wrong as long as you think you're right.
-- **Jeff:** Guess I am ready to start the session back up again, you know, in. Neighbors. Oh my god. We you. Say the wish.
-- **Jeff:** See now it's cracked. We're good. I fixed.
-- **Jeff:** No.
-- **Jeff:** I think I think I mean, at this point, I think it's the best we could do.
-- **Jeff:** Technically, no. He was an insanely strong adversary, but we sent him back to his realm, so he shouldn't cause any more problems here.
-- **Jeff:** I gotta prepare banishment, I guess, in my next one.
-- **Jeff:** E o que o Theren?
-- **Jeff:** I have a question. This is Vy in care. You can't kill anyone. And you can't resurrect any. Can somebody cease existing?
-- **Jeff:** No. They exist up to this point, and then it ceases. But it's not killing. Gone. What if you can you banish forever to, like, a prison plane?
-- **Jeff:** Heath is available. Yeah.
-- **Jeff:** In a torture maze.
-- **Jeff:** Right now. So Well, I think our leader, Theren, will start this one. Simplest one.
-- **Jeff:** Well, hold on here. If we're gonna play Can we write this down? If we're gonna do a foil of Aladdin, how do we know you have the power to grant any wish? Can you can you do.
-- **Jeff:** Oh, so, Naymor, hypothetically, if I was to wish for you to, like, release this shard from this stone, how would you go about doing that? Can you show me what that would look like? Hypothetically. Hypothetically.
-- **Jeff:** Yeah. My plus two can get there. Yeah. I mean, you could crit. Damn. 21. So close.
-- **Jeff:** Can't wait for a crits scribbler.
-- **Jeff:** Sorry, team leader.
-- **Jeff:** Вот ты сильней.
-- **Jeff:** Okay. I have one to get Six.
-- **Jeff:** Well, I think that's my highest role tonight.
-- **Jeff:** Yeah. Bulldozer. Oh. Oh. Can you take a shit?
-- **Jeff:** Blessed. I'm gonna pretend that I have a doggy bag, like a poop bag. And I'm not putting it in the I am, like, scooping underneath to grab it, but since there's water, I'm kinda just, like, containing it and moving it forward without, like, closing or sealing the bag.
-- **Jeff:** I mean, I thought this is the wish for you, our honored neighbor. How would you like us to word the wish to resurrect your temple, question mark? Was that the. Resurface.
-- **Jeff:** You say anything, but you can't even show us an example from for separation. Also, you came.
-- **Jeff:** Power to do anything minus these 15 rules.
-- **Jeff:** Magic.
-- **Jeff:** Correct me if I'm wrong. As a as a jin, you get to interpret the wish how you want and intend, and you can, like, have some leeway.
-- **Jeff:** So if we just wished for you to do something interesting, This fall like, can you just. Interpret that you will.
-- **Jeff:** I wish for you to spice it up.
-- **Jeff:** Hey. Well, I did not say a name. I knew the rule.
-- **Jeff:** That's not easy. If I if I wrote you a blank check and that is what you cash it for, my conscious is clear.
-- **Jeff:** Now is our blessing transferred to Chile, or do we just drown?
-- **Jeff:** So for the people who are poisoned hypothetically are not doing good, maybe have some, like, open wounds so much. Oh.
-- **Jeff:** Already this is what I get.
-- **Jeff:** Is it leaking out?
-- **Jeff:** Yeah. I guess so. Yeah. No. I guess I'm.
-- **Jeff:** We hear we hear tell.
-- **Jeff:** Okay. I mean, I guess we're all gonna start heading this way. Bye. For Oddlwin? Yeah. I'm ready. I don't know how I did that.
-- **Jeff:** I want to be here. Okay. Now you can open the door. Pair magical action.
-- **Jeff:** This is your legacy, technically. Right?
-- **Jeff:** And the bottom shelf back there just fell. I don't know, but it definitely felt.
-- **Jeff:** We took a hand in raising it, I guess.
-- **Jeff:** Congratulations. Please come on in. We have been giving. It be treasures?
-- **Jeff:** Nice.
-- **Jeff:** Is it another genie?
-- **Jeff:** But it's funnier if But does he know that? Honestly.
-- **Jeff:** Actually, that kind of adds up. Yeah.
-- **Jeff:** Was a thing. Yeah. There was a lot. You fought a couple devil.
-- **Jeff:** Probably gonna fight another one.
-- **Jeff:** 23.
+- **Vy:** I have I have a question. So we obviously wanna screw her out of it. We're going with piece of shit because we want him to know that, like, we did that. And I'm all for that. Do I still have the wait. Shoot. It would, Zane would have it now. Does Farron still have the rock that I gave him that looks like a piece of God's pain? I'm 90% positive he just put it into his bag of holdings, so I'm gonna say yes. But I just I don't remember if he, like, threw it away, and I'm forgetting that. But know how funny it would be just to replace his shard of God's mane with a rock that looks like it, and he just maybe doesn't find out for a couple minutes?
+- **Vy:** I say yes. Yeah. Might as well. There's no harm. What was that? Might as well.
+- **Vy:** I gotta prepare banishment, I guess, in my next one.
+- **Vy:** I have a question. This is Vy in care. You can't kill anyone. And you can't resurrect any. Can somebody cease existing?
+- **Vy:** I mean, I thought this is the wish for you, our honored neighbor. How would you like us to word the wish to resurrect your temple, question mark? Was that the. Resurface.
+- **Vy:** Magic.
+- **Vy:** I want to be here. Okay. Now you can open the door. Pair magical action.
 - **GM:** 23 Vy seven Theron Vy. Five. Okay. It's all down to this. Oh, his survival's not great. Roll in front of all of you, though. That's the wrong button. He has a last two to this role. Sixteen. Okay. So between Jeff's really high roll and, Nimbus breaking a 15, you are able to get back there. It takes you probably about a half an hour to do so. But now they kinda know the way. You don't. Fishy. I am gonna say that on your way back, you do not find any of the any of the Lakata. But you do find the main entryway that you came down from, you see sunlight peeking in through the hole that you guys bashed into the ground, and you see the rope lying in a pile at the bottom of the cliff there. And it clicks.
-- **Jeff:** Good way or a hot way?
-- **Jeff:** Okay.
-- **Jeff:** I would like to find out if it's cut or not.
-- **Jeff:** Have a question.
-- **Jeff:** Don't run away again. I have a question. How long does our water last? Water free. I'm confused how we got here in particular.
-- **Jeff:** No. I'm assuming we're in, like because we dropped down from the surface and then kinda went through, like, a couple tunnel system, but we did end up. No. That but that's, I guess, still just a question. Like, would we feel if our water breathing, like, stops? Or, like, how does that work?
-- **Jeff:** Gotcha. Okay. So we could technically go back down to these.
-- **Jeff:** Face destruction.
-- **Jeff:** I'm feeling better. I'm 57 out of a 136.
-- **Jeff:** Mean, can I just I'm gonna quickly because we have time, and I have the spell slot? I'm just gonna cast.
-- **Jeff:** Yeah. I got instantaneous spells. We're all good. Preserve life, I'm just gonna give 60 hit points out. So I don't know who needs what, but you can go up to half. Call out how much you need to get up to half, and then just making sure it's less than 60 total between the three of us.
-- **Jeff:** Like no one is really. I mean, 11 hit points. It's not, like, for her.
-- **Jeff:** I mean, realistically, I'm probably better off just casting, like, healing word.
-- **Jeff:** Gonna I'm gonna Couple more questions.
-- **Jeff:** Everyone can gain 13 hit point. I can gain 13 plus.
-- **Jeff:** Guess, does Quackerton need HP because he can gain some too?
-- **Jeff:** How high was the was it to the top again?
-- **Jeff:** Which row did we use? Mine.
-- **Jeff:** Yeah. I kept getting caught in these big old fire circles, which is awesome.
-- **Jeff:** Can we just, like, leave this area where you can see us and just meander back to the pools and find a different way out?
-- **Jeff:** Really positive how are you even gonna fight them, though, because it's 60 feet 50 feet up.
-- **Jeff:** I would like to question slash clarify something. I have in my I have a quip of ring of fire resistance. It says legacy requires attunement. Well, I oh, never mind. I'm not in never mind. It was like giving me nine.
-- **Jeff:** My nether ring of protection not require attunement even though it says it requires attunement? I mean, mine says it requires attunement. Mine says Mine does not say the item. I'm okay.
-- **Jeff:** Yeah. I'm assuming it still does. But.
+- **Vy:** I would like to find out if it's cut or not.
+- **Vy:** Have a question.
+- **Vy:** Don't run away again. I have a question. How long does our water last? Water free. I'm confused how we got here in particular.
+- **Vy:** Mean, can I just I'm gonna quickly because we have time, and I have the spell slot? I'm just gonna cast.
+- **Vy:** Yeah. I got instantaneous spells. We're all good. Preserve life, I'm just gonna give 60 hit points out. So I don't know who needs what, but you can go up to half. Call out how much you need to get up to half, and then just making sure it's less than 60 total between the three of us.
+- **Vy:** Like no one is really. I mean, 11 hit points. It's not, like, for her.
+- **Vy:** I mean, realistically, I'm probably better off just casting, like, healing word.
+- **Vy:** Gonna I'm gonna Couple more questions.
+- **Vy:** I would like to question slash clarify something. I have in my I have a quip of ring of fire resistance. It says legacy requires attunement. Well, I oh, never mind. I'm not in never mind. It was like giving me nine.
 - **GM:** I assume so too, but I'll look it up just in case. Yeah. That one doesn't have a newer version of it, so we still use oh, actually, is the newer version of it. Oh, no. Is yes. Phandelver and Below is the newer adventure that came out. So, yes, that one does. That one does require attunement to still keep it. But the ring of fire protection doesn't. And if you wanna change it out for a newer one, you can feel free to do that. So, yes, Vy, you have a ring of fire protection that you can use for the upcoming fight. And speaking of, you see the horned face of Maestroel appear once more. What will it be, adventurers?
-- **Jeff:** I mean, I'm I would say we're in a fight no matter what, so hope we're summoning that dragon. That true.
-- **Jeff:** Wir haben jetzt sehr zahlreich. I had a question and you walked away. So I feel like we should have another five minutes because I didn't get my question answered. And so we couldn't make a decision because I didn't have all the inform.
-- **Jeff:** No. No. No. The first time you said loot, you didn't specify. Because in my brain, loot is things I've collected where items are my possession. So that was my point of clarification. And I didn't get that beforehand, so I didn't have all the knowledge to make my judgment call. So could you give us, like, two more minutes? You also didn't say or die.
-- **Jeff:** Does that mean he's gonna kill us and wait, like, four days for us to, like, cool off? Or.
-- **Jeff:** It's on a on a weird note. Sometimes when we're playing this game, we get.
+- **Vy:** Wir haben jetzt sehr zahlreich. I had a question and you walked away. So I feel like we should have another five minutes because I didn't get my question answered. And so we couldn't make a decision because I didn't have all the inform.
 
 ## Session 3-5-26
-- **Jeff:** Oh, okay. It's like, why can't I do big boy marker? A crits for a blanket was for the day. Jesus Christ.
-- **Jeff:** Clicked it once, and it rolled twice. Who's that? Oh. Oh, Wackerton has a human form.
-- **Jeff:** But he stated it's a Duck token last session because you didn't have this token. So was like, who the heck is that?
-- **Jeff:** Am I saying your role your role showed up on my screen? My role? Yeah. That's how roles work. No. No. I mean, like, the physical dice showed up on my screen. Oh, really? I don't know why. I was very confused how I got two initiatives. Like, yeah. Your dice is showing up on my screen. They must have changed the whole UI. Yeah. Okay. So freaking much.
-- **Jeff:** Why did you where is that? There's what? The Zoom. Why is it so zoom? The dice are just bigger. It's not even me. D and D Beyond changed something. I wonder if this is a setting for everyone. Right.
-- **Jeff:** This can't wait. Can you roll a dice? Yeah. I can. Roll me a dice.
-- **Jeff:** So d and d Beyond is currently now since we're all in the Campaign. Campaign. Oh, it's just rolled out, everyone. Mhmm. Okay.
-- **Jeff:** No. We have the option. No. You as a DM do not have the option to not have dice rolled on your screen, question mark. Is that what's happening?
-- **Jeff:** 32. Look at the big dice. You just change it to pink boys? Yeah. Oh, they're fuzzy pink boys. Fuzzy pink boys. Oh, there's change dice button now. Alright. Where are the real again?
-- **Jeff:** Yeah. I don't Battle for Beyond dice pad today. Denver Chad. Having such a good time.
-- **Jeff:** Brother. That is Oh my god. I think I just scratched my web browser.
-- **Jeff:** I changed my dice to Amber Todd Amber Todd, and it, yeah, it has a real big. Like, effect.
-- **Jeff:** What was that? Handshaper on your Yes. They grab the dice? Ew. 14. Oh, I don't remember. I am hold on. God fucking No. Wait. I was 13. You were 14. Okay. That makes sense.
+- **Vy:** Clicked it once, and it rolled twice. Who's that? Oh. Oh, Wackerton has a human form.
+- **Vy:** But he stated it's a Duck token last session because you didn't have this token. So was like, who the heck is that?
+- **Vy:** Why did you where is that? There's what? The Zoom. Why is it so zoom? The dice are just bigger. It's not even me. D and D Beyond changed something. I wonder if this is a setting for everyone. Right.
+- **Vy:** This can't wait. Can you roll a dice? Yeah. I can. Roll me a dice.
+- **Vy:** So d and d Beyond is currently now since we're all in the Campaign. Campaign. Oh, it's just rolled out, everyone. Mhmm. Okay.
+- **Vy:** 32. Look at the big dice. You just change it to pink boys? Yeah. Oh, they're fuzzy pink boys. Fuzzy pink boys. Oh, there's change dice button now. Alright. Where are the real again?
+- **Vy:** Yeah. I don't Battle for Beyond dice pad today. Denver Chad. Having such a good time.
+- **Vy:** I changed my dice to Amber Todd Amber Todd, and it, yeah, it has a real big. Like, effect.
 - **GM:** Okay. So 13 for Vy, 14 for Jeff.
-- **Jeff:** Minus one to initiative? I have a plus two to initiative. We rolled a 14. Pardon to this. I rolled a third no. I healed. Yours is right below it. You rolled after me. Yeah. Oh, we both rolled fourteen then. Oh. We both rolled fourteen.
-- **Jeff:** Yeah. Yeah. We got distracted.
-- **Jeff:** You think Crackarton can actually fight now?
-- **Jeff:** I want to work that.
-- **Jeff:** Wow. I think the violence chose us. Our lack of ways led us to violence.
-- **Jeff:** Forward change of attitude.
-- **Jeff:** Vaino.
-- **Jeff:** Does Nimbus does Nimbus get a heroic inspiration? We did it for him. He's our goal.
-- **Jeff:** What's this? For some reason, as the DM, I have decided that every one of my MPCs now have infinite heroic inspiration, question mark?
+- **Vy:** Minus one to initiative? I have a plus two to initiative. We rolled a 14. Pardon to this. I rolled a third no. I healed. Yours is right below it. You rolled after me. Yeah. Oh, we both rolled fourteen then. Oh. We both rolled fourteen.
+- **Vy:** Does Nimbus does Nimbus get a heroic inspiration? We did it for him. He's our goal.
+- **Vy:** What's this? For some reason, as the DM, I have decided that every one of my MPCs now have infinite heroic inspiration, question mark?
 - **GM:** Up next, couple of people who can't see, and now it's lieutenant Maz Terrell's turn. Maz Terrell is 50 feet down, so you're out of range. But he can see the three of you. And so he is going to reach out, and he is going to cast command on Vy, Jeff, and Nimbus. So I need all three of you to make a wisdom saving throw, please.
-- **Jeff:** And I have we've talked about this. I have the shield. It's just not AC equipped, but I still get.
-- **Jeff:** Keeping the great sword. I have I manually have subtracted the AC so I get advantage on this wisdom saving throw.
-- **Jeff:** I don't know what I wrote. Okay. This is a disarrayment. Yes. It is.
-- **Jeff:** That's so funny.
+- **Vy:** Keeping the great sword. I have I manually have subtracted the AC so I get advantage on this wisdom saving throw.
 - **GM:** Until you have received a long rest, both Vy and Theren are in have the poison condition.
-- **Jeff:** Inspiration's a d 10. 3. 19. Add an 18.
-- **Jeff:** 26.
+- **Vy:** Inspiration's a d 10. 3. 19. Add an 18.
 - **GM:** Alright. So you watch as he smacks his face into an invisible wall of force 40 feet up from where you're at, and he looks around very confused. And that's Monsterell's turn. Jeff, it's your go. Vy, you're on deck.
-- **Jeff:** No. I would go first. Right? Because based on dexterity.
 - **GM:** Oh, yes. It is based on dexterity. So Vy first, then Jeff. Why doesn't it automatically do that? That's so frustrating.
-- **Jeff:** Well, I know the rule. And so even if I'm first, I'll just give my, initiative to find. Question. What do I know what the wall of force does, prohibits me from doing, etcetera? Like, can I attack him still?
-- **Jeff:** So Magically pass through. There's nothing I can do to attack.
-- **Jeff:** Don't believe it. So second question. Is there any plants in this cave?
-- **Jeff:** Not? I can't do anything else. I'm just tired. Think fucking dicey. Oh, man. 11.
-- **Jeff:** Okay. Third question. Can I bonus action? Tell my drink. To hold his action?
-- **Jeff:** Oh, I don't know Talwyn's flight speed. He can now fly as long as no one's on him. I would like Owen to hover 10 feet above me. And satisfaction. And if anything comes towards me to bite it.
-- **Jeff:** How I again was. Oh, wait. Actually, it shouldn't fucking matter because do I'm. Okay. So I think I can do this because I don't actually need I don't think I have a spell that I wanna use realistically. So I'm gonna use just. Bonus action. And do spiritual weapon.
-- **Jeff:** Is someone coming to the one I can see? And I was gonna ask for the range, but I forgot I have the spell sniper. So I'm pretty sure it's probably.
-- **Jeff:** Yes. Well, I think if I forgot, I don't a 100% remember what's.
-- **Jeff:** I cannot. Okay. So I'm gonna do that, and then I do immediately attack.
-- **Jeff:** Actually, hold on. This Wait a second here. I don't there's no I don't remember actually looked into this interaction. Does this actually happen?
-- **Jeff:** This is maybe you're gonna come down to DM wording, but the wording of spiritual weapons is that I summon it, but that I make a spiritual melee attack. My searing smite or my blessed strikes is when I make a melee weapon attack, which is.
-- **Jeff:** Interesting. So it's even it just says weapon even though it's not so it's not weapon.
-- **Jeff:** Well, okay. Fair enough. Whatever. I'll just roll to hit. I did it at the highest level. 18? I hate these dice. They don't tell me the number before like, until, like, five seconds after the fact.
-- **Jeff:** It's higher at least. 22.
-- **Jeff:** 20 damage.
-- **Jeff:** Am I allowed to do a channel divinity? Because it's not using a spell slot. It's still a magical action, though.
-- **Jeff:** Nice. So can I just do divine spark as the harm one? I need a wisdom saving throw.
-- **Jeff:** I think he's it's CC 16, so he's good.
-- **Jeff:** Was actually a constitution saving through, if it matters. It doesn't it we're so far by past it. I just can't read it. It's my wisdom.
-- **Jeff:** I'm so sorry. He still takes half as much rounded down. I don't know what the role this spell is not a spell. It's just a block of fucking text in my features. On level 13, question mark. 12. That's unfortunate. So two d eight plus my wisdom modifier. God, do I know what it is?
-- **Jeff:** 16? Damn. I just maxed that. Plus four? And there's another 20 damage?
-- **Jeff:** I'm rolling them to everyone. Let me know if you want me to stop. I can turn.
-- **Jeff:** I would get mediate at level 13. So if we could work. Do you want it to be? I'm so sorry. You don't level up. I mean, I don't That's fine.
-- **Jeff:** Oh god. Yes. Because they want you to think Where's Kristen?
-- **Jeff:** Be nice to have eighth level spells. What the.
-- **Jeff:** Harish, run. Hey. Running is always a valid option.
-- **Jeff:** The spell or magical effect.
+- **Vy:** Well, I know the rule. And so even if I'm first, I'll just give my, initiative to find. Question. What do I know what the wall of force does, prohibits me from doing, etcetera? Like, can I attack him still?
+- **Vy:** So Magically pass through. There's nothing I can do to attack.
+- **Vy:** Don't believe it. So second question. Is there any plants in this cave?
+- **Vy:** Okay. Third question. Can I bonus action? Tell my drink. To hold his action?
+- **Vy:** How I again was. Oh, wait. Actually, it shouldn't fucking matter because do I'm. Okay. So I think I can do this because I don't actually need I don't think I have a spell that I wanna use realistically. So I'm gonna use just. Bonus action. And do spiritual weapon.
+- **Vy:** Is someone coming to the one I can see? And I was gonna ask for the range, but I forgot I have the spell sniper. So I'm pretty sure it's probably.
+- **Vy:** This is maybe you're gonna come down to DM wording, but the wording of spiritual weapons is that I summon it, but that I make a spiritual melee attack. My searing smite or my blessed strikes is when I make a melee weapon attack, which is.
+- **Vy:** Interesting. So it's even it just says weapon even though it's not so it's not weapon.
+- **Vy:** Well, okay. Fair enough. Whatever. I'll just roll to hit. I did it at the highest level. 18? I hate these dice. They don't tell me the number before like, until, like, five seconds after the fact.
+- **Vy:** 20 damage.
+- **Vy:** Am I allowed to do a channel divinity? Because it's not using a spell slot. It's still a magical action, though.
+- **Vy:** Nice. So can I just do divine spark as the harm one? I need a wisdom saving throw.
+- **Vy:** I'm so sorry. He still takes half as much rounded down. I don't know what the role this spell is not a spell. It's just a block of fucking text in my features. On level 13, question mark. 12. That's unfortunate. So two d eight plus my wisdom modifier. God, do I know what it is?
+- **Vy:** 16? Damn. I just maxed that. Plus four? And there's another 20 damage?
+- **Vy:** Be nice to have eighth level spells. What the.
+- **Vy:** The spell or magical effect.
 - **GM:** I would say this would be considered a magical effect. He's attempting to charm you and make you feel bad. Okay. Yeah. You don't feel bad for him. And you are not charmed. And that is all that he can do. So, Vy, it's your turn.
-- **Jeff:** Still in the bubble.
-- **Jeff:** You can hunters mark the heck out of him. Yeah. I know. Here's what you do. Desummon Talan, resummon Talan in bubble. I can't. I can only summon him in a long run after a long run. Summon do you summon bulldozer? Resummon bulldozer in bubble. Yeah. All of my spells are like, can I move faster? Did I move faster? How I talk with animals? There's mark. Well, and the other guy can't get to us right now. Right?
-- **Jeff:** Skye.
-- **Jeff:** I, as my action, fell. Mark. Kapitän Bollow.
-- **Jeff:** And for my bonus action, I'm gonna give someone the same command.
-- **Jeff:** Or Tyler? Well, is doing his Tyler is doing.
-- **Jeff:** Yeah. Cool. I will bonus action hit with spiritual weapons. Does a 23 hit? And then that's 19 damage? You should roll a one d six lightning damage as that strike was infused by Tawan.
-- **Jeff:** One on d six? Yes. That's his reaction. Oh, so an additional damage. Heck. Yeah.
-- **Jeff:** It's whatever the little symbol is next to damage. Thank you. Force. And then since that is a bonus action not using a spell, I am going to cast all the dead.
-- **Jeff:** You read it right? Let me make sure it's the right one. No. But I'm hoping. A rails? I'm assuming he is damaged.
-- **Jeff:** All the dead became what the fuck? That's so fun. Oh, a 20 8.
-- **Jeff:** I will get necrotic.
-- **Jeff:** 3E3E12. 11.
-- **Jeff:** And that all I have, I'll just move back and forth really fast for my movement.
-- **Jeff:** I'd to jump.
-- **Jeff:** I don't know that word. I have search.
-- **Jeff:** Think she only does it once a week.
-- **Jeff:** Jacob's having a great time, everyone.
-- **Jeff:** He's not a dwarf, but he do be digging.
-- **Jeff:** Lose concentration, boy.
-- **Jeff:** Those little gold ones.
-- **Jeff:** The roll of our three was meant for the DM, not the party.
-- **Jeff:** Thank you. I'm getting bored.
-- **Jeff:** As well. You don't need to you don't need to, like, have a visual, do you? Just say run back and forth real fast.
-- **Jeff:** Two.
-- **Jeff:** Oh, okay. Okay. Okay.
-- **Jeff:** Believe in UNINVIS, Believe in you less, Nimbus.
+- **Vy:** You can hunters mark the heck out of him. Yeah. I know. Here's what you do. Desummon Talan, resummon Talan in bubble. I can't. I can only summon him in a long run after a long run. Summon do you summon bulldozer? Resummon bulldozer in bubble. Yeah. All of my spells are like, can I move faster? Did I move faster? How I talk with animals? There's mark. Well, and the other guy can't get to us right now. Right?
+- **Vy:** I, as my action, fell. Mark. Kapitän Bollow.
+- **Vy:** Yeah. Cool. I will bonus action hit with spiritual weapons. Does a 23 hit? And then that's 19 damage? You should roll a one d six lightning damage as that strike was infused by Tawan.
+- **Vy:** One on d six? Yes. That's his reaction. Oh, so an additional damage. Heck. Yeah.
+- **Vy:** It's whatever the little symbol is next to damage. Thank you. Force. And then since that is a bonus action not using a spell, I am going to cast all the dead.
+- **Vy:** You read it right? Let me make sure it's the right one. No. But I'm hoping. A rails? I'm assuming he is damaged.
+- **Vy:** And that all I have, I'll just move back and forth really fast for my movement.
+- **Vy:** Lose concentration, boy.
+- **Vy:** The roll of our three was meant for the DM, not the party.
 - **GM:** That's a nine, so he is not gonna hit, unfortunately. Alright. You watch as a large portion of sand here falls down, and you can see a group of bodies swarming around it. Unfortunately, that's the group that has no kind of range, so they will stand there looking menacingly at you. Turn. He's gonna look out towards the three of you who are still within range, and he's gonna use another command on you. I need you all not all of you. Vy, Jeff, and Nimbus. Need to make wisdom saving throws.
-- **Jeff:** How does inspiration work in this case? And I am at disadvantage. Do I just roll both dice?
-- **Jeff:** No. Sorry. Not bardic inspiration. The heroic inspiration.
-- **Jeff:** Just that was my question. If I reroll only one of the dice or if I reroll both?
-- **Jeff:** And I'll use my Varnic inspiration. Me at a 17.
-- **Jeff:** 29. Oh, it's a natty one. 29.
+- **Vy:** No. Sorry. Not bardic inspiration. The heroic inspiration.
+- **Vy:** Just that was my question. If I reroll only one of the dice or if I reroll both?
+- **Vy:** And I'll use my Varnic inspiration. Me at a 17.
 - **GM:** Yeah. You feel you feel less bad than before about them. Vy, it's your turn now.
-- **Jeff:** There's still no one down here on the ground.
-- **Jeff:** Have a harpoon anymore.
-- **Jeff:** Well, I can I'll do my longbow shot at them.
-- **Jeff:** 17 tickets.
-- **Jeff:** 22 to hit. Rolling that one. Five damage.
-- **Jeff:** Bonus action will be toggling moves. 5101520.
-- **Jeff:** So spiritual weapon hit pretty much. That's a one for a nine. I'm assuming that I don't have anything fancy to use to make me roll that. So, wisdom saving throw, please.
-- **Jeff:** I can do this because I haven't used a thing yet. Can I silvery barbs that?
-- **Jeff:** Sock pass still. For the cap? Or No. Not for the not for an intro.
-- **Jeff:** No. Damn it. I mean, I'll be happy. Was bound to come up, which is sad.
-- **Jeff:** Thank you so much. I thought that's for the first one.
+- **Vy:** 22 to hit. Rolling that one. Five damage.
+- **Vy:** So spiritual weapon hit pretty much. That's a one for a nine. I'm assuming that I don't have anything fancy to use to make me roll that. So, wisdom saving throw, please.
 - **GM:** We have one here. Let me I'll put I'll put something. There's two beams of light now. I'll put a little yellow dot. Actually, here, let me make that the proper distance. One there. One there. You then watch as a rope falls down through the opening, but no one goes through yet. Vy and Jeff. It's a little crowded. Oh, but what's the what's the distance on that? So it's gonna be that. Vy and Jeff, you both have two daggers coming at you from the opening closest to you. It is a disadvantage, though, because you are outside of regular range for it. So let's start with let's start with Jeff. That's a 12 to hit. That's a nine hit. 13 to hit. Alright. Worth a try. Therein, it is your turn now.
-- **Jeff:** We've talked about the day.
-- **Jeff:** Joke's on him. I attack my allies all the time.
+- **Vy:** Joke's on him. I attack my allies all the time.
 - **GM:** While charmed, the creature cannot attack the charmer or target the charmer with a harmful ability or magical effect until the start of is it the start of? Let me see. Until the start of Ma's trial's next turn. Vy, you're up. You've got a guy on a rope 20 feet above you.
-- **Jeff:** Can I try to shoot the rope.
-- **Jeff:** Gonna give it one shot because I have two attacks per action, and I'm already rolling a disadvantage. So. That's a 10.
-- **Jeff:** Great. Then I would like to attack the person coming down the road. Can't see my dice are in the way. 21.
-- **Jeff:** I have a math question.
-- **Jeff:** I'm thinking if he's 10 feet. I let 30 feet from Darwin. If he's 10 feet, great. Then I will infuse the strike. I will read it later, but I feel like I shouldn't have allowed or I shouldn't have infused a or whatever spiritual weapon strike.
-- **Jeff:** Bonus action. Can I command to fly up and fight this guy's rope?
-- **Jeff:** That's a good question. I don't know how far off the ground he can go. I remember us talking that he has flying abilities now because he's medium and no longer small.
-- **Jeff:** Okay. So his flying speed is okay. Then, yes, 40 feet. So he can fly up 25 feet.
-- **Jeff:** Wait. There's three at 20 feet?
-- **Jeff:** Again, I always say the twenty feet guy. I don't know. I think that's still.
-- **Jeff:** Yeah. I'm just gonna do it above the one. So that'll be 25.
-- **Jeff:** I got a little cutie.
-- **Jeff:** So just to confirm, on this rope on the left, there's a bunch of skeletons coming down.
-- **Jeff:** No. I yeah. And how high is.
-- **Jeff:** I'm gonna just I'm gonna do this. I'm gonna go over here. So, well, like, you know,
-- **Jeff:** Okay. I'll I'll go here, and then I'm gonna hold an action. I'm gonna hold. Until it, like, the other skeleton gets within range. Assuming, based on what I saw, they're coming down the rope. So I'm just gonna say the one I can see at the top is coming down. Once he gets within 30 feet, I'm gonna just do we're not dead. So that my magical action. And so maybe as a magical bonus action. Can I can I do toll the dead on this guy coming down the rope on the other side?
-- **Jeff:** It is. You're right. I need to do a bonus action. That's the thing I hadn't actually of, and I can't do that currently. Well, hold on. Doesn't mean I can't taunt him. Can I can move it around? Can I have my floating spectral hammer do its movement?
-- **Jeff:** Oh, no. I'll be done. I was wondering if you could hold action of the spiritual weapon know to attack if it can. Like, can't attack now, but that feels weird.
-- **Jeff:** Makes sense. Okay. Yeah. No. Yeah. It's agreed. He's done.
-- **Jeff:** Any chance this is a spell or magical effect?
-- **Jeff:** Was a dirty 20 for the first shot before I asked that. So 30 20.
-- **Jeff:** Missus. It's a nat. That hits.
-- **Jeff:** What we were doing for our spell that was did we ever choose that? Or we don't do that one. What did we do? We sent the poop. Can we where are we gonna use oh, was that okay.
-- **Jeff:** Je vais vous garantir.
-- **Jeff:** It is. You're not wrong. I probably need to do a bunch of rolls. I also get advantage on it, which is nice. What do I do again?
-- **Jeff:** 23. So I passed that. Thank god.
-- **Jeff:** Not Nimbus. Not the NPC.
-- **Jeff:** Technically, he would go before me anyways. And that would have been helpful. Ah, okay. Well, it's all.
-- **Jeff:** I ate emotional, man.
-- **Jeff:** Nothing. I just tripled my health.
-- **Jeff:** Wisdom saving throws from all of that.
-- **Jeff:** A fail. It's about sixteen if you just wanna tell me. I don't actually.
-- **Jeff:** Okay. So as far as I understand, there's no half damage. So the ones that failed took 12 radiant damage. And then they are. Brightened and incapacitated for a minute. And it tries to move as far away from me as it can on its turns, and this effect ends if it takes damage other than the radiant that just did. Wait. I have a question.
-- **Jeff:** I need them to get appropriate damage from tall wind.
-- **Jeff:** No. At the very top, technically, it wasn't down far enough.
-- **Jeff:** La invenencia.
+- **Vy:** Gonna give it one shot because I have two attacks per action, and I'm already rolling a disadvantage. So. That's a 10.
+- **Vy:** Great. Then I would like to attack the person coming down the road. Can't see my dice are in the way. 21.
+- **Vy:** I have a math question.
+- **Vy:** I'm thinking if he's 10 feet. I let 30 feet from Darwin. If he's 10 feet, great. Then I will infuse the strike. I will read it later, but I feel like I shouldn't have allowed or I shouldn't have infused a or whatever spiritual weapon strike.
+- **Vy:** That's a good question. I don't know how far off the ground he can go. I remember us talking that he has flying abilities now because he's medium and no longer small.
+- **Vy:** I got a little cutie.
+- **Vy:** Okay. I'll I'll go here, and then I'm gonna hold an action. I'm gonna hold. Until it, like, the other skeleton gets within range. Assuming, based on what I saw, they're coming down the rope. So I'm just gonna say the one I can see at the top is coming down. Once he gets within 30 feet, I'm gonna just do we're not dead. So that my magical action. And so maybe as a magical bonus action. Can I can I do toll the dead on this guy coming down the rope on the other side?
+- **Vy:** Oh, no. I'll be done. I was wondering if you could hold action of the spiritual weapon know to attack if it can. Like, can't attack now, but that feels weird.
+- **Vy:** Any chance this is a spell or magical effect?
+- **Vy:** Was a dirty 20 for the first shot before I asked that. So 30 20.
+- **Vy:** What we were doing for our spell that was did we ever choose that? Or we don't do that one. What did we do? We sent the poop. Can we where are we gonna use oh, was that okay.
+- **Vy:** It is. You're not wrong. I probably need to do a bunch of rolls. I also get advantage on it, which is nice. What do I do again?
+- **Vy:** Not Nimbus. Not the NPC.
+- **Vy:** Wisdom saving throws from all of that.
+- **Vy:** Okay. So as far as I understand, there's no half damage. So the ones that failed took 12 radiant damage. And then they are. Brightened and incapacitated for a minute. And it tries to move as far away from me as it can on its turns, and this effect ends if it takes damage other than the radiant that just did. Wait. I have a question.
+- **Vy:** I need them to get appropriate damage from tall wind.
 - **GM:** Seven one's a miss, but he got one critical lid out of this. 17 points of damage on that. So all of them are now in the yellow, and Nimbus is going to use his remaining five, ten, 15 something. No. I he's gonna use his remaining five, ten, fifteen, twenty, 25 feet to try to get GTFO a little bit. Alright. This guy up here is going to slide down and step down. While the other is going to use his remaining the rest of his movement and action just to get to ground level. But this one right next to you, Vy is gonna make a blade attack against you. Do your favorite person remember him? Atertteatern. Beard attack. That's a natural one.
-- **Jeff:** Attacks himself.
-- **Jeff:** Definitely can't recharmed. That's not as best as possible.
-- **Jeff:** Stop. Stop.
-- **Jeff:** 17.
 - **GM:** You're not charmed. That's all they can do. Vy, your turn.
-- **Jeff:** I'm first gonna tell sorry. That was me. I'm gonna tell bulldozer and glimmer to go behind baron. And the team.
-- **Jeff:** And she's probably confused about the elemental stacking of them. I mean,
-- **Jeff:** And then I will take. My two my blades to swing at the sky.
-- **Jeff:** That's supposed be a disadvantage. Please hold. Oh, it's a narrow one. It doesn't even matter. Can't get lower than that. 11 piercing.
-- **Jeff:** He's going to I'm also going to expend a charge of Drake's fury. So, the target cannot take reactions until the start of my next turn. On his next turn, the creature must choose if it takes an action or a bonus action.
-- **Jeff:** I can't mark the charge. Yeah. I'm on two. That would be my second.
-- **Jeff:** And then before the end of my next turn, I have advantage on him, which means I'll have a straight roll.
-- **Jeff:** Moving away from him.
-- **Jeff:** It's got a 30 feet of movement. 35. I get to be right next to there. Oh, and for the bonus action, To leave.
-- **Jeff:** Ok.
-- **Jeff:** I am going to Make sure he takes the I think I can do this. These holes, I try and remember for the fiftieth time, shapes are. Anyone have an how do I how do I shapes?
-- **Jeff:** Does this hit everyone? K. I'm 90% positive I haven't done this yet, but I am going to use the recharge swing great mother's cleat. Anyone the scary part of this is it's one attack for all of them. So this is fun. I'm just gonna roll one.
-- **Jeff:** High risk, high reward. Oh, we're gonna do it. Wish me luck. What are you doing? That's a net 20¢.
-- **Jeff:** I just pressed attack. Does this did it do That's it's normal. I don't I don't know if it added it. So it did. It just doubled the d six. Okay. That is I'm actually gonna do this piecemeal because I have to do a couple. So the crit damage is 21. And then I need two additional d six.
-- **Jeff:** So an additional three damage, full damage. And now I'm basing this off of a thing in my head that I don't understand, but I did a melee weapon attack, and I crit. So my divine strike also crit.
-- **Jeff:** There's just another three damage.
-- **Jeff:** That's fun. Now bonus action. I didn't choose a spell. I'm terrified. So I'm going to, let's go with a dealing word. How is everyone else looking, actually, before I make it a healing word versus mass? At eighty one. You're fine. I don't know how much I healed. It refuses to tell me. This is crazy. What is what a terrible 31. 31. Thank. And then I think I'm just.
-- **Jeff:** Why didn't Jeff good question. I don't know.
-- **Jeff:** Can just run. Running is a valid option. So I didn't realize this. Technically, if you have your force bubble and since I have my spiritual weapon in there, it never goes away, and I don't have to see him. We could have just ran or anyone just slowly died.
-- **Jeff:** Materias, notaria.
-- **Jeff:** Forever. Don't do that ever. It's fine.
-- **Jeff:** We'll just do guerrilla tactics in the cases.
-- **Jeff:** Don't need protection at this exact second, so I would say.
-- **Jeff:** I deal 30 something points of damage plus your stuff. So it's not like I'm not in the.
-- **Jeff:** Have a question.
-- **Jeff:** Yeah. You know, you're off, and you get tranquil, and you go dirty.
-- **Jeff:** That was, something I was going to try. It was something involving a 30 foot cone.
-- **Jeff:** There be, like, more holes. Thought there's four skeletons on the rope.
-- **Jeff:** What's the ropes? Oh, dexterity. So anybody on it has to make another saving throw?
-- **Jeff:** I meant four. I know I see three guys on my screen, but I thought there's four on the rope, like, in the pile. He just gave the.
-- **Jeff:** Understand. I see now. There was.
-- **Jeff:** Sorry. I bet. Yeah. I got it. Numbers in spaced apart is hard.
-- **Jeff:** I'll use it to stand in five.
-- **Jeff:** ¿Qué ves?
-- **Jeff:** It's not a poison, though. Right?
-- **Jeff:** Hunter's Mark concentration. It's not fire or lightning either. Right?
-- **Jeff:** Nein.
-- **Jeff:** 15.
+- **Vy:** That's supposed be a disadvantage. Please hold. Oh, it's a narrow one. It doesn't even matter. Can't get lower than that. 11 piercing.
+- **Vy:** He's going to I'm also going to expend a charge of Drake's fury. So, the target cannot take reactions until the start of my next turn. On his next turn, the creature must choose if it takes an action or a bonus action.
+- **Vy:** And then before the end of my next turn, I have advantage on him, which means I'll have a straight roll.
+- **Vy:** Does this hit everyone? K. I'm 90% positive I haven't done this yet, but I am going to use the recharge swing great mother's cleat. Anyone the scary part of this is it's one attack for all of them. So this is fun. I'm just gonna roll one.
+- **Vy:** There's just another three damage.
+- **Vy:** That's fun. Now bonus action. I didn't choose a spell. I'm terrified. So I'm going to, let's go with a dealing word. How is everyone else looking, actually, before I make it a healing word versus mass? At eighty one. You're fine. I don't know how much I healed. It refuses to tell me. This is crazy. What is what a terrible 31. 31. Thank. And then I think I'm just.
+- **Vy:** Why didn't Jeff good question. I don't know.
+- **Vy:** I deal 30 something points of damage plus your stuff. So it's not like I'm not in the.
+- **Vy:** Have a question.
+- **Vy:** What's the ropes? Oh, dexterity. So anybody on it has to make another saving throw?
+- **Vy:** Sorry. I bet. Yeah. I got it. Numbers in spaced apart is hard.
+- **Vy:** Hunter's Mark concentration. It's not fire or lightning either. Right?
 - **GM:** 15 is a failure. You're charmed by him again till the start of his next turn. But that is all that he can do. Vy, it's your turn.
-- **Jeff:** My plan is Wait. I use bardic inspiration before you get too far? Is that again? Just add a d 10 for funsies. What? I wanna not be charmed.
-- **Jeff:** Try and be my friend, will you? You could just go into the battle more and then just do it from this at all. Wait. How? Walkwards. How would I hit all of them? Sorry. I can't hit you can't hit a. I think you can you hit b plus the two skeletons? I can't the two skeletons. Just push me. You're do a bonus action show? Go fast. Bulldozer is going to disengage and run.5.
-- **Jeff:** One point. That's a little bit emotional damage. Could be able to hit a and b if that's what you're trying. Yeah. I'm just trying to make sure I don't hit you. Oh. Yeah. I take one step apart.
-- **Jeff:** I will do my Drake's breath. It's a Dex 13.
-- **Jeff:** How? You motherfuckers.
-- **Jeff:** What can I do for a bonus action then?
-- **Jeff:** I don't have offhand. Have two weapon fighting.
-- **Jeff:** When you take the attack action on your turn and attack with a light weapon,
-- **Jeff:** Yeah. That's not where I'm going. So. Is the action following comes over.
-- **Jeff:** Let me, enroll for you. He's not poisoned.
-- **Jeff:** Great. Do you want me to roll damage?
-- **Jeff:** I mean, it's one d six plus four plus one d six. I have enough data.
-- **Jeff:** That's it.
-- **Jeff:** 5, 10152025. Θα τα άλλα ατσάκ πει.
-- **Jeff:** Was the saddest dice roll I've ever seen. It just landed and then slid and did roll. Yeah. Apparently not. And then I'll bonus action, weapons. Good boy.
-- **Jeff:** 10. Bubble boy. Yeah. I'm done. Okay. Good times have.
-- **Jeff:** Like, spells or something? Like, they're not ranged attacks. Right?
-- **Jeff:** Weird that you're throwing It's a it's not a range attack.
-- **Jeff:** Oh, you fell. Fall down the rope. Fall down Fall down Fall down.
-- **Jeff:** I wouldn't bid it at 25.
-- **Jeff:** On top of it. Are they clutching them for each other?
-- **Jeff:** The guy on bottom take damage for having someone fall on him?
-- **Jeff:** Oh, that catalog. Yay. Nice silky barbs.
-- **Jeff:** Bye. First of it's the last one.
-- **Jeff:** We survive and don't look like I'm crying or crying. Bu amaçla bir parça halıya.
-- **Jeff:** It's no concentration on your pore as well. Right? You roll for concentration? Sorry.
-- **Jeff:** Checks and attacks effect unless it's a different poison.
-- **Jeff:** I want to just add poison tracer here. So Because I thought it was all d 20 rules. Go back. What are your person? Do you have you have poisoned? Mhmm. Notice how it doesn't say Yeah. Disadvantage and saving throw box? You know? So, like doesn't say anything about Advantage, Inspire, or Lightning either. So Just add it. I'm kidding. Just to It's fine. I'm just dumb. On the road.
-- **Jeff:** Boy about to do, like, a force walk.
+- **Vy:** My plan is Wait. I use bardic inspiration before you get too far? Is that again? Just add a d 10 for funsies. What? I wanna not be charmed.
+- **Vy:** Try and be my friend, will you? You could just go into the battle more and then just do it from this at all. Wait. How? Walkwards. How would I hit all of them? Sorry. I can't hit you can't hit a. I think you can you hit b plus the two skeletons? I can't the two skeletons. Just push me. You're do a bonus action show? Go fast. Bulldozer is going to disengage and run.5.
+- **Vy:** One point. That's a little bit emotional damage. Could be able to hit a and b if that's what you're trying. Yeah. I'm just trying to make sure I don't hit you. Oh. Yeah. I take one step apart.
+- **Vy:** I don't have offhand. Have two weapon fighting.
+- **Vy:** When you take the attack action on your turn and attack with a light weapon,
+- **Vy:** Great. Do you want me to roll damage?
+- **Vy:** Was the saddest dice roll I've ever seen. It just landed and then slid and did roll. Yeah. Apparently not. And then I'll bonus action, weapons. Good boy.
+- **Vy:** Like, spells or something? Like, they're not ranged attacks. Right?
+- **Vy:** The guy on bottom take damage for having someone fall on him?
+- **Vy:** It's no concentration on your pore as well. Right? You roll for concentration? Sorry.
+- **Vy:** I want to just add poison tracer here. So Because I thought it was all d 20 rules. Go back. What are your person? Do you have you have poisoned? Mhmm. Notice how it doesn't say Yeah. Disadvantage and saving throw box? You know? So, like doesn't say anything about Advantage, Inspire, or Lightning either. So Just add it. I'm kidding. Just to It's fine. I'm just dumb. On the road.
 - **GM:** Vy, is it okay if I get rid of your cone?
-- **Jeff:** If he's putting a force hold up,
-- **Jeff:** Can always draw it again. It's fine.
-- **Jeff:** Open more perfect time. Just add and chat.
-- **Jeff:** Does he fall? Does he take falling damage? However Is that a reaction? Does he have that? Are you sure? Are you gonna tell me why get a heck of opportunity?
-- **Jeff:** So it I wish I understood how spiritual weapon works. So it's an extension of me. It's, again, it's a forced movement.
-- **Jeff:** Oh, eyes turn. All good. I can do nothing.
-- **Jeff:** Based on that this was something next to Maestro, I'm assuming it's high in the air, and I can only move at 20 feet. So not worth it, question mark. But. I'll toll the daddies on the this chain boy.
-- **Jeff:** Yeah. Okay. Fair. I guess I will move this.
-- **Jeff:** Back to can't do nothing.
-- **Jeff:** I mean, a 100% if you don't drop the wall because I can just ping them forever with no recourse. Less than a 100% if you drop the wall if you wanna have abilities to do things. I can look I cannot lose if you drop if you don't drop the wall.
-- **Jeff:** Ele não é o Papa.
-- **Jeff:** Seems like a skillet too.
-- **Jeff:** Thank you. Oh god. Nimbus. It's always pretty good water.
+- **Vy:** Does he fall? Does he take falling damage? However Is that a reaction? Does he have that? Are you sure? Are you gonna tell me why get a heck of opportunity?
+- **Vy:** So it I wish I understood how spiritual weapon works. So it's an extension of me. It's, again, it's a forced movement.
+- **Vy:** Based on that this was something next to Maestro, I'm assuming it's high in the air, and I can only move at 20 feet. So not worth it, question mark. But. I'll toll the daddies on the this chain boy.
 - **GM:** He was so useless before. Beardy dude is also gonna retreat now, five, ten, fifteen, twenty feet. After him, you watch a rope descend down to the ground. Seems to have kicked it down. Vy or anything from you?
-- **Jeff:** Me let me double check. Yes. How does attacking a rope work with a melee? Don't forget nothing of physical can go through that. Yes. Thank you. I was attacking the rope board with Mia.
-- **Jeff:** We make for Jacob do taxes, system, real estate, pricing. We made the fourth.
-- **Jeff:** Oh, good. So can I can just not even move and attack it 20 feet up, say?
-- **Jeff:** I rolled it to the hit. Does a rope have a DC? I did 27 damage then to the rope.
-- **Jeff:** And then I'm gonna go 05:10, fifteen, not be at the rope, I think. I am now within Yeah. Then I'm gonna do. All the dead. I'm being white. Hey. Holy moly. I sent that back. 24 damage.
-- **Jeff:** So, is he gonna kick another rope down? Or.
-- **Jeff:** I got it. I don't have anything else I can do.
-- **Jeff:** Aw. I could have been doing an acid lash. Oh, no.
-- **Jeff:** Mean, I have I've heard I'm assuming we're gonna yeah. I don't know. I have a lot of spells have a couple spells slots left for another spiritual thing. There's something small heavy Okay. So I have acid splash, but it's through my Dragon Mart. Does that mean it comes out of my Dragon Mart, and it would have to go through the wall?
-- **Jeff:** It does create an a point within range.
-- **Jeff:** Just flash by? Yeah. I'd like to do a tantrum. Do it. It's within 60 feet. It's everyone. Okay. It does a five foot radius sphere.
-- **Jeff:** And what diameter You can place that where it affects multiple people, that would be great. I think you can hit all three of those guys. Great. They owe a dex 16 save. I'm sorry. You could have filled the force bubble up with acid is where we are at.
-- **Jeff:** Yeah. It's a dex save.
-- **Jeff:** Feathertine acid damage.
-- **Jeff:** No. Probably not. It's zero.
-- **Jeff:** That's fair. I think it's a I think that's fair. I think it's a fair.
+- **Vy:** I rolled it to the hit. Does a rope have a DC? I did 27 damage then to the rope.
+- **Vy:** And then I'm gonna go 05:10, fifteen, not be at the rope, I think. I am now within Yeah. Then I'm gonna do. All the dead. I'm being white. Hey. Holy moly. I sent that back. 24 damage.
+- **Vy:** I got it. I don't have anything else I can do.
+- **Vy:** Mean, I have I've heard I'm assuming we're gonna yeah. I don't know. I have a lot of spells have a couple spells slots left for another spiritual thing. There's something small heavy Okay. So I have acid splash, but it's through my Dragon Mart. Does that mean it comes out of my Dragon Mart, and it would have to go through the wall?
+- **Vy:** Feathertine acid damage.
 
 ## Session 3-12-26
-- **Jeff:** Only go up from here.
-- **Jeff:** Are we starting off this session. After a long rest or, like, proceeding towards a long rest?
-- **Jeff:** That tactical genius, we would have chosen this spot. It's a long run. It's a nice No one can get in.
-- **Jeff:** Feel like my animals might make it crowded.
-- **Jeff:** Have five, eight,
-- **Jeff:** Okay. Just start loading it up.
-- **Jeff:** O que eu tinha.
-- **Jeff:** So if you could just, like, throw them in there.
-- **Jeff:** Glimmer's always on bulldozers. I'm like, it's fine.
-- **Jeff:** Bulldozer, like, digs himself a little tunnel inside the cave.
-- **Jeff:** Yeah. You'll stand guard.
-- **Jeff:** Also hold on. I know I have it. I think I have it ritually cast. Do I do I still have it? I don't. Never mind. Take it back. I have alarm. I just don't have it ready.
-- **Jeff:** Yeah. We should do a rotation. I agree.
-- **Jeff:** Okay. Who's hit points are the lowest? Gonna guess well, Jeff is at 48. She's cheating. I'm at 68. She's cheating.
-- **Jeff:** Theren should probably go to sleep at first watch.
-- **Jeff:** Should get some sleep. He has had a lot of changes for the.
-- **Jeff:** Where the dragon's gonna fit in this cave, but sure.
-- **Jeff:** Take second. I'll take third.
-- **Jeff:** I would like to feed my animals.
+- **Vy:** Are we starting off this session. After a long rest or, like, proceeding towards a long rest?
+- **Vy:** Bulldozer, like, digs himself a little tunnel inside the cave.
+- **Vy:** Okay. Who's hit points are the lowest? Gonna guess well, Jeff is at 48. She's cheating. I'm at 68. She's cheating.
+- **Vy:** Where the dragon's gonna fit in this cave, but sure.
+- **Vy:** I would like to feed my animals.
 - **GM:** Alright. Twenty one. Your shift goes relatively undisturbed. There's some strange sounds that are emanating through throughout, and your whole body is tense just from the experience you've had and the knowledge that at any moment, some sort of probably devil kin could come down and try to take you out. But on your watch, things seem to pass relatively peacefully. Your time on watch comes to an end. And Jeff, can you also go ahead and give me a perception check as you enter your watch? As you are nearing the end of your watch, you hear a sound that startles you for a moment until you realize it was a bulldozer snoring in his sleep. Nothing seems to happen, the night passes for you. Vy. Go ahead and give me a perception check, please.
-- **Jeff:** Question, am I still poisoned? Double checking for my role.
-- **Jeff:** What did I roll? 14 plus whatever. Oh, I don't know. It didn't roll on my screen. Oh. 14 plus your perception. Plus one. So 15.
-- **Jeff:** Switching out Spouse. I supposed to say that?
-- **Jeff:** I get startled by a broom on my watch?
-- **Jeff:** Can't say that. That's a good question. I'm gonna you're gonna hold on. We're gonna.
-- **Jeff:** I'm going to prepare a spell, but. Tem carro.
+- **Vy:** Question, am I still poisoned? Double checking for my role.
+- **Vy:** I'm going to prepare a spell, but. Tem carro.
 - **GM:** Yeah. No. Go for it. Absolutely. Alright. The night comes to an end. After long while or after long last, Then and Vy, you are no longer poisoned. You all may complete a long rest, recovering spell slots. You know, you're hit dice and all of that fun stuff. It is about this time that your broom. Comes back, and you notice it floating back towards you. And there is a new note that is attached to it. You touched the note and I need you to give me a I'm just kidding. You touched the note. You have it.
-- **Jeff:** Would like to do two things. So I'm gonna send them both here at the same time, and then you can just deal with them. I'm going to I'd love to ritual cast.
-- **Jeff:** If you need me to explain the spell, can. If you're looking to cool. The original cast, spending it. I get to receive an omen from an other world entity about the results of a course of action that we plan to take within thirty minutes. You get to choose from the omen table. You have good, bad, good and bad, neither good or bad. And then past that, I was I also prepared a sending spell that I kinda forgot I had, but I can I'm hopefully gonna send a message to someone on the crew. And ask for more details. But I can also send you that message if you'd like it.
-- **Jeff:** Now while I was gonna so that's where the spell doesn't really say. Like, do I have to describe the course of action we're gonna take and then, like, absolutely take it, or can I decide not to take it based on these, like, the omen? If I decide, like, could you.
-- **Jeff:** Yep. It's all gonna be taken into account for circumstances such as other spells. If I cast this more than once before finishing a long rest, there's now a 25% chance of just a random answer.
-- **Jeff:** I can throw it out to everyone else. I was planning on using Audrey, just to see what would happen if we went and met him on his boat diplomatically unless anyone else has a different idea. I'm all for going in guns a blazing.
-- **Jeff:** Okay. More for the DM notes. I am officially summoning again because it he goes away after a long rest, but he I want him back right away.
-- **Jeff:** So I'll stick with that as the event, and then I'm typing out the message. And so I get 25 words, and then the person I'm sending it to would get 25 words back. It says a dollar upon these. Diplomattox.
-- **Jeff:** I forgot it had, like, actual. Thank you. Look it up. Then I sent the message in the session chat. I it says I have to specify a person, but it doesn't say. That's where it gets weird. It doesn't say that it doesn't work if they're not alive kind of thing because I don't know.
-- **Jeff:** I don't know if that's true.
-- **Jeff:** You think you've got the planes of existence. All got names. Yeah. I don't know what.
-- **Jeff:** Everyone. Through magical means, was able to get a message to Alphafully. Captain, you trust Alfred. You should demote him if he has any importance to your crew, but he's a good ish chap. Demote him? Yes. Monet, you had 25 words to give us good information. He asked for food.
-- **Jeff:** Apparently, we are in for a treat of a lot of devils and a lot of undead.
-- **Jeff:** But I still think we should go attempt it to have your crew.
-- **Jeff:** Daar als ik mijn kind word, ben je altijd niet.
-- **Jeff:** Ja, dat ook voor jou.
-- **Jeff:** First, doesn't have a position. So first, you're gonna promote him so that he's at that high point, and then.
-- **Jeff:** Okay. So question for everybody. If it was fully a trap, I'm sorry. The augury would probably say That bad. Just bad. Yeah.
-- **Jeff:** We're probably walking into a trap, and we should prepare then. You think he's gonna make us take off our weapons.
-- **Jeff:** Okay. Cool. Just wanted to make sure that we were all on the same page on that aspect. Like, we're not gonna be like, oh, okay. I'll just stash my five swords over here real fast. More of a concern for me than you all. You all have other abilities. Shoot. We just all lost our water breathing, didn't we, though? Mhmm.
-- **Jeff:** Où. But we I thought we sent people to test the water to enter the cave, and I thought there was, a horse field esque thing. Or did you.
-- **Jeff:** Can we shatter that? Maybe I was gonna say, but if maybe we can water breathe, maybe we can trap the trappers and try and surprise them by, you know, entering underwater and coming up. It doesn't sound like they have many people left that can be guarding the water.
-- **Jeff:** That is what that is the information I got. But at the same time, they're not guarding devils and undead might not be in the water. What are we gonna do? Push the boat further away slowly? I mean, seventeenth level, fire, fireball.
-- **Jeff:** How long it take them to notice that the boat's just slowly moving away. I'm also down. No. I'm not.
-- **Jeff:** What what is an undead's perception? It's not It's like a.
-- **Jeff:** Like, one of those frog boiling things. Like, if I push it one inch every hour, I know they notice. You're not gonna get very far in twenty four hours. More like a foot every hour, at least.
-- **Jeff:** Have a little bit of time. I mean, we all understand that we got the note back from a group. Could we all could we all see the broom in the note or is it just there?
-- **Jeff:** That makes sense to do anything that I just did. Yeah. I'm with you. Okay. Bye.
-- **Jeff:** Alternatively, we can use the broom of flying to be able to get to the cliff that we have never been able to climb and see if there's, like, a secondary entrance to the cave. Because it was too steep to climb easily, but we could've, but we didn't try because it was too hard. If you can fly,
-- **Jeff:** But he also just seems arrogant enough to fight us at, like, his home field advantage in this case.
-- **Jeff:** Makes sense. I have a question of clarification. Are there sharks and whales in these waters?
-- **Jeff:** Are sharks considered beasts?
-- **Jeff:** What if I convince some sharks to fight the to, like, bite the bottom of the ship of his ship?
-- **Jeff:** God.
-- **Jeff:** Well, I have water breathing for twenty four hours, and I backtrack. This is an if. If And I backtrack and go down and backwards the way we got to Oh. Genie guy. Find the glass barrier and presume I can get through it somehow. And then it's for quite sure. Yeah.
-- **Jeff:** Have no idea. At this how would he know that the sharks are biting his ship because I've had too?
-- **Jeff:** Alternatively, we can be arrogant as hell. I'll ritual cast water walk, and we just go in the main entrance.
-- **Jeff:** Stroll into his cave to see what goes on. Hour, but, yes, it's concentration. No. It is not. What? No. It's not. It's just ritual casting to get it dry.
-- **Jeff:** Still wanna see the scenario where you bubble him and then Vy slowly but surely fills it with acid.
-- **Jeff:** You have my bow. I had him a duck and ace.
-- **Jeff:** We know those two rock album things that escaped from us earlier will be there.
-- **Jeff:** Spike double. Sure.
-- **Jeff:** I can handle it. Does anybody remember if I asked Izzdyn if she bought devils?
-- **Jeff:** Oh, well, I'm gonna ask if it's been.
-- **Jeff:** Any advice on fighting devils or the undead?
-- **Jeff:** What happens if I pick through 15? Six through 15.
-- **Jeff:** Do you not use this sword? Sometimes do. That's a good question. I actually meant to prepare that one too, which is really unfortunate because I didn't. It doesn't matter? No. It doesn't matter because I do not have management prepared. It was on my list to add, and I got distracted. What it would have done is let me just point at a person, make a Christmas saving throw, and they just go away. Is a concentration spell. Have to make today.
-- **Jeff:** Damage is no quilt.
-- **Jeff:** Have some radiant damage, AOE would be fun. I just wanna make sure. Okay.
-- **Jeff:** Don't know. I guess we'll have to play it kind of by year, but this seems like a semi good game plan. Still down to just confidently walk in and see what happens.
-- **Jeff:** Mean, we should probably move to the entrance first the way we came and then see if we've had people waiting for us, and then we can go from. Were gonna get a different.
-- **Jeff:** They wear the skeleton. I swear to god there was a skeleton in that corner.
-- **Jeff:** Doesn't have its Yeah. That could you That's fair. No. That's fine. Never mind. Co Future Me Fund Game?
-- **Jeff:** Isn't there, like, a floating rope to, like, 20 feet above us already connected to something? Like, what's the ropes connected to up there, or do they fall?
-- **Jeff:** Weight limit on the group?
-- **Jeff:** Oh, if I had that. This week, Amanda learns her character.
-- **Jeff:** Have a smoke grenade.
-- **Jeff:** I can tell you.
-- **Jeff:** Your climbing speed? I don't think I have one.
+- **Vy:** Would like to do two things. So I'm gonna send them both here at the same time, and then you can just deal with them. I'm going to I'd love to ritual cast.
+- **Vy:** If you need me to explain the spell, can. If you're looking to cool. The original cast, spending it. I get to receive an omen from an other world entity about the results of a course of action that we plan to take within thirty minutes. You get to choose from the omen table. You have good, bad, good and bad, neither good or bad. And then past that, I was I also prepared a sending spell that I kinda forgot I had, but I can I'm hopefully gonna send a message to someone on the crew. And ask for more details. But I can also send you that message if you'd like it.
+- **Vy:** Now while I was gonna so that's where the spell doesn't really say. Like, do I have to describe the course of action we're gonna take and then, like, absolutely take it, or can I decide not to take it based on these, like, the omen? If I decide, like, could you.
+- **Vy:** Yep. It's all gonna be taken into account for circumstances such as other spells. If I cast this more than once before finishing a long rest, there's now a 25% chance of just a random answer.
+- **Vy:** Okay. More for the DM notes. I am officially summoning again because it he goes away after a long rest, but he I want him back right away.
+- **Vy:** Okay. So question for everybody. If it was fully a trap, I'm sorry. The augury would probably say That bad. Just bad. Yeah.
+- **Vy:** We're probably walking into a trap, and we should prepare then. You think he's gonna make us take off our weapons.
+- **Vy:** Okay. Cool. Just wanted to make sure that we were all on the same page on that aspect. Like, we're not gonna be like, oh, okay. I'll just stash my five swords over here real fast. More of a concern for me than you all. You all have other abilities. Shoot. We just all lost our water breathing, didn't we, though? Mhmm.
+- **Vy:** Où. But we I thought we sent people to test the water to enter the cave, and I thought there was, a horse field esque thing. Or did you.
+- **Vy:** That is what that is the information I got. But at the same time, they're not guarding devils and undead might not be in the water. What are we gonna do? Push the boat further away slowly? I mean, seventeenth level, fire, fireball.
+- **Vy:** What what is an undead's perception? It's not It's like a.
+- **Vy:** Alternatively, we can use the broom of flying to be able to get to the cliff that we have never been able to climb and see if there's, like, a secondary entrance to the cave. Because it was too steep to climb easily, but we could've, but we didn't try because it was too hard. If you can fly,
+- **Vy:** But he also just seems arrogant enough to fight us at, like, his home field advantage in this case.
+- **Vy:** Makes sense. I have a question of clarification. Are there sharks and whales in these waters?
+- **Vy:** Alternatively, we can be arrogant as hell. I'll ritual cast water walk, and we just go in the main entrance.
+- **Vy:** Stroll into his cave to see what goes on. Hour, but, yes, it's concentration. No. It is not. What? No. It's not. It's just ritual casting to get it dry.
+- **Vy:** You have my bow. I had him a duck and ace.
+- **Vy:** I can handle it. Does anybody remember if I asked Izzdyn if she bought devils?
+- **Vy:** Do you not use this sword? Sometimes do. That's a good question. I actually meant to prepare that one too, which is really unfortunate because I didn't. It doesn't matter? No. It doesn't matter because I do not have management prepared. It was on my list to add, and I got distracted. What it would have done is let me just point at a person, make a Christmas saving throw, and they just go away. Is a concentration spell. Have to make today.
+- **Vy:** Damage is no quilt.
+- **Vy:** Have some radiant damage, AOE would be fun. I just wanna make sure. Okay.
 - **GM:** Yeah. I think, yeah, half of whatever your walking speed normally is. Vy is definitely the fastest with climbing.
-- **Jeff:** I have a total of 35 climbing speed. I got nothing.
-- **Jeff:** Make her go less. Except I gotta carry bulldozer. So.
-- **Jeff:** I take his way out by the time we get up. Oh, that's fair.
-- **Jeff:** No. He's baby. He gets carried out. He gets carried out.
-- **Jeff:** It's big beep. Okay. Glimmer on top of him, so it's just a stack.
-- **Jeff:** Okay. Have a ritual cash water walk at this point. So and then it's to everyone else.
-- **Jeff:** Don't know DM doing something. Stop that.
-- **Jeff:** Can probably talk for us to get a little closer. I say we go guns blazing as long as we can see that there's not hostages collateral damageable. That's a word. Trust. Trust. Okay. My understanding is that the cave is due this direction.
-- **Jeff:** Does bulldozer walk on the water, or do I have to carry him? There's creatures. So I think wait. Is he not.
-- **Jeff:** There's Majdural Way over there in a fucking speck. How did it still make it so far ahead?
-- **Jeff:** Supposed to see what this black shaped thing is?
-- **Jeff:** Probably we didn't.
-- **Jeff:** Be fair. If I stole someone's ship, I'm not expecting them to fucking enter by the ship way.
-- **Jeff:** Guys. Before we get closer, last chance for me to go find some sharks. Are there any in this coat? I'm not underwater.
-- **Jeff:** One point slashing damage.
-- **Jeff:** Who sert sharks can't be houble.
-- **Jeff:** They make holes in the bottom and the ship go down. You toss people in the water and they die from environmental damage.
-- **Jeff:** When we get out of this, I'm finding a shark.
-- **Jeff:** Then I can make short friends.
-- **Jeff:** Nog een zusterwalt is cava. Okay. Well, we're gonna keep calling.
-- **Jeff:** I use my echolocation power to find all living beings within this cave?
-- **Jeff:** He's calling today.
-- **Jeff:** I was yelled like, Alfred.
-- **Jeff:** O ne oldu? Is so good to see you again, dude. The only time I.
-- **Jeff:** Did you know some people find whips and chains attractive? Just am making random. Actually not flirting. I'm just sharing fun facts.
-- **Jeff:** You there? Hell yeah. I'll kick down the door. Move.
-- **Jeff:** You like the athletics road role? Also an eight and got a 21. Yeah. Thanks for my highest.
+- **Vy:** I have a total of 35 climbing speed. I got nothing.
+- **Vy:** Make her go less. Except I gotta carry bulldozer. So.
+- **Vy:** I take his way out by the time we get up. Oh, that's fair.
+- **Vy:** Okay. Have a ritual cash water walk at this point. So and then it's to everyone else.
+- **Vy:** Can probably talk for us to get a little closer. I say we go guns blazing as long as we can see that there's not hostages collateral damageable. That's a word. Trust. Trust. Okay. My understanding is that the cave is due this direction.
+- **Vy:** Does bulldozer walk on the water, or do I have to carry him? There's creatures. So I think wait. Is he not.
+- **Vy:** One point slashing damage.
+- **Vy:** They make holes in the bottom and the ship go down. You toss people in the water and they die from environmental damage.
+- **Vy:** I use my echolocation power to find all living beings within this cave?
 - **GM:** Right. Vy goes in. Bam. The door was unlocked and unlatched. Sure. Let's see let's just see how, how much you, kick this door, how badly it hurts the door. 21. Boom. Resonating thud, as you kick it.
-- **Jeff:** I use tank. Oh. Very spacious quarters.
+- **Vy:** I use tank. Oh. Very spacious quarters.
 - **GM:** Very spacious quarters here. You may place your tokens under near the chandelier. You see as you as Vy kicks the door in, there are a massive individuals. You see two of the spiky entities that escaped you yesterday that are standing side by side with the remaining crew of the salt dog and sitting in the captain's chair kinda lounging, not even seeming very startled by the kick. You see, Ma's Terrell. Greetings, adventurers. Greetings. I must say I'm glad that you took me up on my offer of hospitality.
-- **Jeff:** Well, the doorman didn't wanna have a conversation, and that's like a knockdown on hospitality.
-- **Jeff:** An impressive builder on standby.
-- **Jeff:** That you really like teddy bears.
-- **Jeff:** You have a girlfriend?
-- **Jeff:** I'll roll. I probably won't do 12. I've.
-- **Jeff:** Yeah. Objective. Oh, shit. I got a five, so I'm like, blood?
+- **Vy:** I'll roll. I probably won't do 12. I've.
+- **Vy:** Yeah. Objective. Oh, shit. I got a five, so I'm like, blood?
 - **GM:** 265 and. Okay. I will say that yeah. Vy, you heard blood and you're like, wait, what? And that's about as far as you get. Jeff, you do know just from your from your training as a cleric, and you would have some knowledge of the hells there, that there is some kind of war that devils are obsessed with called the blood war, but that's about as far as you get. So you know it's an ongoing conflict. Theren, you do know of this blood war, which is an ongoing war between the devils and the demons. Just a constant slaughter back and forth between them, between the two different factions, which they are different. Surprise. Surprise.
-- **Jeff:** What is the agenda?
-- **Jeff:** If there's a blood work going on in hell and he's here pillaging for fun, isn't that, like.
-- **Jeff:** Is he distracted enough with this banter that I.
-- **Jeff:** Alfred, come to my former.
-- **Jeff:** Information. Oh, no wing formation. We got we got Protect Alpha. Silly ass Scott makes me think he has, like, another thing on him.
-- **Jeff:** What have I? No. Here, I'll do a history check.
-- **Jeff:** Got a 13.
-- **Jeff:** I don't think I've ever read one in my life, but.
-- **Jeff:** And as any good Chicago detective will tell you, home books don't be approved.
-- **Jeff:** Eye tentatively raises her hand.
-- **Jeff:** So mama was sleeping. You wanting to cuddle her, or do you look?
-- **Jeff:** Do those stairs go?
-- **Jeff:** Get everyone back, though. We only saw at least, like, four people out of the nineteen week.
-- **Jeff:** Do you have the contract that we should The table. I'm side of Micah and Jacob. I obviously said that I need to accent one of my parent.
-- **Jeff:** Only some part had a way to read all I have to touch it. I'm scared if I touch it.
-- **Jeff:** If I touch it, does do I sign it?
-- **Jeff:** I will touch it so I can read it.
-- **Jeff:** Well, I think that's shortsighted, and he should have to be our servant for longer because I bet Vy can get most of my own style.
-- **Jeff:** No. No. It's just me asking a million questions. What's declared hostility?
-- **Jeff:** So that is short is caves.
-- **Jeff:** Oh, so it's even unintentional damage.
-- **Jeff:** He gets drunk. How do we know he's in there? I'm not always in my home. I'm out of my home a lot. So now.
-- **Jeff:** I whisper to Theren? Why does he only have to serve nine days, but we have to serve for eternity?
-- **Jeff:** Even from the main slot, theoretically, he can just send other lieutenants of, whoever the general is because they're not part of his crew.
-- **Jeff:** Don't know if I'd rather piss off a god or piss off a devil. Guess, lieutenant Majdrel, in your understanding, if we were to steal this item successfully, would the god not give out retribution to us as well?
-- **Jeff:** The god of knowledge won't know it's gone is the sentence you tell me.
-- **Jeff:** And you believe the word you've and you believe these words you've spoken.
-- **Jeff:** Well, this meek mortal man is the one who needs to steal the thing. Male. You know?
-- **Jeff:** I interest you in some refreshments? Can you take a ration?
-- **Jeff:** Fried meats, some bread, fruit, things of that nature.
-- **Jeff:** My most important item.
-- **Jeff:** Is glimmer turning any colors?
-- **Jeff:** I just have a question. Be gonna be alive in nine weeks. Anyone's guess, honestly. Like, if we die before nine weeks is off, we fail the contract? I'm just saying we have to go against multiple, like, fake god bullshit coming up. Yeah. True. If I die, don't want my soul automatically.
-- **Jeff:** Can we have a pause in there that if we die trying, it still counts?
-- **Jeff:** This is where I really spent the nine weeks, nine days versus eternity thing. If we sign this, we are giving it our best effort to get this for you within nine weeks. And you're against a god, mind you, and you say it's not okay that we can't die trying.
-- **Jeff:** Mean, according to this contract, though, there is no downside in this for you. So why would we put our souls as collateral if we can't even die trying?
-- **Jeff:** Because it requires you to be obedient for nine days, and it can't even hurt you. But you have our soul for eternity. Oh, I am so scared.
-- **Jeff:** And why can't you get the book?
-- **Jeff:** But you don't seem afraid of dying at all, so why does it matter.
-- **Jeff:** I see. And if this deity were to find out you are paying people to get his book from him,
-- **Jeff:** Many people on a first name basis with him?
-- **Jeff:** That's fair. So.
-- **Jeff:** I agree. This contract feels extremely one-sided. You put the idea of maybe possibly being demoted and having to be nice for nine days up for collateral for my soul in an impossible task, and you say that is a contract.
-- **Jeff:** Bobby there. You'd be or would you be willing to be subservient forever?
-- **Jeff:** Oh, you just mentioned to me that my lifetime is inconsequential to you, you could be subservient for my lifetime, and it would be nothing compared to you. Very quiet.
-- **Jeff:** There a minimum time on that? Are you just like, you're gonna kill us day zero, or, like, how are you how are you planning that one out? But he can't hurt us. He can't? I mean, that he can't ask very nicely for his general too. Like, inboard. If I destroy the cave, it destroys him. You're still, like, an accomplice to the murder. So, like, that still associates you.
-- **Jeff:** Guess if he killed one of us immediately, he wouldn't be a servant because not all three of us are alive.
-- **Jeff:** Bag of holding would be nice.
-- **Jeff:** Olha o cabo.
-- **Jeff:** I want the true story behind the teddy bear. Have the thing that you're protecting.
-- **Jeff:** Protecting something here, which we even prefer. Can I have that thing?
-- **Jeff:** Yell, ask for all the gold in the room.
-- **Jeff:** I could have gotten magic items that I don't acknowledge. Yeah. I want a magic item I don't have to attune to. Wait. Do you have do you have a magical item that increases AC?
-- **Jeff:** Is the what is the best magical item you can give me that increases AC?
-- **Jeff:** I already had a cool shield. Are there plus, like, three rings or something? I mean, it technically could be plus three armor. Oh, is that.
-- **Jeff:** Had that with as the monk that one time you gave us magical items.
-- **Jeff:** I'm not AC. Well, technically, cloak, which is I'm down for cloak of displacement. I mean, that's not AC in creative.
-- **Jeff:** What do you mean? Are you telling me a monk with a cloak of displacement was hard to attack?
+- **Vy:** No. No. It's just me asking a million questions. What's declared hostility?
+- **Vy:** So that is short is caves.
+- **Vy:** Oh, so it's even unintentional damage.
+- **Vy:** I just have a question. Be gonna be alive in nine weeks. Anyone's guess, honestly. Like, if we die before nine weeks is off, we fail the contract? I'm just saying we have to go against multiple, like, fake god bullshit coming up. Yeah. True. If I die, don't want my soul automatically.
+- **Vy:** There a minimum time on that? Are you just like, you're gonna kill us day zero, or, like, how are you how are you planning that one out? But he can't hurt us. He can't? I mean, that he can't ask very nicely for his general too. Like, inboard. If I destroy the cave, it destroys him. You're still, like, an accomplice to the murder. So, like, that still associates you.
+- **Vy:** I could have gotten magic items that I don't acknowledge. Yeah. I want a magic item I don't have to attune to. Wait. Do you have do you have a magical item that increases AC?
+- **Vy:** Is the what is the best magical item you can give me that increases AC?
+- **Vy:** Had that with as the monk that one time you gave us magical items.
 - **GM:** I feel like my DM would have a heart attack if I if my monk got a cloak of displacement. He's already so hard to hit. And even when you hit, he can just turn right around. And then Vy, you want knowledge on the teddy bear.
-- **Jeff:** Are you sure? I want the ability to ask five questions about items in this room and get the truthful answers. And then I have a DM question. Is stealing from somebody an act of hostility? Scribbler got that. Right?
-- **Jeff:** Is opening a door at Hacksaw on Active Hostility?
 - **GM:** He will agree to that. He will show you and describe to you the items. Think of all of these, the one I'm gonna struggle with most is probably Vy's question. I've got there's a there's a lot of trinkets on his desk that I'm gonna have to come up with some backstory to. Like, what if she has something the thing of room in the corner. I've gotta come up with a whole history where it was brewed.
-- **Jeff:** You don't want do you wanna specify that it's not gonna be. 765.
-- **Jeff:** Or you can hit him with a he's a man. Hit him with a he can choose two, but the third one has to be random. So it's probably gonna be 76, but then it could be 7 6, like, 1.
-- **Jeff:** Hey. You got I don't know. You got inspiration, maybe?
-- **Jeff:** No. He said it got cocked. Like, he couldn't read it, so then he rerolled, and then he got.
-- **Jeff:** Specify that one too because then you can randomize that. If he chooses seven, specifically, he can lowest number you can randomize is five.
-- **Jeff:** I think that was good.
-- **Jeff:** Can I actually real fast, I was rereading your thing? You use his two times in a row at the end, and, technically, it doesn't clarify which his is his. So I don't want.
-- **Jeff:** A grammar not be to be like, well, technically, Theren is selecting one of his Theren's possession. Oh, wait. Technically, we're being real semantic here. You don't you didn't specify that you get to choose one of the items from among those, like, From among the three shown.
-- **Jeff:** I would hate for to talk to and be like, so how can I get out of this, man?
-- **Jeff:** So, like, what? Like, a month in?
-- **Jeff:** Also down to sign for the start of next session and just more like, I have no problem signing now. It's more just like a, if there's no harm, I'll get away. Perfect.
+- **Vy:** Hey. You got I don't know. You got inspiration, maybe?
 
 ## Session 4-30-26
-- **Jeff:** Feel good. I read it. I reread it before.
-- **Jeff:** I guess, before we jump into it, and maybe we can do this in character if you want, but I did have a clarifying question about what it means to fail the contract.
-- **Jeff:** It was specifically around. Paragraph three. It just says, should any member of the party fail to uphold their end of the deal? Their soul, whatever. And the wording before was, like, if anyone dies, which I thought was weird. But now, technically, if someone dies, are they good? Because, you know, they themselves didn't fulfill their end of the deal because they died, but also the deal was still fulfilled, question mark.
-- **Jeff:** I appreciate it.
-- **Jeff:** Anonymous bat highlighted paramour.
-- **Jeff:** Write it in blood.
-- **Jeff:** Okay. I'm gonna Jeff will sign.
-- **Jeff:** Also find the Word documents. I don't know if you were intending that.
-- **Jeff:** Oh, it's telling me it's You can't do that. Well, yes. I see that now.
-- **Jeff:** Fancy. Wait. Hold on. I can Oh, okay. Everybody else.
-- **Jeff:** I have question for DM, and I don't know if it's Jeff's role. But is it if a contract like this, the intent or the name that got signed? Is the, like, contract the infernal contract that we just signed, is it the intent, or is it the name that got signed? Technically, Jeff signed that contract. Jeff is fake.
-- **Jeff:** Didn't realize there was blood. I thought and yeah. Gotcha.
-- **Jeff:** Can't today. No more baby dolls today. It's a can. That's true. Okay. Terrifying contracts. Technically, bulldozer and glyphosine con.
-- **Jeff:** Ah, catches it, hopefully.
-- **Jeff:** The contact domain?
-- **Jeff:** His so his name is Zam. It was something before?
-- **Jeff:** Yeah. I get that it's now, but what is it before?
-- **Jeff:** So if all three of us wanted to visit at the same time, can we put the coin under one pillow and then share? 어 어떡해?
-- **Jeff:** What's new? Nightmares? Everything's out. Everything's out there.
-- **Jeff:** Which I'm assuming They didn't they'll let us have back.
-- **Jeff:** Bye. I can't wait to hear about your teddy bear. Hope you find your day out.
-- **Jeff:** Me and my whole.
-- **Jeff:** The on the way out? Never talk to me or my son or my son again.
-- **Jeff:** Yes. I wanna know what's up these stairs.
-- **Jeff:** So, as an adventurer, my livelihood is to, you know, explore unexplored areas and to go where I'm not supposed to. So by blocking my path, there, in essence, sorry. What was the exact wording? Impeding my livelihood.
-- **Jeff:** Glad that we had this conversation from 400 feet away.
-- **Jeff:** Was yeah. I was on my way over. I'm assuming I was, like, Jewish.
-- **Jeff:** Forgot this salt dog. This is a badly rendered.
-- **Jeff:** Did you say burning heart. What is.
-- **Jeff:** Okay. Can I tentatively. Get to, like, here and investing. Yeah. I was gonna say, like, what the heck am I looking at?
-- **Jeff:** Where's, where's Theon with his legends lore when I need him? With his legend lore.
-- **Jeff:** Really monitor.
-- **Jeff:** I'm assuming, like, the huge ass wings wasn't trying to hide. I was like, yeah. This is way more on point for the decor of a, devil. It beats out the teddy bear.
-- **Jeff:** I don't not like it. It's not my taste. You did you wanna explain it at all? Or.
-- **Jeff:** Is it glowing? It's on fire. Right? But is it right? I was more implying, is it, like, on fire, regular fire, or, like, magical fire? I'm assuming magical. I don't know if I can tell.
-- **Jeff:** I don't know. Maybe they just got, like, a, like, a campfire underneath it that they just stoke constantly.
-- **Jeff:** You're not a devil. Well, you can always cricket, fam.
-- **Jeff:** What? Go back to your other.
-- **Jeff:** Oh, interesting. So you're explaining to me how this heart is, sorry. Hold on. I gotta be back forwarding here again. You're telling me this heart does not belong to a crew member of the Hellraiters?
-- **Jeff:** I think we're good to go. I will start heading back to the salty dog. It's been a hot moment since we played, but I am 90% positive we entered on water walking with zinc last.
-- **Jeff:** So I'm assuming it's still going?
-- **Jeff:** Okay. Yeah. I'll because they have what about quickly, and then get through that.
-- **Jeff:** I don't know. It's like a it's a slow meander, but, like, slightly hurried slow meander.
-- **Jeff:** Thought we have to have.
-- **Jeff:** I, honest to God, don't know any other way to refer.
-- **Jeff:** Can I, out of character, just ask, is it Augma? No. Is it Augma? Okay. Okay. Thank you. I'll be sure to try and forget that immediately again.
-- **Jeff:** I was gonna say, you said Arian. Is there a way we can I'm assuming we're gonna head out on the boat. Is there a chance, Jacob, that we can pop out to the high level? Thank you for understanding my. God bless.
-- **Jeff:** Question for you. How big is boat and how wide is this waterway?
-- **Jeff:** I would like to turn to sir and be like, sir, your life's goal has just been completed. After several generations of searching for this treasure, you have found it. We are actually on a quest to find more pieces of this treasure that look just like this. And if you want to join us, we need to get to. Area in which we can use your boat to get down the main waterway and would save us so much time. What? And you would be a hero. It say what it's saying? I does it say Yeah. It should. I would have.
-- **Jeff:** Will pay you hands too either way.
-- **Jeff:** I'm down. I'm always down for gloating. I get to see Roxy? Levi's down.
-- **Jeff:** I see.
-- **Jeff:** Look like a butterfly.
-- **Jeff:** Can't cast that. So and Vy probably means it earnestly.
-- **Jeff:** It was uneventfully one day in, it doesn't.
-- **Jeff:** I'll give him a little.
-- **Jeff:** I'd like to open my Yeah. But very delicately because I wanna keep it dark.
+- **Vy:** I guess, before we jump into it, and maybe we can do this in character if you want, but I did have a clarifying question about what it means to fail the contract.
+- **Vy:** Okay. Can I tentatively. Get to, like, here and investing. Yeah. I was gonna say, like, what the heck am I looking at?
+- **Vy:** Is it glowing? It's on fire. Right? But is it right? I was more implying, is it, like, on fire, regular fire, or, like, magical fire? I'm assuming magical. I don't know if I can tell.
+- **Vy:** Question for you. How big is boat and how wide is this waterway?
+- **Vy:** I would like to turn to sir and be like, sir, your life's goal has just been completed. After several generations of searching for this treasure, you have found it. We are actually on a quest to find more pieces of this treasure that look just like this. And if you want to join us, we need to get to. Area in which we can use your boat to get down the main waterway and would save us so much time. What? And you would be a hero. It say what it's saying? I does it say Yeah. It should. I would have.
 - **GM:** Yes. You delicately open this, Jeff, and you see that this is a letter addressed to you from Rudeus, who is the one who's kind of acting as the head of Petersboro while you're gone. The gist of the letter is saying that your father's abode has been repaired and restored and is ready to accept visitors and that you have a meeting with your new housekeeper, a woman by the name of Maggie. Vy, as you unfold your Pegasus, you see this is addressed to you from Newton, thanking you for your suggestions for him to meet with Nary, and that they have patched things up and would like to meet with you discussing a very important something very important with you. Sarah, as you unfold your owl, you notice there is a, through magical means, an untampered with ticket within. This letter is addressed from your mother, which talks about how they have been in negotiations recently with Bravois as they have a cross continental airship skyline that they are starting to open up. This is a master ticket which allows you in up to three. Others to make a round trip between Stefan and Harriet.
-- **Jeff:** Oh, it's over here. I see it.
-- **Jeff:** Oh, thank God. That means we don't have to get near those mountains where my ex is. I don't have to talk.
-- **Jeff:** That's fair. I don't have to see the king of thieves and talk to him. Oh, no. I know.
-- **Jeff:** Sir Quackarton.
-- **Jeff:** I don't know my mom. That childhood trauma.
-- **Jeff:** It's like, wait. Spoilers. I don't know if we, I think the plot line dropped, but I remember at one point, Chris, the character's family was, like, in, like Mortal danger. Mortal danger, and then all of a sudden, it was just like, it was gross.
-- **Jeff:** I need to talk to Newton when we get to, Petersburg. I need to talk to Maggie. Os Mags! Olha que lindo.
-- **Jeff:** Would say let's do it now. I'm assuming it's gonna be more like astral projection, so we can do it on our way to Petersburg. Yeah. As long as I have a good fish supply that is not the work dock workers, bulldozer and glimmer.
-- **Jeff:** Hold on. Hold on. This is very important. Whose head is where? So, like, if we're looking at.
-- **Jeff:** How do I Yeah. A little star. So forehead so this is the pillow. Mind my drawing skills. Is that straight? You've cured a strong shape. I don't know what you're Up at the top. The top.
-- **Jeff:** Whose head's this one? That's a really big pillow. No. No. No. Like, who okay. My call sis on being the middle of the cuddle puddle.
-- **Jeff:** I want Stivy Blue.
-- **Jeff:** All very important.
-- **Jeff:** I rolled a nat one. It doesn't. It doesn't. It's only rolling it on Miranda's screen. And Refresh your page. That's probably. I got a 12.
 - **GM:** Twelve. Okay. Well, As you drift off to sleep, Vy, you were overcome by nightmares. They, however, are not nightmares of your own. A horde of glowing eyes across a burning backscape. Landscape, background landscape, charging at you. You or yourself are gauntleted with a large sword and a shield on your hand as you cut your way through swabs of enemies. As they begin to overpower you, you watch as they carry off faceless individuals. And while you don't get a glimpse of your face, you feel like these were ones who you were close to. And you fight these creatures for hours and hours and hours and hours. Meanwhile, Jeff and Theren. I was like, I'll have you roll. We'll make we'll make the chance really low. Natural one only.
-- **Jeff:** Oh,
-- **Jeff:** I'm not in this all of that.
-- **Jeff:** So I was hurt badly as a child emotionally, and so I have projected that to now protecting myself physically as an adult. And so it's my life's goal to have the most protection slash AC. So that is what I always treat my.
-- **Jeff:** I get a prize for that?
-- **Jeff:** Good shopkeeper. If an item has. Focus. How do I inspect and or acquire.
-- **Jeff:** I guess I might as well ask. How does one purchase.
-- **Jeff:** Hold off for now. Thank you. I'm never even remember. It's having that scary.
-- **Jeff:** Βρίξα από τα αψίδα. Yeah. I mean, it requires attunement is the problem.
-- **Jeff:** 아 아 아 아 아 아 아 아.
-- **Jeff:** I've been told.
 - **GM:** Though you slept terribly, Vy, you do still gain the benefits of a long rest.
-- **Jeff:** Do we get a long rest? Or is it No. No.
-- **Jeff:** Vandaan was a vol. Γεια μωρέ! Preciso. You all not have the same nightmare that I did? I actually had a really cool dream about a shop. What was in the shop? What was the shopkeeper's name? Now Lawrence or something along those lines. Well, if it's down, it's what was it?
-- **Jeff:** Now something or something along those lines?
-- **Jeff:** Really hoping for colored macaroni. They all look the exact same.
-- **Jeff:** If I squinted really hard, does one of them look like a flower?
-- **Jeff:** That's how Vy operates. Oh, look. That one has a flower. I'll take that one. Guess I'll take it. The other one is other.
-- **Jeff:** Yeah. No. I was slaughtering all night long. Was it was it fine? No. Had this vague feeling that I knew them.
-- **Jeff:** It's really dark. Did you win? I didn't die. That's good. That's. Play goldfish with the fish people.
-- **Jeff:** I know a person. I'll see if I can, get us a deal.
-- **Jeff:** Hold up. One is coming. Okay. Go. No. There's one in the bed. It's coming. Go. Is trying to plant flowers, and the bunnies are really excited for that.
-- **Jeff:** And this is why we have a problem.
-- **Jeff:** It burned, didn't it?
-- **Jeff:** Have Brian find Rudy's. Want to check-in on Rock, and then I'm gonna head to.
-- **Jeff:** Oh my god. I didn't realize the old lady. Got it. I just bet. It's a little crow who's holding her up.
-- **Jeff:** Young lady van jullie doen.
-- **Jeff:** Good or bad. Good or bad.
-- **Jeff:** Okay.
-- **Jeff:** You have any work needs? How are you as an employee?
-- **Jeff:** Can you give me an example of you working together on a team with someone you didn't enjoy work.
-- **Jeff:** Wonderful. Since Rudy has recommended you, I believe you will automatically pass with flying colors, but you now get an a plus for being able to think a little bit on.
-- **Jeff:** I will take a couch.
-- **Jeff:** I will put the crumb down. Maybe I'll hand. I'll give Maggie a. A ration so that she can give it to.
-- **Jeff:** Wow. The best employee. Start got started before they were hired.
-- **Jeff:** Will do. Thank you so much, man.
+- **Vy:** Do we get a long rest? Or is it No. No.
 - **GM:** You're welcome. Over to. Over to Vy. Let me see. Do I have the map there?
-- **Jeff:** Olarak da bol bol bol bol.
 - **GM:** That's a liar household. That's alright. You go to Roxy's. House. And you see a note is attached to the door, and it's addressed to you. You open it, and it reads, Vy, I had to go out of town to grab some materials for my grandmother. I will be back within a within a day, a day or so. Please use this house as lodging, but I'll see you soon. X o x o, Roxy. Danutes, Mr. Scamander.
-- **Jeff:** Do you? Yeah. Ah, okay. Not oh, I'm sorry. I'm seeing myself in pulled over. Oh, I'm drawing that. Jeff's got a black screen. And I have I'm on a on a little walkway, and there's a lot of black.
-- **Jeff:** Oh, boy. I better head in.
-- **Jeff:** Those are you can go play with Ruby if you want.
-- **Jeff:** I am.
-- **Jeff:** Thank you. How's everybody doing?
-- **Jeff:** Didn't sleep the best recently, but I'm okay.
-- **Jeff:** We'll see. Probably going on an airship.
-- **Jeff:** Main character's name of fantastical beasts and where to find them? Newt. So Vy is becoming Newt? Yes. And this is Newton. It's a little on the nose. Yeah. Yes.
-- **Jeff:** Is what I. Have a free taste full of monsters. This is gonna go Nothing could go wrong. Yeah. Nothing is gonna go poorly with this.
-- **Jeff:** Would love to get some dinner.
-- **Jeff:** Still don't get the shards if he died. There's this kind of holding.
-- **Jeff:** Useful.
-- **Jeff:** Merhaba, nasılsın?
-- **Jeff:** I'm ringing it the other way around. In mine, it says that you don't get a bonus action, the new one, and that the legacy issue.
-- **Jeff:** That's wild. He also can't speak.
-- **Jeff:** That wait. Does that take crying away?
-- **Jeff:** No. It's cries. I thought it a reaction. No. It's cries. You can't cry. Mean, you can cry. You crack up.
-- **Jeff:** Just from a map standpoint, how far away is he from where? Because theoretically, this is turn 3 of a 150 feet. So I don't know how big, like, Petersburg.
-- **Jeff:** We all had a couple.
-- **Jeff:** The twenty first would work better for me than the twenty eighth, but.
+- **Vy:** Is what I. Have a free taste full of monsters. This is gonna go Nothing could go wrong. Yeah. Nothing is gonna go poorly with this.
+- **Vy:** Just from a map standpoint, how far away is he from where? Because theoretically, this is turn 3 of a 150 feet. So I don't know how big, like, Petersburg.
 
 ## Session 5-21-26
-- **Jeff:** Happens your new role is zero for investigation?
-- **Jeff:** Have a clarification question. So is just Darren glass, or is his clothes, swords, etcetera, also glass?
-- **Jeff:** Direction is this coming from? Oh god. I'm sorry. I have to be we I'm so sorry on. Resgate me faltar no well, Grazi.
-- **Jeff:** Are you doing the runners at the Still May? Or is it just like an hour? Do I recognize that this is, like, Erin's owl, or is this just a owl?
-- **Jeff:** Oh, no. It's a thief owl who was stolen from Theren. Interesting. Okay? Okay. I, like, hold out my hands to see if you'll drop the bag into my hands. Hey, sir. I have some bad. Need to speak OWL.
-- **Jeff:** Success. So I need to I can I can I can take out a wrap?
-- **Jeff:** I would assume at this point, I would I would figure out that, like, something is wrong. Do I know where Ferri went? Because I feel like I left first, so I wouldn't know that. So I always know where Vy went if I. Well, I have a nagging suspicion that Vy is with, proxy if I understand character. Também me arrasagro. I'll head back to the town to try and find Roxy and or, god, Rufus, the Rufus, mayor, and or. Yeah. I was talking.
-- **Jeff:** Thank you, Gladys. And I love you so much, but just know that my bird's better than your bird. Mine brought me a bag of holding.
-- **Jeff:** And I guess with that, I will start heading back to the town question mark.
-- **Jeff:** So I would probably heading back towards Roxy, but on the lookout for Rudeus and or guard captain.
-- **Jeff:** Go up to him and be like. Captain Bartholomew, I can see that you are having a good time with the celebrations and the end of the festival, but, I think something is wrong. I have never once in my seventeen years of traveling with parent. Seen him without his owl and or his treasure. Man's a dragon or damn near a dragon. So the fact that this owl that I'm assuming is still kinda, like, circling over me, is the fact that his owl is here with me means something must be terribly wrong. Do you know where Vy, Roxy, Rudy is, or anyone who could help is or anyone who knows where Theren went?
-- **Jeff:** Question to you, DM and d and d. Does alcohol and or its effect on a, like, imitation count as a poison that can be cured with lesser restoration?
-- **Jeff:** Hell yeah. I'm gonna lightly slap him across the face casting lots of restoration and be like, damn it, man. Get yourself together.
-- **Jeff:** Evet.
+- **Vy:** Happens your new role is zero for investigation?
+- **Vy:** Have a clarification question. So is just Darren glass, or is his clothes, swords, etcetera, also glass?
+- **Vy:** And I guess with that, I will start heading back to the town question mark.
+- **Vy:** Question to you, DM and d and d. Does alcohol and or its effect on a, like, imitation count as a poison that can be cured with lesser restoration?
 - **GM:** Was just trying to relax. Do you know how many more drinks I'm gonna have to buy in order to get back to that state? Ugh. Sorry. He went to see someone named Jivins, I believe is the name that he said within the abandoned district. I assume you know him. The caretaker, Newton, I believe was his name, wanted to see Vy for something. He had to send a letter out a few days ago.
-- **Jeff:** Oh, god. There is. It's highly likely that something happened to Baron while he was visiting Jim. That was. If they might both be in danger at this point, Can you. Get the guard together, and we can rally towards wherever they went. You said some board district. I didn't hear. Abandoned.
-- **Jeff:** As the son of the king.
-- **Jeff:** I'm gonna go look for Vy very quickly to see if I can see where. This letter is being sent from. Is there a post office and maybe we can meet in the town square?
-- **Jeff:** Oh, I yes. Gotcha. Sorry. Yes.
 - **GM:** So find Newton here, and he, like, takes a pad of paper and scrolls on it, the address, head to Newton and collects check up check up on Vy. Again, I'll gather I'll gather who we can spare from the from our forces and bring them in with to you. Meet in the town square.
-- **Jeff:** Agreed. And if you if you see Rudeus, maybe let him know. Because as you've mentioned, if something has happened to Theron, something dangerous could be afoot for the town and its people.
-- **Jeff:** Guess, with this being my hometown, I would understand where this letter is taking me.
-- **Jeff:** Well, I for sure doesn't know where the poor district and or this letter is.
-- **Jeff:** God. And we have our earrings of communication theoretically. I it's 500 feet, which is obviously not a lot, but theoretically, I should now advise within 500 feet of me.
-- **Jeff:** SOS. Why?
-- **Jeff:** Oh, I guess I have fuck. I have sending. I am you know what? We're all good. It's fine. We're gonna we're gonna continue down the path we've gone down. Oh, you sending as a backup if things go wrong.
-- **Jeff:** Hey, Terence. Everything is fine, guys. We're good.
-- **Jeff:** Okay. And then I'm gonna guess walk up to a door is knocking a thing in this world.
-- **Jeff:** Yes. So I'm gonna no. Wait. Can I? Walk through the door. I mean, it's not a real door, is it?
-- **Jeff:** Fair enough. No. I'm gonna I'm gonna knock, like, two hardy knocks and then enter. And then get a little bit started when there's, like, seven people in front of you. Yeah. Oh, excuse me. I'm sorry. I was expecting only two, actually. Just barge into people's homes here? I know you, like, grew up here, but that's wild, man. We are old friends probably, I think. Either way, I think we're in a bit of a small emergency. Just got done with the merge. Well, So what happened was is I was out at my rental cabin. I was having fun hanging out with Gladys, and she was telling me about her many questions already. Nose, and she was having, like, a pain or something like that. And she was really nice. Then she gave me this, like, dimensional pouch that, you know, lets me talk across planes of existence and, like, transfer money or something like that. And we can, like, give each other super overpowered items through that, and it won't, like, break the campaign later in the future, but it's fine. I am about No time for questions. Anyways, at that exact moment, a silme, I think I know the name of this bird. Assuming it's been said out loud before. Theren's owl came up to me holding his bag of holding looking frazzled. So I don't know about you, but I have never seen Theren without his treasure hoard and or a Sylhet. So something I believe went terribly wrong. After talking with. No. I can't remember the fake name we gave him ten minutes ago.
-- **Jeff:** After talking with Zerek, the town guard captain, he mentioned that Theren went to the, like, trap district or something like that alone with Jibbons. Jibbons is here? That's what I said. In the trap district. The trap. Yeah. In the in the in the obvious trap district, I think it's called, like, verbatim. It's like it's called, like, if you go here alone, you get got district. Why would why would bro have Honestly, it was probably back when it was, like, taken over by a cult. Like, it may have just, like, not translated correctly from, like, the astral or whatever the heck that cult was from, but it just stuck, I think. But I'm not positive that Farrand just didn't know that was the name of the district, but I think he got. Well, how are we how big is the dish? How hard is it gonna be to find him? You grew up here. How big is this Giggott dish. By the way, everybody, this is Jeff. He's one of my traveling companions. There is apparently missing. Have Jeff, this is every.
-- **Jeff:** He's our other long term companion. We're meeting up with Partholomew in the city district to go look through the trap district with some guards if you have any insight.
-- **Jeff:** That's a good call. I guess you should, given the name of the district. Okay. Well, I guess I need to get going real fast, Newt. Are there any books I need to take to understand these books.
-- **Jeff:** I grab a suitcase, and I say, okay. I guess, bye for now.
-- **Jeff:** You bet. Keep Ruby safe. Don't worry, Newt. Your expertise will come in handy in the fight against the dark lord.
-- **Jeff:** There's no reason to threaten.
+- **Vy:** Fair enough. No. I'm gonna I'm gonna knock, like, two hardy knocks and then enter. And then get a little bit started when there's, like, seven people in front of you. Yeah. Oh, excuse me. I'm sorry. I was expecting only two, actually. Just barge into people's homes here? I know you, like, grew up here, but that's wild, man. We are old friends probably, I think. Either way, I think we're in a bit of a small emergency. Just got done with the merge. Well, So what happened was is I was out at my rental cabin. I was having fun hanging out with Gladys, and she was telling me about her many questions already. Nose, and she was having, like, a pain or something like that. And she was really nice. Then she gave me this, like, dimensional pouch that, you know, lets me talk across planes of existence and, like, transfer money or something like that. And we can, like, give each other super overpowered items through that, and it won't, like, break the campaign later in the future, but it's fine. I am about No time for questions. Anyways, at that exact moment, a silme, I think I know the name of this bird. Assuming it's been said out loud before. Theren's owl came up to me holding his bag of holding looking frazzled. So I don't know about you, but I have never seen Theren without his treasure hoard and or a Sylhet. So something I believe went terribly wrong. After talking with. No. I can't remember the fake name we gave him ten minutes ago.
+- **Vy:** He's our other long term companion. We're meeting up with Partholomew in the city district to go look through the trap district with some guards if you have any insight.
+- **Vy:** I grab a suitcase, and I say, okay. I guess, bye for now.
 - **GM:** Alright. You've gathered Vy, bulldozer will reluctantly stand up after headbutting gently headbutting Ruby, before kinda trotting along at your side, and you are heading to the town center.
-- **Jeff:** And then the air nine that got fired and it became the what other guy? I don't remember the name bad guy in Fantastic.
-- **Jeff:** Dark Lord Voldemort? It's not Voldemort. Tom Ridley?
-- **Jeff:** All I've got in my brain right now is Harry Potter, Papa Powell, so, like, that's not helping me. Stay safe, Everest. Snake.
-- **Jeff:** Maern! I'm Harry Potter. Harry Potter. On the ground. They're on the ground. You dumped them?
-- **Jeff:** Don't worry. He's here to help, guys. We're using Ransley just multiple times.
-- **Jeff:** Was Ransley the other guard from the execution?
-- **Jeff:** But there was just another guy. Like, it was a younger guy there too.
-- **Jeff:** Oh, there, it'll have to do. I think time is of the essence. So. Either I can lead the way because I know where I'm going, or you can, and we can head towards the empty district to try and see if there's something amok.
-- **Jeff:** Hey, Jeff. Did you talk to Istus:0.5? Oh, no. I can't because animal. Maybe you can get some additional information out of the bird that's hypothetically still following me. I'd like to cast with animals. Pass with animals. Walles it is them work? To dik as peak with houl.
-- **Jeff:** Yeah. Now I gotta find a cell name. 333333 it's still there.
-- **Jeff:** Syllen: What? Where's Theren? Why? Alright. Lead the way. Does speak with animal like, is she speaking, like, something I can understand and then it, like, translates magically, or does she now magically speak whatever language that Syllen can under.
-- **Jeff:** For the duration, you can comprehend and verbally communicate with, and you can use any of the influence act skill option. Don't know what the Most beasts have little say about topics that don't pertain to survival or But at a minimum, bees can give you information about by location whatever it has perceived past day. It's an elephant, then it remembers everything perfectly all of the time.
-- **Jeff:** What did were you able to speak with a semi guy? Yeah. She knows where he is, and she's gonna lead us there. Does she know what happened to him? Probably. Do you know what happened to him? No. Hey, Istilnik. What happened to Theren?
-- **Jeff:** That's right to know that if somebody said that he was to fly and find you, which also hurt. Rude. The one that can talk to you, and he sent you to Jeff. Hey. I got things done. Oh, shit. I couldn't respond to that. I'm sorry.
-- **Jeff:** Just started pointing at me and got offended. Right. She went, oh. I don't know what you said, but I'm offended. Right. Let's follow a Sylhne. Okay. Bartholomew. This owl will lead the way to where Jeffrey Therin is.
-- **Jeff:** I just wanna clarify that on the walk from Newk to here, I did summon Talwyn.
-- **Jeff:** That sounds about right.
-- **Jeff:** Well, it looks like Theren's another statue.
-- **Jeff:** Well, it looks like there's a turd on his head. O código é o que posso fazer?
-- **Jeff:** Did the goblin, like, creature say his name at all?
-- **Jeff:** Don't think Jibbons would be. Sounds like.
-- **Jeff:** I understand, I guess, as a clerk, what condition Darren's under.
-- **Jeff:** Okay. Yes. Can I. Walk up to Theren. Can I, like, have the guards walk up with us?
-- **Jeff:** Cool. And then can I cast greater restoration, I think, if I remember correctly?
-- **Jeff:** Was like, I'm waiting for, like, some, like, something.
-- **Jeff:** And I would just also like to point out, because it's gonna happen if he succeeds, I'm gonna immediately still rebarbs it because I can do that once. You use silvery barbs with counterspell?
-- **Jeff:** My day touch, means I can cast it for free once per.
-- **Jeff:** Yeah. Yeah. I I learned that lesson that way.
-- **Jeff:** Yes. Why?
-- **Jeff:** Wild turn of events, to be honest with you.
-- **Jeff:** Is Soundboard Plus? Did they change something?
-- **Jeff:** OBR account. Is this Albee Rodeo account? Do I need an account? Do I have an. I do have to just sign me out.
-- **Jeff:** Don't have so I need to be maybe does yours work? Oh, no. So it used to be there is, like, a little sound button where you can mute and unmute it, but now it says I need to sign in to out there, which I am working on. And I'm hoping that make it so that. Plays music. I've never actually gotten it to play me. So.
-- **Jeff:** I'm signed in with trust.
-- **Jeff:** I'm not wait. Hold on. No.
+- **Vy:** Yeah. Now I gotta find a cell name. 333333 it's still there.
+- **Vy:** Syllen: What? Where's Theren? Why? Alright. Lead the way. Does speak with animal like, is she speaking, like, something I can understand and then it, like, translates magically, or does she now magically speak whatever language that Syllen can under.
+- **Vy:** That's right to know that if somebody said that he was to fly and find you, which also hurt. Rude. The one that can talk to you, and he sent you to Jeff. Hey. I got things done. Oh, shit. I couldn't respond to that. I'm sorry.
+- **Vy:** Did the goblin, like, creature say his name at all?
+- **Vy:** Cool. And then can I cast greater restoration, I think, if I remember correctly?
 - **GM:** Das gehört in diesem Initiative, Vy:.
-- **Jeff:** I think it was our.
-- **Jeff:** You still have music playing?
-- **Jeff:** So it says you can play it during a scene and.
 - **GM:** Saying manual target type action. Three seven. Add. Boom. Okay. Well, I will just send you guys a link to the YouTube Artify thing that I'm currently listening to if you want to listen to it as well. Yeah. I'll look at it, and I'll see if I can get it ready for next session. Okay. I believe that's everybody slated in. Me just see. Did I make. Okay. Up first, this glass guy is gonna take a step forward. Vy, you got three attacks coming after you. This spear attempts to hit you. That is a dirty 20 to hit for the first one. A 22 for the second.
-- **Jeff:** We're all dying. This is it. This is how we.
-- **Jeff:** Congratulations. Three for three.
-- **Jeff:** The constant thing that I have to I failed. What happened?
-- **Jeff:** I'm going to swing at e.
-- **Jeff:** Oh, and try that one again.
-- **Jeff:** Anything to get out of your screen? No. Why would I have. I'm a tank. What? None of you. My spells, asses flashed, vomit sore bell, chaos, comprehend language, speak with a sore bell with. Bonus action. To bite.
-- **Jeff:** Have to find it again.
-- **Jeff:** 18.
-- **Jeff:** Bulldozer's also gonna bite.
-- **Jeff:** Vold on the roll ej. 22 to hip. 14 damn. Oh, wait. Max is gonna roll it.
-- **Jeff:** 9 plus 211.
+- **Vy:** I'm going to swing at e.
+- **Vy:** Vold on the roll ej. 22 to hip. 14 damn. Oh, wait. Max is gonna roll it.
 - **GM:** 11 points. And what kind of damage is that? 11 piercing, taken. At the end of your turn, Vy, give me another constitution saving throw, please.
-- **Jeff:** Is this a disadvantage?
-- **Jeff:** Yes. But I, as a cleric, understand what's happening to Vy, I guess.
-- **Jeff:** Dirty 20.
-- **Jeff:** Because I'm gonna be like, running is a free action, everybody, and I feel very outnumbered here.
-- **Jeff:** Restraint. Oh, you said VOD. I thought you said you could run, and I was yeah. So, yeah, on that note, though, I'm gonna hopefully.
-- **Jeff:** Something k. So I know k. I'm gonna cast. Dispel magic at fourth level. Theoretically, I know it's a magical effect that's restraining by. So. It's running there.
-- **Jeff:** You choose one creature, object, or magical effect within range. Any ongoing spell of third level or lower on the target ends. For each ongoing spell, fourth or higher on the target, make an ability check using your spellcasting DC. On successful check, the spell end. And then I cast it at fourth level. So theoretically, anything fourth level or lower immediately ends, and the DC is.
-- **Jeff:** It does it can target magical effects.
-- **Jeff:** Does the DC not change when you upcast it? It's still, like, wide?
-- **Jeff:** It doesn't say anything about it on D and D Beyond, which I'm assuming is the new stuff.
-- **Jeff:** If that's wrong, though, you get fucked.
-- **Jeff:** I'm assuming it's just yet rolled 20. Chance we have a heroic. Heroic inspiration?
-- **Jeff:** No. I don't, which is I just I'm not used to Not having not have.
-- **Jeff:** No. I just rolled a two, but I don't know if it get and, obviously, I don't think a two is gonna make it there.
-- **Jeff:** I guess I will just bonus action. Nothing, actually. Nothing. Don't have bonus act that aren't spells.
-- **Jeff:** Have not. That's fine. Okay.
+- **Vy:** Is this a disadvantage?
+- **Vy:** Something k. So I know k. I'm gonna cast. Dispel magic at fourth level. Theoretically, I know it's a magical effect that's restraining by. So. It's running there.
+- **Vy:** You choose one creature, object, or magical effect within range. Any ongoing spell of third level or lower on the target ends. For each ongoing spell, fourth or higher on the target, make an ability check using your spellcasting DC. On successful check, the spell end. And then I cast it at fourth level. So theoretically, anything fourth level or lower immediately ends, and the DC is.
+- **Vy:** It does it can target magical effects.
+- **Vy:** I'm assuming it's just yet rolled 20. Chance we have a heroic. Heroic inspiration?
+- **Vy:** No. I just rolled a two, but I don't know if it get and, obviously, I don't think a two is gonna make it there.
+- **Vy:** I guess I will just bonus action. Nothing, actually. Nothing. Don't have bonus act that aren't spells.
 - **GM:** Are under one of those effects. DMG, page two fifty two. When two or more game features have the same name, which this does, only the effects of one of them, the most potent, apply. So that is my fault. So I am taking that one away, Theren. You also I'm gonna give you because mistake, and I made that mistake in the last session, you have a failure but also a success. Vy, you're gonna go from one failure, one success to one failure, two successes. That is a my bad. So you can only be under one of these effects. You don't get immunity to it, but you're only under one of these effects at a time. That is my bad. I apologize. It a lot easier for me to keep track as well. Guard c is gonna go. Five, ten, fifteen, twenty. It's gonna make a couple of attacks against. Glass person, that is a 13, so that misses. Six points of damage. Last but not least, Theren, at the beginning of your turn, please go ahead and give me.
-- **Jeff:** Know I know if there is down, but.
-- **Jeff:** Well, the nat one and the nat 20, so that's fun for me. Disadvantage. Love that day. Let that one go down in history. Alright. 25. This is gonna get infused from my drape. So eight. And one light.
-- **Jeff:** Bonus action. I'm Amanda Tolwin to lighting. So going to. Munch that guy.
-- **Jeff:** Not restrained.
-- **Jeff:** Boldoser's Ganavides? 19 plus fours.
-- **Jeff:** Eight piercing.
-- **Jeff:** Someday, you'll have to give me glimmer stash.
-- **Jeff:** Yeah. Sorry. I was deciding between two different. Let's just start off with this because I'm gonna do it either way. I'm going to bone word at low. Everyone on r four.
-- **Jeff:** Well, I cast fifth level spell, mass healing word or healing word.
-- **Jeff:** I roll the wrong thing? Hold on.
-- **Jeff:** I am so sorry. I clicked the wrong thing. I read it and then clicked the I am oh god. Hold on. I can't.
-- **Jeff:** I certainly did.
-- **Jeff:** I certainly did. I wanna do all of that, and I wanna cast the actual thing that I said out loud, is mass healing word. And I'm gonna click it, I swear to god this time. I heal everyone for '20 one.
-- **Jeff:** So sorry, everyone. They are close together, I think.
-- **Jeff:** Yes, please. Okay.
-- **Jeff:** So now it's not on him, but from my understanding, Theren is still restrained. Like, Theren is restrained right now.
-- **Jeff:** No. If he has success for the.
-- **Jeff:** I still wanna run. Okay. I'm gonna do this, and we're gonna go for the run plan, and we're gonna commit. I'm gonna commit. We're gonna we're gonna see what happens. Fuck it. I am going to divine intervention. And cast legitimately, doesn't fucking make it fit because why not? Fifth level, the spell magic again for the. Restrained it. Why do I not know how to change this anymore? You can yeah. Hold on.
-- **Jeff:** Give me one second. As someone who doesn't know my character, is there something better to cast? I forgot divine intervention lets you cast things that aren't prepared.
-- **Jeff:** Fifth level or lower, that that's it. And I have an insane list of spells. Like, there is so many. I forgot you can I'm pretty sure you can catch stuff outside of your class? And I don't know these enough to understand if there's a better thing to cast. Because, god, it doesn't even tell you the spell. It just it's, cast it.
-- **Jeff:** So you can call on your deity or pantheon to intervene on your behalf. As a magical action, choose any cleric spell of level five or lower that doesn't require reaction to cast. So maybe it's I'm sorry. It's all it has to be a clerics spell, but I don't have to have it prepared. So I just don't know all of this spelled. I don't know if there's a better fifth level.
-- **Jeff:** I can do that. That seems a lot better to cast instead of trying to go for a gut 16 again. Okay. Then I'm going to use my divine intervention to cast freedom of movement, Theren. So for the duration of an hour, he is no longer affected by spells or other magical effects that reduce his speed, and he can no longer be paralyzed or restrained.
-- **Jeff:** Well, so technically, though, he would still you would still be restrained, and you would still take. But you still have disadvantage of attacks and. Sorry. I guess, let me guess, you're right.
-- **Jeff:** Oh, you know what? That's fair. I'm happy. I'm rather okay. So you're good.
-- **Jeff:** Okay. And then for the end of my turn, I am going to, again, say, we are outclassed and you should retreat and just, like, kind of fall back to,
-- **Jeff:** Friend. I don't like you.
-- **Jeff:** Crying a free action? I mean, I wanna cry. Does Jeff wanna cry or does Michael?
-- **Jeff:** It's fine. Whatever. I don't know if it's fine. You could've you could've just disengaged and ran.
-- **Jeff:** You're good at this. Well, I'm still remarks. Fuck out. Wait.
-- **Jeff:** Have that. Right? Put my card?
-- **Jeff:** Could you just see.
-- **Jeff:** Do we leave? Do we taste is Sylvie still holding your bag of holding? Okay. Right there. No. That's fair. You got American.
+- **Vy:** Well, the nat one and the nat 20, so that's fun for me. Disadvantage. Love that day. Let that one go down in history. Alright. 25. This is gonna get infused from my drape. So eight. And one light.
+- **Vy:** Yeah. Sorry. I was deciding between two different. Let's just start off with this because I'm gonna do it either way. I'm going to bone word at low. Everyone on r four.
+- **Vy:** Well, I cast fifth level spell, mass healing word or healing word.
+- **Vy:** I certainly did. I wanna do all of that, and I wanna cast the actual thing that I said out loud, is mass healing word. And I'm gonna click it, I swear to god this time. I heal everyone for '20 one.
+- **Vy:** So you can call on your deity or pantheon to intervene on your behalf. As a magical action, choose any cleric spell of level five or lower that doesn't require reaction to cast. So maybe it's I'm sorry. It's all it has to be a clerics spell, but I don't have to have it prepared. So I just don't know all of this spelled. I don't know if there's a better fifth level.
+- **Vy:** I can do that. That seems a lot better to cast instead of trying to go for a gut 16 again. Okay. Then I'm going to use my divine intervention to cast freedom of movement, Theren. So for the duration of an hour, he is no longer affected by spells or other magical effects that reduce his speed, and he can no longer be paralyzed or restrained.
+- **Vy:** Okay. And then for the end of my turn, I am going to, again, say, we are outclassed and you should retreat and just, like, kind of fall back to,
 - **GM:** Yeah. Should've played that differently. Oh, well. Alright. Istilme is running out of here. Oddlwin's not very happy. Our Xerox friend is going to. So you're we're planning on running. So he is going to. Gonna take the action to disengage, and he's gonna move five, ten, fifteen, twenty. Thereny feedback. Last warrior b is dead. C, seeing this, is going to you're the only one there, Vy, so he's gonna make three attacks against you. Say 25 to hit.
-- **Jeff:** I wonder.
-- **Jeff:** Is that a deep eight or 10? Ogrek på historier.
-- **Jeff:** Don't suppose it's affected at all by being close to him.
-- **Jeff:** Nothing. Oh, it's a spell. Was gonna So I get you said wisdom. I get I was just asking is if me being close, it affects spell, but I don't think so.
-- **Jeff:** 23.
-- **Jeff:** Said wisdom. Right? I don't I didn't just cheat. Okay.
-- **Jeff:** The only one I'm good at. Yeah.
+- **Vy:** Nothing. Oh, it's a spell. Was gonna So I get you said wisdom. I get I was just asking is if me being close, it affects spell, but I don't think so.
 - **GM:** He is going to just look at you for the rest of his turn. Confused as to why you're not laughing is obviously hilarious joke. Vy, it is your turn.
-- **Jeff:** Lanceter Run. Oh, so I wanna run. How is she looking?
-- **Jeff:** Clearly not orange. If you get petrified or if you get. Whatever grappled again. You're going down. Your character's just dead. Hey.
-- **Jeff:** I know. Fine. I'm going to. Not disengage, but walk away.
-- **Jeff:** On. I gotta unattach everybody so I can walk down and have everybody with me.
-- **Jeff:** Well, then I'm gonna start swinging. Dinghee.
-- **Jeff:** Great. I'm going to use the charge on my drape blade. Won't let me click it for some reason, but charge one. That creature takes an additional five points of damage that matches your dray draconic. So five light off the bat. It's also gonna get an infused strike. Is another five lightning, Rerolling savage attacker roll. That's ten year same damn.
-- **Jeff:** And then, hold on. The target must also make a constitution saving throw against your spell DC or suffer one of the following effect.
-- **Jeff:** What do you what is what are you asking about? I'm sorry. Like, what do you mean by spell it? Are him to me. Constitution saving Does it usually will say it in the spouse. Then it'd probably be the safety side. Right?
-- **Jeff:** 14. You passed.
+- **Vy:** I know. Fine. I'm going to. Not disengage, but walk away.
+- **Vy:** On. I gotta unattach everybody so I can walk down and have everybody with me.
+- **Vy:** Great. I'm going to use the charge on my drape blade. Won't let me click it for some reason, but charge one. That creature takes an additional five points of damage that matches your dray draconic. So five light off the bat. It's also gonna get an infused strike. Is another five lightning, Rerolling savage attacker roll. That's ten year same damn.
+- **Vy:** What do you what is what are you asking about? I'm sorry. Like, what do you mean by spell it? Are him to me. Constitution saving Does it usually will say it in the spouse. Then it'd probably be the safety side. Right?
 - **GM:** Yeah. Surprise. Vy has actually been finding all these items that increase your spell save DC. Right now, it's sitting at a at a measly 30.
-- **Jeff:** You don't get an effect. That was my first act back action. Now my second attack action.
-- **Jeff:** I get two attacks per action.
-- **Jeff:** Bonus action. How it's gonna get commanded to fight.
-- **Jeff:** Efficient sleep bonus. 10.
-- **Jeff:** Great. Well, that's all bulldozer can do.
-- **Jeff:** Bulldozer is also gonna bite. 3020. Nine Pearson.
-- **Jeff:** Okay. That's bulldozer's turn. Does liver get a turn?
-- **Jeff:** Okay. I'd like to use disrupting gaze on Oddlwin.
-- **Jeff:** So one creature Glimmer can see within 30 feet that can also see her must exceed a d c 12 charisma saving throw or its connection to the weave of magic is erupted. Till the end of its next turn, the creature can't cast spells. Any spells or magic effects on it as well as the magical property to non artifact magic item appearing rest.
-- **Jeff:** How do I level up glimmer?
-- **Jeff:** Think I'm gonna go forwards with my running away plan. But someone threw a wrench into that for no real reason. So I'm kinda conflicted now. I'm going to cast blessed. On me, Vy, and Theren, I'm assuming this will affect the role. So for the next.
-- **Jeff:** So for the next attack roll or saving throw before the spell ends, the target adds one d four to the attack roll or save. You're right. Dave the bless till the saving throw. You get a.
-- **Jeff:** The tap rolls and saves?
-- **Jeff:** And then I am going to. Use my other Fade Touch bonus action Misty Step for free. 30 feet. What's oh, sorry.
-- **Jeff:** That's fair, I guess. That's mean. Rude. Rude at the best. Punch him in the face. I'm just gonna walk backwards then. I'll take an attack.
-- **Jeff:** Has two react no two react.
-- **Jeff:** I'm just gonna walk that same 30.
-- **Jeff:** Stop. That's a little harder for harder on it.
-- **Jeff:** That'd be cool. So instead of just the brown background, it just has a generic whatever thing.
-- **Jeff:** We start continuing on the map, and then we're like, okay. So is this bush tall enough Wait. I can.
-- **Jeff:** Help. I can't I can't affect this layer.
-- **Jeff:** Super so can you, like, put it underneath the whole map and then make it big so it's kinda or that look weird?
-- **Jeff:** That's fair. My bad. My bad. You could. You just have to figure out layers.
-- **Jeff:** Kind of interesting because now we're, like, in a forest, but then the house is in a clearing in the forest.
-- **Jeff:** Yeah. We're in we're in we're in the Get Got Central area.
-- **Jeff:** Only one of the two of them is special.
-- **Jeff:** Uh-oh. I like going to DM last maniacally.
-- **Jeff:** I think Jacob just quit. The dice have rage baited Jake.
-- **Jeff:** Strong one.
-- **Jeff:** What a way to go out if you did, though.
-- **Jeff:** Made her choices.
+- **Vy:** So one creature Glimmer can see within 30 feet that can also see her must exceed a d c 12 charisma saving throw or its connection to the weave of magic is erupted. Till the end of its next turn, the creature can't cast spells. Any spells or magic effects on it as well as the magical property to non artifact magic item appearing rest.
+- **Vy:** Think I'm gonna go forwards with my running away plan. But someone threw a wrench into that for no real reason. So I'm kinda conflicted now. I'm going to cast blessed. On me, Vy, and Theren, I'm assuming this will affect the role. So for the next.
+- **Vy:** So for the next attack roll or saving throw before the spell ends, the target adds one d four to the attack roll or save. You're right. Dave the bless till the saving throw. You get a.
+- **Vy:** We start continuing on the map, and then we're like, okay. So is this bush tall enough Wait. I can.
+- **Vy:** Super so can you, like, put it underneath the whole map and then make it big so it's kinda or that look weird?
+- **Vy:** I think Jacob just quit. The dice have rage baited Jake.
 - **GM:** Okay. 51015202530. Alright. Glassware is going there. Glassware c. You're right. Right there, Vy. He's gonna go after you again. Three attacks. So that misses. 20 6. Both at, yeah, twenty six and eighteen. Okay. Alright. So 10 piercing. 9 फिर से. Otherwise, no additional effects. Just can't read is all. Apologies for that again. I was like waiting for someone else to do something, but that's truly me. Guard b. He's gonna how far is he? He's within range. He's gonna take a couple shots of that glass warrior to try to support Vy a little bit before he turns tail. 6. That's a natural one. So both shots go wide. He and then he's gonna turn. Match up with Zerac. Oddlwin. Gonna look up at you, Theren. And he's gonna pull out some cards, and he's gonna poof them up to you. So you have cards surrounding you right now. You do this is not a spell.
 - **GM:** Okay. Sorry for the confusion there. That is all that he can do. Vy, it is your turn. He's pretty badly hurt.
-- **Jeff:** Okay. The other one before. It is it goes off on the first thing you do, attack, roll, or save, throw. It does? Yes. Right?
-- **Jeff:** It just says blast up to three creatures within range whenever a target makes an attack roll or a saving throw before the spell ends, the target adds one four. One minute. She's just making an attack roll. So I'm just saying it's isn't it the first thing she does is if she makes an attack roll or a saving throw that it goes off on the attack roll?
-- **Jeff:** I'm sorry. Misunderstood this entire fucking spell. I thought I just went off on the first thing that happened.
-- **Jeff:** Well, either way, add a 14.
-- **Jeff:** Wasn't when she rolls that. Of course. Christine.
-- **Jeff:** 21.
-- **Jeff:** It's been a wild, wild session.
-- **Jeff:** Mean even number?
-- **Jeff:** Nine piercing.
-- **Jeff:** I'm gonna command Tom to go buy an Oddlwin.
-- **Jeff:** So sorry. You want me to go find Nalin's TapLoc to see if he has a charisma saving throw? He's got decks, and he's got wisdom.
-- **Jeff:** Is it just a plus zero, or is it a minus, like, five? I'll send you a screenshot. I'm looking. It Krisna right there? Nice one. That's not stated. Well, if you're saying it's based on your.
-- **Jeff:** Okay.
-- **Jeff:** Gonna tell bull Can glimmer do that thingy? Yes. But technically, it goes oh, I can't bulldozer then glimmer.
-- **Jeff:** What do you mean? Did you say 15? Yeah. You rolled a 16 on the constitution for choosing saving throw, added two, and then said 15. Because I thought it said they're. She rolled a 16, added two, and then said 15. And I was like, not like I can read. No. She.
-- **Jeff:** You know, the dice the dice said 13. I just forgot the modifier. Oh.
-- **Jeff:** That's so funny. Doing so good. It's been a while. Anyway, I'm safe from it. Doesn't matter. Yep.
-- **Jeff:** They're told to get men, but glimmer I cannot do that effect with glimmer. But I can do. An irate with liver on. So, it says roll. Oh my god. I don't know if this.
-- **Jeff:** It says in bracket. One day twenty plus four bracket slash roll ticket.
-- **Jeff:** Just roll a one d 20 plus four to hit. Okay. One d. Let's start with that.
-- **Jeff:** Even ranged attacks? Wild.
-- **Jeff:** Still didn't happen. Wait. Did you say it was a What? Nothing. You said Christmas saving throw, and I was like, oh, plus four, but I didn't give it to them.
-- **Jeff:** 18 plus two.
-- **Jeff:** Yeah. I'm hungry. She rolled a So eight to hit.
-- **Jeff:** It's only the worst, though. Does it because you said it happens to see if they damage them. Right? Because she failed with the role, so she didn't even attempt to damage them. Well, I didn't roll, damn it, or to attack. I hadn't rolled to attack yet. I'm it's fine. It's more like because if she missed, then the the thing like, why is it go off if she misses any like, it doesn't matter. It's a.
-- **Jeff:** Definitely didn't even roll, pal. They did. No. Okay. We didn't we didn't think about it. Yeah. Is praising Oddlwin, and he should get punished later.
-- **Jeff:** Bulldozer is just getting told to move. Because his negative for her is not gonna do shit.
-- **Jeff:** That's kinda that makes sense. What is your movements, Ernie? I just have a question of clarification later. It's about bulldozers, burrow aspects, so we can talk about it later because I have a lot of questions.
-- **Jeff:** Michael, question for you, I guess, because I'm interested.
-- **Jeff:** Does would revivify work on the statue that got shattered? Like, how does that play out? Because it says that their missing body parts don't come back. But if their entire body is missing, do they come back?
-- **Jeff:** Where they'll repair them?
-- **Jeff:** I guess either way, I'm gonna go with what I was originally gonna go with, and we're gonna we're gonna save this petrified man, and I'm gonna attempt to kill that thing in one hit, hypothetically, hopefully. I'm a fast harm. It is a sixth level spell. I need a saving throw from them, a constitution saving throw. On a fails, they take a shit ton of damage. On a success, they take half a shit ton of damage.
-- **Jeff:** Cool. He needed a 16.
-- **Jeff:** I have anything that I could do bonus action? Well, I don't. So. An asshole. I'm just gonna chill here because me going closer actually does I'm gonna actually take. Couple steps back, if I can try. Yeah. I mean, I can't help them.
+- **Vy:** Okay. The other one before. It is it goes off on the first thing you do, attack, roll, or save, throw. It does? Yes. Right?
+- **Vy:** It just says blast up to three creatures within range whenever a target makes an attack roll or a saving throw before the spell ends, the target adds one four. One minute. She's just making an attack roll. So I'm just saying it's isn't it the first thing she does is if she makes an attack roll or a saving throw that it goes off on the attack roll?
+- **Vy:** I'm sorry. Misunderstood this entire fucking spell. I thought I just went off on the first thing that happened.
+- **Vy:** So sorry. You want me to go find Nalin's TapLoc to see if he has a charisma saving throw? He's got decks, and he's got wisdom.
+- **Vy:** What do you mean? Did you say 15? Yeah. You rolled a 16 on the constitution for choosing saving throw, added two, and then said 15. Because I thought it said they're. She rolled a 16, added two, and then said 15. And I was like, not like I can read. No. She.
+- **Vy:** You know, the dice the dice said 13. I just forgot the modifier. Oh.
+- **Vy:** They're told to get men, but glimmer I cannot do that effect with glimmer. But I can do. An irate with liver on. So, it says roll. Oh my god. I don't know if this.
+- **Vy:** It says in bracket. One day twenty plus four bracket slash roll ticket.
+- **Vy:** Just roll a one d 20 plus four to hit. Okay. One d. Let's start with that.
+- **Vy:** Still didn't happen. Wait. Did you say it was a What? Nothing. You said Christmas saving throw, and I was like, oh, plus four, but I didn't give it to them.
+- **Vy:** Yeah. I'm hungry. She rolled a So eight to hit.
+- **Vy:** It's only the worst, though. Does it because you said it happens to see if they damage them. Right? Because she failed with the role, so she didn't even attempt to damage them. Well, I didn't roll, damn it, or to attack. I hadn't rolled to attack yet. I'm it's fine. It's more like because if she missed, then the the thing like, why is it go off if she misses any like, it doesn't matter. It's a.
+- **Vy:** Definitely didn't even roll, pal. They did. No. Okay. We didn't we didn't think about it. Yeah. Is praising Oddlwin, and he should get punished later.
+- **Vy:** That's kinda that makes sense. What is your movements, Ernie? I just have a question of clarification later. It's about bulldozers, burrow aspects, so we can talk about it later because I have a lot of questions.
+- **Vy:** Michael, question for you, I guess, because I'm interested.
+- **Vy:** I guess either way, I'm gonna go with what I was originally gonna go with, and we're gonna we're gonna save this petrified man, and I'm gonna attempt to kill that thing in one hit, hypothetically, hopefully. I'm a fast harm. It is a sixth level spell. I need a saving throw from them, a constitution saving throw. On a fails, they take a shit ton of damage. On a success, they take half a shit ton of damage.
 - **GM:** Yeah. That's fair. Yeah. Yeah. I was like, if you're gonna stay there, then you just done a bunch of damage to this guy. He's gonna be looking for some revenge, but if you're running out of range alright. Anything else from you, Jeff? Alright. Vy, give me a number. Odds are evens. Alright. So on even, he will not attack you and instead will attempt for a third round to shatter this guy because always coming forth. On odds, he's gonna go pick up his spear and come after you. He will grab his spear. You got three attacks coming at you, Vy. Don't believe an 11 is going to hit. Then a nine definitely won't hit. So we found who the worst of all of them is. Not landed a hit in two rounds. Okay. That's it for him. That guard's got down. Theren, it's your turn now. At the beginning of your turn.
-- **Jeff:** A nice even number, like a 50 or something like that.
-- **Jeff:** Is Oddlwin that mean?
-- **Jeff:** So you get also, like, 10:30, like, a half day for me.
-- **Jeff:** Look at her go. How far is town? Jesus Christ.
-- **Jeff:** That's a pillow.
-- **Jeff:** I'm upgrading my abilities, guys. I'm upgrading my house ability. Are they on fire? Apparently. Whose turn is it?
-- **Jeff:** What do you do? Throw your sword at him. I have to make a charisma saving throw if I hit him. So Yeah. If you throw your sword and hit him, I'd be more impressed, actually. I wanna praise, but I also have literally nothing else we can do. I mean, crying is a reaction. I mean, do you have any you got, like, spears in your inventory. Right? That's something. And a chaos ball. Okey dokey. I don't know what that is. I was gonna go chaos. Okay. Probably will counterspell it immediately. I don't think you can counterspell it. Right? Tom? Oh, okay. I misunderstood. Sure. Let's go for chaos.
-- **Jeff:** Hold on. Hold on. Hold on. You're, like, relentless or anything? Hold on. You I think you have a thing that should write. Yeah. I just don't know if it's for me. That's a real bummer for me. Four. Wait, I rolled the wrong thing. Rolled longbow, and I didn't do longbow.
-- **Jeff:** Am I allowed to roll that? Hold on one. You can probably change whether you're at addition now it is. So is it a different dice, I guess? It's a different dice. Oh, it'd be two d eight instead of one d eight. So I can roll another d eight in at my one. Yeah? Is that fair? That's fair.
-- **Jeff:** Yeah. So a total of eight. Damn. 2 d eight for a total of eight. Okay. You know what? No. I'm just saying this feels bad. Hate that, though. Yeah.
-- **Jeff:** I'm gonna hit him too. Well, I thought I would try. You know, you could have better friends than the princess. Ones that don't abuse.
-- **Jeff:** I mean, there's into it for fun. Is that, like, a lot laughter? Okay. Being like used is not fun, and that's what's happened to you.
-- **Jeff:** Okay. Quick clarification question. How would I know has to praise Oddlwin when he gets up, but can he bite again?
-- **Jeff:** That was last turn.
-- **Jeff:** Assume at the start of his turn, he's no longer praising.
-- **Jeff:** I can't command him to bite again.
-- **Jeff:** And do that then.
+- **Vy:** What do you do? Throw your sword at him. I have to make a charisma saving throw if I hit him. So Yeah. If you throw your sword and hit him, I'd be more impressed, actually. I wanna praise, but I also have literally nothing else we can do. I mean, crying is a reaction. I mean, do you have any you got, like, spears in your inventory. Right? That's something. And a chaos ball. Okey dokey. I don't know what that is. I was gonna go chaos. Okay. Probably will counterspell it immediately. I don't think you can counterspell it. Right? Tom? Oh, okay. I misunderstood. Sure. Let's go for chaos.
+- **Vy:** Okay. Quick clarification question. How would I know has to praise Oddlwin when he gets up, but can he bite again?
 - **GM:** 18 hits. Give me that crystal save and throw. Yeah. It goes to bite and right back to curled up again. Anything else for you, Vy? Give me that constitution saving throw, please. You still have the d four for blessed. You are no longer restrained. It is bulldozer slash glimmer's turn.
-- **Jeff:** Glimmer is going to try the IRA again. Need a d 20.
-- **Jeff:** And we're running, I guess. So.
-- **Jeff:** Ah, vou! Okay. So I guess I did just get done saying this. So, technically, if I was gonna use a spell against him, I would have to use the spell slot, make the attack, and then it could fizzle.
-- **Jeff:** I mean, it makes sense to me, but also that ability just got a tad little bit stronger.
-- **Jeff:** I mean, cool as that shit. Well, I'm gonna I'm gonna go for it because why not? I guess I will burn a fourth level spell slot and try and guiding both him.
-- **Jeff:** 17. Wait. I'm blessed. I can I'm very blessed, Jeff. I get a blessed, guys. I didn't even.
-- **Jeff:** And is this a spell or magical effect?
-- **Jeff:** Is that an effect? Like, do I get the advantage? It's just yeah. Was making sure.
-- **Jeff:** I rolled a 14.
-- **Jeff:** I could've waited for the rest of the.
-- **Jeff:** I'm going to.
-- **Jeff:** First of all, I've upgraded.
-- **Jeff:** I was doing one deck part.
-- **Jeff:** No. That's how I should have, healed you. I didn't realize you were all.
-- **Jeff:** Counterspell. I don't have it, but counterspell.
-- **Jeff:** I can move. So I'm gonna go with the rest of party. And how far is.
-- **Jeff:** I'm gonna just for funsies, Ark, Ark,
+- **Vy:** I mean, cool as that shit. Well, I'm gonna I'm gonna go for it because why not? I guess I will burn a fourth level spell slot and try and guiding both him.
+- **Vy:** And is this a spell or magical effect?
+- **Vy:** Is that an effect? Like, do I get the advantage? It's just yeah. Was making sure.
+- **Vy:** I rolled a 14.
+- **Vy:** I'm going to.
+- **Vy:** I can move. So I'm gonna go with the rest of party. And how far is.
 - **GM:** That's fair. Alright. He's 100 smart. I'll find that. Here we go. Anything else for you, Vy?
-- **Jeff:** No.
-- **Jeff:** No one's gonna come with me. That's about it.
-- **Jeff:** We ever do I feel like I've asked this multiple times and never remember. Is he a humanoid?
-- **Jeff:** That's error. Well, then I'll technically not cast whole humanoid persona.
-- **Jeff:** Yeah. I will cast I can both, though, for fun because my Another career. Well, I hit last time. 26.
-- **Jeff:** I feel like I need to enroll charisma first.
-- **Jeff:** Plot of wands. 20 damage.
-- **Jeff:** Okay. I'm gonna just do this now because I always misremember. I'm gonna give. A Theren advantage on his next attack roll. Guiding bolt. I always forget about the second part.
-- **Jeff:** Shoot. Then I should've got it. Whatever. Or someone else. I don't know. Whoever someone else can.
-- **Jeff:** Yes. I'm just saying I hit him with GuideVault technically last time.
-- **Jeff:** Did. I'm just out loud stating now next attack against him has a vain. Go well amrashing wah. I get right here so I have a little bit better line inside out.
-- **Jeff:** Dead, dead.
-- **Jeff:** Can we make fun of Theren this time? I, like, was yelled at for not leaving right away. Yeah. But Theren's not about to get immobilized and surrounded and force all of us to stay behind. Immobilized. I will make fun of him. Don't worry. If he gets god again.
-- **Jeff:** Don't worry. Forget you have advantage.
-- **Jeff:** Is this gonna tackle? You'll get blessed.
-- **Jeff:** Are you audible, though? You don't. I'm sorry. You need to roll out.
-- **Jeff:** I have been using Double Dice recently just because, D and D Beyond automatically does it for you, and I'm.
-- **Jeff:** That's I mean, that I just did that because of D and D Beyond. I.
-- **Jeff:** So in. You have no idea how much I wanna do that.
-- **Jeff:** No. He's got change and wanna see in the world.
-- **Jeff:** Peasies Rice.
-- **Jeff:** I gotta ask. In how many playthroughs of this did we survive?
+- **Vy:** Yeah. I will cast I can both, though, for fun because my Another career. Well, I hit last time. 26.
+- **Vy:** Plot of wands. 20 damage.
+- **Vy:** Okay. I'm gonna just do this now because I always misremember. I'm gonna give. A Theren advantage on his next attack roll. Guiding bolt. I always forget about the second part.
+- **Vy:** Don't worry. Forget you have advantage.
+- **Vy:** Are you audible, though? You don't. I'm sorry. You need to roll out.
+- **Vy:** I have been using Double Dice recently just because, D and D Beyond automatically does it for you, and I'm.
+- **Vy:** I gotta ask. In how many playthroughs of this did we survive?
 
 ## Session 6-11-26
-- **Jeff:** Technically, he said he's joined. So we've had.
-- **Jeff:** So therein was a statue with a turd on his head when, Vy and Jeff showed up after Bye. Thank you, Oh, Natalie remembers about it. After communicating with a Syllen, following there following Syllen's case of Theren, there was a statue with a turd on his head, and Roxy is there. But it's not Roxy. And. Oddlwin is like, Your friend's glass. And Jeff's like, bet. And so we cast Bell and fix Aaron. Oddlwin can't stop it. And then a battle in that Jake was not prepared for. So we get into this battle, and it's a great time for everyone involved. Win by the skin of our teeth. Jeff tried to run, but Vy was stubborn and was like, I can fight him. I got there. And when Vy is like, I got this. Theren's like, you know what? Let's just talk with Oddlwin, and he won.
-- **Jeff:** Just big voice sigh of.
-- **Jeff:** Try it off as Roxy. I don't know if you saw.
-- **Jeff:** Well, I'm glad you saw that. And then, obviously, it was a shapeshifter of some kind, and it very clearly shifted shapes. I believe. Goblet named Oddlwin. Nilbog named. Oddlwin, who is currently the bane of our existence. I don't know if positive if you remember this, but there's a there's a king named Arthad. He went crazy for a while. I maybe it was a different timeline. I wouldn't worry about it, but, he was behind that as.
-- **Jeff:** I would I'm not positive he's little. He can he can form a big, I think, too. Not positive. Gives you a headache the more you think about it, honestly.
-- **Jeff:** Yeah. He's still there.
-- **Jeff:** I certainly don't have a spell slot for it. Think it's greater restoration. I. No. I would love to sacrifice my life to save his. Trust you, me, but I cannot.
-- **Jeff:** The circle he runs in is mostly. Demigods. So And fae. And fae. So and dragons at one point. So and my dad, I think, technically. So.
-- **Jeff:** Well, it might be AGOD soon, but neither here nor there.
-- **Jeff:** Oi, ma seegina postgaard kuasjuma?
-- **Jeff:** Este é o resto mais alto. Pedro,
-- **Jeff:** I couldn't even tell you why we came to oh, no. We're not even trying to get to Petersburg. We're going towards the fucking river or the.
-- **Jeff:** Yeah. But we're on a we were trying to get to South City, and I think Zane had, like, the one way lights ticket or whatever.
-- **Jeff:** Trying to remember why we were even here in the first place.
-- **Jeff:** Okay. I would remember that.
-- **Jeff:** Non, je n'ai de produit.
-- **Jeff:** Oh, you don't need to use your faucet.
-- **Jeff:** Just go through his pocket.
-- **Jeff:** Why? If he's dead.
-- **Jeff:** I just wanna break the fourth wall here for a second. Jacob, if you would've let that just sit there, that would've been so funny to me.
-- **Jeff:** Yeah.
-- **Jeff:** Mean, I've been better. That's for sure.
-- **Jeff:** I'm doing good. I mean, my spell sucks.
-- **Jeff:** Got 43% health. I'm fine. Long rest and glimmer gets the power.
-- **Jeff:** Sorry. I have.
+- **Vy:** So therein was a statue with a turd on his head when, Vy and Jeff showed up after Bye. Thank you, Oh, Natalie remembers about it. After communicating with a Syllen, following there following Syllen's case of Theren, there was a statue with a turd on his head, and Roxy is there. But it's not Roxy. And. Oddlwin is like, Your friend's glass. And Jeff's like, bet. And so we cast Bell and fix Aaron. Oddlwin can't stop it. And then a battle in that Jake was not prepared for. So we get into this battle, and it's a great time for everyone involved. Win by the skin of our teeth. Jeff tried to run, but Vy was stubborn and was like, I can fight him. I got there. And when Vy is like, I got this. Theren's like, you know what? Let's just talk with Oddlwin, and he won.
+- **Vy:** I certainly don't have a spell slot for it. Think it's greater restoration. I. No. I would love to sacrifice my life to save his. Trust you, me, but I cannot.
+- **Vy:** I'm doing good. I mean, my spell sucks.
+- **Vy:** Got 43% health. I'm fine. Long rest and glimmer gets the power.
 - **GM:** Half Vy moves and half the mat moves with her.
-- **Jeff:** She's amazing. She did it. She saved everyone.
-- **Jeff:** Are you venti size now?
-- **Jeff:** Why did she get so big? What happened?
-- **Jeff:** I'm very close to just spit out everything, all from everything. There was almost a spit take moment for Micah.
-- **Jeff:** She's not supposed to as probably.
-- **Jeff:** I'm not opposed. We have. Don't know how to say it. I was really I have a I have a house, actually. Maybe. Maybe. What if somebody's there? Are you gonna kick them out? I how later we talk, actually.
-- **Jeff:** That sounds super Can I take out my new cool thing that I definitely know how to use and send it by a housemaid and be like, is there someone in the house?
-- **Jeff:** Yeah. I guess, yeah, I would like to write a little note and just be like, is there someone staying in the house, or can I use it for the night?
-- **Jeff:** Oh, okay. And then I guess I'll just reach in and pull out.
-- **Jeff:** Okay. Guess we don't have a place to stay, I mean, I'm sure if we ask. Brudius, the mayor, he might allow us to spend the night. There might even be a. In somewhere we can that. You can always see if we could sleep on Quackarton's boat. That's an option. Quackarton said he was coming with us, possibly to somewhere. You good? No. What's happening here, Jeff? Pick O'Malley's birthday. Are you telling me you can't press that and it opens up a year? Who designed this? I mean, Roxy isn't home, so I don't feel like we can just sleep at her. So why don't we ask Rudeus and not. Let's find. Quack or 10. And, see if we can make arrangement.
-- **Jeff:** We've been better, but I think we've gotten through the worst bit. We're here wondering if you if you know what inn we could stay at. The rest are weary feedy.
-- **Jeff:** If you don't buy.
-- **Jeff:** Perfect. Room 1. Take room too.
-- **Jeff:** Technically, it also leaves Room 4, aunt Fox.
-- **Jeff:** We're all too tired to care.
-- **Jeff:** I would like to sit down and remember what Roxy's note said on the door about how long she was gone.
-- **Jeff:** That was this morning in game.
-- **Jeff:** Okay. I want to write a note for her because I is assuming we're leaving tonight. And tell her that I missed her and her comfort. And I now have a second job. And. And kisses. Hope all is well.
-- **Jeff:** I don't think so. I lied. There is one more thing I do, but if Jeff gets a Oh, does. I don't think so. I mean. I'm not expecting to know someone in the town, Ron. We're just going to I believe we're going to a town that no one's ever.
-- **Jeff:** I thought we're on a mission, and we're going somewhere specific. I thought so too.
-- **Jeff:** Yes. Sorry. I was so my my thought process right now is that before the long rest, I could burn a spell slap for sending to, like, tell someone we're on our way to help prep that process, but I don't think I know anyone in that town, so I'm not. А ще робила, будь ласка!
-- **Jeff:** How was that? How? Okay. In that case, I'm going to do a sending cast to Jibbit, and I will type you up my 25 words, and we'll go.
+- **Vy:** That sounds super Can I take out my new cool thing that I definitely know how to use and send it by a housemaid and be like, is there someone in the house?
+- **Vy:** Yeah. I guess, yeah, I would like to write a little note and just be like, is there someone staying in the house, or can I use it for the night?
+- **Vy:** I would like to sit down and remember what Roxy's note said on the door about how long she was gone.
+- **Vy:** Okay. I want to write a note for her because I is assuming we're leaving tonight. And tell her that I missed her and her comfort. And I now have a second job. And. And kisses. Hope all is well.
+- **Vy:** Yes. Sorry. I was so my my thought process right now is that before the long rest, I could burn a spell slap for sending to, like, tell someone we're on our way to help prep that process, but I don't think I know anyone in that town, so I'm not. А ще робила, будь ласка!
+- **Vy:** How was that? How? Okay. In that case, I'm going to do a sending cast to Jibbit, and I will type you up my 25 words, and we'll go.
 - **GM:** Okay. Sounds good. While he's doing that, Theren, is there anything you would like to do before your long rest? And then we'll hop over to Vy.
-- **Jeff:** Oh, well, I don't wanna I'm not are we all in our rooms already? Yeah. Oh, sorry. Okay. Yeah. Okay.
-- **Jeff:** Hello? Yes. Okay. I'm gonna open my door. Hello? Do I?
-- **Jeff:** I thought are you kidding me? There was a shiny vital to that instantly. She was the only one who didn't get off.
-- **Jeff:** Only one who didn't get to go, cook the shiny.
-- **Jeff:** I opened the door widely. Hi, Theren.
-- **Jeff:** Want to? I'll sleep over with that guy here. I'm still in the hallway, like, watching this happen.
-- **Jeff:** We can three way sleep again. Never mind. Closes the door.
 - **GM:** So that's happening. Vy, you said there was a second thing you wanted to do.
-- **Jeff:** Yeah. I need to go feed all of my animals.
-- **Jeff:** So all TherenCs is well, I have to go eat those, but I also have to go into the briefcase, don't I?
-- **Jeff:** So, Darren just sees me open a briefcase and step into it and walk.
-- **Jeff:** It's full of animals. Hi. I'm waiting for Jacob.
-- **Jeff:** You don't have to get into much detail right now. That's okay. I just know I need to feed them.
-- **Jeff:** That's fine. I just needed to make sure they get fed. Has a new responsibility, and it is feeding.
 - **GM:** You are so you want to there you can, like, stick your head down, and there's a you see a ladder that Vi is going down. It's kind of a small wooden room that has three doors, and there's a small little kind of desk there. Vy, as you're going down, you see a note that has been left on there for you. I'm trying to pull up the name of it. What did I name that document?
-- **Jeff:** It doesn't matter if he knows it's from me. I gotta tell him.
-- **Jeff:** I am so sorry. I have a key bind to mute, and I accidentally did that in my message sending. I don't have access to the document.
-- **Jeff:** Thanks. Newt gave it to you. It's full of monstrous entity.
-- **Jeff:** There's unicorns, displacer kittens, There's even an owl there.
-- **Jeff:** Well, that's why they're each have a different location. That's why there's multiple doors.
-- **Jeff:** Yeah. So I just gotta get them all to their home. Gotta feed them right now, though.
-- **Jeff:** I didn't know why we were going to his town first.
-- **Jeff:** Oh, I missed. Gotcha. That makes more sense.
-- **Jeff:** Looks towards a minis that he's ready for us to face. Double check.
-- **Jeff:** Please send picture in group chat.
-- **Jeff:** Yeah. Just here's, like, half conversations. There's a hole.
-- **Jeff:** Do I can I roll something, or do I recognize what he is?
-- **Jeff:** He the look he's trying to get?
-- **Jeff:** He's not really a monster. He's.
-- **Jeff:** Well, I don't think any of these rooms are particularly designed for them.
-- **Jeff:** And it's probably bigger in my hand than in Darren's, so it's probably, like, one in my One knock for yes. Two knocks for no.
-- **Jeff:** Why are you in there?
-- **Jeff:** Ireland sucks,
-- **Jeff:** Lira surgiu o Hausou?
-- **Jeff:** What powers does he take?
-- **Jeff:** Erin. He just wants to go free. Bottled stuff is.
-- **Jeff:** Okay. So I go, okay. I'll release you, but you have to promise not to hurt anyone.
-- **Jeff:** Have to drink you?
-- **Jeff:** And you promise not to hurt him or anything in this city?
-- **Jeff:** Non.
-- **Jeff:** No. No. No. No. No hurting this in any capacity.
-- **Jeff:** If what if we find you a new home?
-- **Jeff:** Nu går vi back till The Health.
-- **Jeff:** Pretty sure we can arrange that.
-- **Jeff:** And then you have to be back here in time.
-- **Jeff:** Erin, you agree to this deal? Because last time I made a deal without supervision,
-- **Jeff:** Okay. So I open the bottle, and I drink. Yeah.
-- **Jeff:** That's called justice.
-- **Jeff:** Yeah. Are you ready to go to sleep?
+- **Vy:** It doesn't matter if he knows it's from me. I gotta tell him.
+- **Vy:** Do I can I roll something, or do I recognize what he is?
+- **Vy:** He's not really a monster. He's.
+- **Vy:** Okay. So I go, okay. I'll release you, but you have to promise not to hurt anyone.
 - **GM:** Animals fed, bath taken. It is time to sleep. Vy and Fair and you're both sleeping on a pillow. I need the d 20 roll from the two of you.
-- **Jeff:** 16.
 - **GM:** Okay. You both are able to enter into. The dream catcher. You as you fade into sleep, you see a shop that materializes or materializes around you. Various objects fill, the shelves, and they seem to be in and out of existence, almost too fuzzy to really focus on. It's make out what it is. And before you, it's the same red skinned individual devilish individual that you met before. Theren, Vy, this is all new to you. Welcome back to the dream catcher. Oh, and welcome, your small companion mother, I should say.
-- **Jeff:** Nine, fun size.
-- **Jeff:** Nice to meet you now, I'm fine.
-- **Jeff:** What are the magical objects?
-- **Jeff:** Do you have something that'll keep monstrous bees safe forever?
-- **Jeff:** You are soving talk monsters e state forever?
-- **Jeff:** That looks taller than me.
-- **Jeff:** Oh, I am. But I'm looking for something that can keep them safe when I'm not.
-- **Jeff:** So Miranda knows Americanized versions. That what a gene is?
+- **Vy:** What are the magical objects?
+- **Vy:** You are soving talk monsters e state forever?
 - **GM:** D and DG. Is a there you know, there are different forms of djinn as they're know known as you have encountered two such entities since you've been going. You've encountered the general of the oh, what was the name of that cult? The cult of the earthen prince, and also you've encountered the one in the water that you got the shard of godsbane from. There do exist Air Genies that are very similar in appearance and look to the Americanized one. There are some stuff there. It's mostly like children's stories that you would have heard other people telling their kids about. I was gonna say that you would have heard growing up, but I don't think that's necessarily what Vy would have had growing up.
-- **Jeff:** Let me let me think on that one. How much does it cost?
-- **Jeff:** That is out of my price range, so I will have to pass on.
-- **Jeff:** Assume I just can make my gold appear into my dream.
-- **Jeff:** Can I? Can I? This might the answer can be no. Can Vy be the type of person that picks wildflowers every now and then? And right now, she just had, like, a daisy, and she gives him a Well,
-- **Jeff:** Have no idea what he wants.
-- **Jeff:** Honestly, our trip has been a little chaotic, I haven't had a moment to think. I don't think we're going back on our deal yet.
-- **Jeff:** Apparently, they're not strong enough to stop, from dream communications.
-- **Jeff:** Y'all remember us. We are old friends and have met him a few times. See, I think he invited us to visit him twice.
-- **Jeff:** Hey. You said it, not me.
-- **Jeff:** So I I must ask because. Even in the dream realm, can I can I sign a oath?
-- **Jeff:** Well, I don't know. Maybe we could go on our word. But if you if I promise not to tell Vy, would you tell me why you have the teddy bear in the corner? On ne laisse pas de la mettre.
-- **Jeff:** That's fair. That's. Know a devil is true to his word.
-- **Jeff:** That's fair. No. But this is unfortunately helpful information, and I would have to.
-- **Jeff:** You see, I've been, as a cleric, I've been taught not to go into the light in certain instances. Is there a chance you can dim it or change the color? It is a dream per se, but the whole bright light thing.
-- **Jeff:** Oh, thank you. Maybe superstitious, this does make me feel a little more at ease. I will go through the door.
-- **Jeff:** The DM in both scenarios. The.
-- **Jeff:** The new area of our library, you just got created.
-- **Jeff:** What's the champions on this? You got it from me.
-- **Jeff:** It's fine. You're not even there. That's fair.
-- **Jeff:** What? Much money do have? You guys pull your money?
-- **Jeff:** At this, Vy is interested.
-- **Jeff:** Sorry. Sorry. Sorry to interrupt. This is lovely conversation. Question. Clarification. Can he come back for sleeping with his daughter? His daughter is money to him? Doesn't answer my question.
-- **Jeff:** So bad for the daughter.
 - **GM:** I will be here. Farewell, Theren. Farewell, Vy. And the door behind you opens into a darker gray mist, not a shining bright light.
 
 ## Session 6-25-26
-- **Jeff:** Gonna die. Four.
-- **Jeff:** Real fast. One of the.
-- **Jeff:** Will it do me any good? No. But it sounds like a vibe thing. Did he cut out, or who cut out?
 - **GM:** I just heard I heard one of the spells I can take is loaf. And then you said, I think it would fit Vy, and I was like, I agree. However, I've never heard of a spell called loaf.
-- **Jeff:** Animals or plants. That does mean.
-- **Jeff:** I keep needing to redownload my desktop version of Discord because, legitimately, it works fine except for when we're in a group call, and it just gives up. And so now I have to switch to, like, the Chrome version. Like, the browser version, it's gonna work fine, which baffles me.
-- **Jeff:** I know. Yeah. You don't know, Micah, if you think it's a Mac. Okay. So.
-- **Jeff:** I'm a Windows guy who has Linux operating systems.
-- **Jeff:** Don't think Jeff has nice fancy clothes.
-- **Jeff:** Vy has no change of clothes, probably. Yeah. I was gonna say I'm not positive I've ever thought about that. Jeff might have just for the past two years been wearing the exact same clothes, like, every day. Vy is from a nineties cartoon.
-- **Jeff:** This creature, by the way, we have more weapons to.
-- **Jeff:** Is this the is this the throne proper? How long of a walk is that?
-- **Jeff:** Which way is north? Is north up or down? Okay. No. I was trying to figure out where the eastern outskirts are.
-- **Jeff:** Kinda can. I can spot movement. I'm like the T. Rex.
-- **Jeff:** During that hour, can I tell Arthur all about Roxy? Bless.
-- **Jeff:** Oh, I like her. To, most of us around us, when they see us, they know.
-- **Jeff:** In my whole time, I'm trying to avoid discussing any potential plans he has for his city and region just So I'm not breaking my oath to the king of bees. So I'm completely derailing any conversation to Roxy.
-- **Jeff:** You hear what's in my suitcase.
-- **Jeff:** Me a second. I gotta feed my suitcase.
-- **Jeff:** On Jeff's knowledge that Micah doesn't have of being the son of a queen technically and understand what the decorum would be.
-- **Jeff:** Just gonna go and just keep, like, bowing every other step.
-- **Jeff:** My name's Vy. I'm Jeff.
-- **Jeff:** Four ones a lot of time.
-- **Jeff:** Roughly how tall is he?
-- **Jeff:** And how tall are the stairs this first flight here?
-- **Jeff:** So approximate, I'm eye level with him right now. Jack's looking down on him.
-- **Jeff:** Sticky. Thank you.
-- **Jeff:** Would say, unfortunately, with the coming times, it's not a if there is evil, but more of a when there is evil.
-- **Jeff:** Steph, did you say that? I said that. I mean, how is Oddlwin not, like, common knowledge at this point? He's shown himself to Arthur multiple times.
-- **Jeff:** I Jeff knows the least amount.
-- **Jeff:** Jack was less than five. Are you sure about that? I took your wisdom modifier. I knew five.
-- **Jeff:** It's not that I know more or less than anyone else, my queen. More of just understand the nature of people. Quick question. Out of character. Is what? Is the queen human?
-- **Jeff:** Are we sure she's human? She's apparently twice the size of a 15 foot golem. She just took the rope.
-- **Jeff:** So what do you mean about the size age we are? Isn't Jeff, like, 18, 19 at most?
-- **Jeff:** Don't okay. I guess it depends. How long does it take to become a cleric? Because Jeff got betrayed eighteenth birthday, and then he became a cleric. And then when he left the monastery, he found the bar with the ducks, and that started the adventure, which from my understanding has been months at most.
-- **Jeff:** Yeah. We're on our way to that.
-- **Jeff:** Is that back end the back end of the Why was it, like, five? Did Jeff even understand that?
-- **Jeff:** Oh, yeah. See, wait. Yeah. Coming at me not under yeah.
-- **Jeff:** Did did we keep the head, the glass head?
-- **Jeff:** Did we tell Arthur what's coming after the city? And we have the letter still. Right?
-- **Jeff:** We have we don't we have, like, a real letter.
-- **Jeff:** Just gonna pull on his son of a noble knowledge again. Is it better to ask a question to the queen now about ought to know about the. Monsters apparently attacking the East Outer District. Is it better to ask the queen or, like, wait and ask, like, a guard.
-- **Jeff:** There a specific chess per person?
-- **Jeff:** I want to, like, show off and, like, carry her entire chest and just, like, hoist it on her shoulder.
-- **Jeff:** You need help with that, Karen?
-- **Jeff:** Just try to be nice. Stressed for themselves.
-- **Jeff:** I'm trying to be helpful.
-- **Jeff:** Before we leave, I want to whisper to our back. Hey. Did you two have a thing?
-- **Jeff:** Okay. Did your did her mom and you have a thing?
+- **Vy:** This creature, by the way, we have more weapons to.
+- **Vy:** During that hour, can I tell Arthur all about Roxy? Bless.
+- **Vy:** Me a second. I gotta feed my suitcase.
+- **Vy:** Just gonna go and just keep, like, bowing every other step.
+- **Vy:** It's not that I know more or less than anyone else, my queen. More of just understand the nature of people. Quick question. Out of character. Is what? Is the queen human?
+- **Vy:** Just gonna pull on his son of a noble knowledge again. Is it better to ask a question to the queen now about ought to know about the. Monsters apparently attacking the East Outer District. Is it better to ask the queen or, like, wait and ask, like, a guard.
+- **Vy:** I want to, like, show off and, like, carry her entire chest and just, like, hoist it on her shoulder.
+- **Vy:** Before we leave, I want to whisper to our back. Hey. Did you two have a thing?
 - **GM:** We can gossip later, Vy. I have important things to do. But do find me tonight. I may have some tea to spill. And we will head on out. Just for your own notification, the chests contain of an assortment mostly of platinum pieces. It'd be very difficult to get this amount in gold pieces, but the total amount is 30,000 gold. Each because that is about the amount that you guys should have at this level.
-- **Jeff:** Just straight up put it in as gold.
-- **Jeff:** Is incorrect. 3005. Thank you. 3005. And implies a decimal. 3 thousand 3 5.
-- **Jeff:** It was the only reason We had a whole thing about this one day. In fifth grade, I was the only one in my class who could get it correct and not put an and extra. And we had to do that lesson for three weeks because nobody else understood.
-- **Jeff:** In the same math lesson for three weeks.
-- **Jeff:** Why everything Brandon knows is from her dad.
-- **Jeff:** Shirley.
-- **Jeff:** I still felt pretty rich, with 3,000 gold, so I was doing fine.
-- **Jeff:** Jeff's two main goals is the enchantment, I guess, if we can swing that and then finding a guard and or a guard captain area because he wants it beyond to see if there is a excursion, manhunt, whatever for the future in the East.
-- **Jeff:** I would like to look at some armor.
-- **Jeff:** Is there a way to increase your attunement slots?
-- **Jeff:** Or, like, a rap battle. Like an epic rap battle? Like an epic rap battle.
-- **Jeff:** 30,000 gold? I was just gonna, like, put all the money in my bag and leave the chest. I don't need to carry around a chest.
-- **Jeff:** Sense. And then we'll all know where to meet later instead of each of us blindly wandering around the city.
-- **Jeff:** Looking for a room for. Some amount of nights.
-- **Jeff:** So question because Jeff might be a little bit confused. Actually, Mike is the one that's confused. I was under the assumption we were gonna only be here for, like, a little bit, but then the flyer you just handed out to us said that your ticket sales for the first ever flight that we're waiting for is going on for months. So are we here for months?
-- **Jeff:** Okay. So we know about how long we're waiting?
-- **Jeff:** A água estica.
-- **Jeff:** What kind of math are you running? I guess a standard room, please.
-- **Jeff:** We'll hand over two gold pieces.
-- **Jeff:** I has no concept of time. She's like, oh. Worry about Vy. Vy is on another planet, I guess. I don't know.
-- **Jeff:** I would say with these, maybe you can just point us in the direction of my room, and I will take it there myself. I wanna pay so I can have a room.
-- **Jeff:** Their trust's already there.
-- **Jeff:** I guess Jeff will make his way and drop off the chest. Why want to try to gossip with the front desk clerk?
-- **Jeff:** I wanna ask her if she has any recommendations on places to go or. I was trying to use her knowledge of thief life to learn where the, black market is in the city. Yeah. She wants to make sure there's no animal trading is her ultimate goal. But she she said she was a thief. She's gotta be able to communicate without being suspicious.
-- **Jeff:** Oh, thank you so much. And what was your name again?
-- **Jeff:** Fiora. Well, thank you so much, Fiora. I'm bi. If you happen to, like, hear anything, just let me know. You see, I like my animals.
-- **Jeff:** Oh, this is bulldozer. He's a friendly one, and I scratch under his chin for him to do his little leg thumb.
-- **Jeff:** Have a good night.
-- **Jeff:** Like, there's a bird trying to bury those.
-- **Jeff:** Çok iyi fikir ya, ne oluyor bu?
-- **Jeff:** I guess, can I before I do that, can I ask the front desk person here? Much same as Vybe. Like, I'm in not desperate need, but I'm in need of the of a. Enchanter. Someone who can work on my shield and give it an enchantment or a buff. Is there anyone that you would know that could do work like that?
-- **Jeff:** Love it. Okay. Where would one find this old man smoke?
-- **Jeff:** Head there now, he says, assuming it's still daylight, and I can get there. Well, we got five.
-- **Jeff:** I has changed her mind and wants to help in the kitchen.
-- **Jeff:** Yep. Just gonna meanders my way straight to the kitchen door. Not even, like, thinking to say anything to anyone.
-- **Jeff:** My name's Vy. I'm getting a room tonight, and I was told that you were busy. And I thought I might offer some help.
-- **Jeff:** Well, those are probably just gonna sit right by the fire and takes it out. Yeah. Absolutely.
-- **Jeff:** Well, I had to break clams at one point and just use my modifier for that. So.
-- **Jeff:** What? That's the lowest roll, I think. Second to lowest I could have done. There's some numbers. A seven.
-- **Jeff:** You know? I'm usually good at this.
-- **Jeff:** 24 without the plus two stuff.
-- **Jeff:** Mainly, I wanna have, like, conversation with her.
-- **Jeff:** Is this just like a head in situation? Because I would.
-- **Jeff:** Hello there, friend. Kind in keep sent me your way saying that you might be able to work an enchantment on my shield. It young man fire?
-- **Jeff:** Caled great magical.
-- **Jeff:** I'm hoping to get it enchanted with a an ability to help me stash and bring it out faster.
-- **Jeff:** I'm assuming it's on my back still, so I'll just kinda. Shield on the counter. Oh,
-- **Jeff:** You have malwares?
-- **Jeff:** Assuming they don't have anything better than plus one plate mail armor.
-- **Jeff:** Do you do you think you'd be able to. Enchant plate maker.
-- **Jeff:** Yeah. It's a that is a excellent question. Thanks. Is your chance to make it lighter just for funsies?
-- **Jeff:** Just generic Plate Plus One.
-- **Jeff:** I would be so into that.
-- **Jeff:** Me tell you. I just Google searched D and D enchantments and clicked the first one, and the first thing that pops up is just called certain death. This weapon kills the thing. I'm just like, really? That is your homebrew enchantment? That's the best you could come up with?
-- **Jeff:** Only use once.
-- **Jeff:** I have scale mail in my fucking inventory for some reason. Since when? I don't even know.
-- **Jeff:** Okay. I will take out, like, mail and put on my scale mail, apparently, that I have and call it a day.
-- **Jeff:** Yeah. First, I wanted to ask her. Have you always have you always lived here in Septman?
-- **Jeff:** Can I ask what you did?
-- **Jeff:** I'm I don't really have a home. I didn't have parents growing up. I had a brother who I thought was a soldier, and that wasn't the case. He was stealing from the soldiers. That got us into some trouble. Then I met a guy who I thought was gonna save me, and, that didn't work out. And then I ended up in jail and got out from, the person who put us there gave me a deal. If I changed my ways, I could get out.
-- **Jeff:** Good. I've been very fortunate, and it's not the case for most people like us.
-- **Jeff:** Now get paid to break into places.
-- **Jeff:** Venturing's not for everyone, I'll say. Can't settle down. Like adventure. I love animals and meeting all types of beasts, but.
-- **Jeff:** No. Definitely not.
-- **Jeff:** I read about that. What was going on with that?
-- **Jeff:** This gang wasn't part of somehow group, was it?
-- **Jeff:** It's complicated, but he's part of the past.
-- **Jeff:** Wouldn't be alive long if they were his.
-- **Jeff:** Those people get so annoying.
-- **Jeff:** Don't touch that. I have to do this ritual thing.
+- **Vy:** I would like to look at some armor.
+- **Vy:** So question because Jeff might be a little bit confused. Actually, Mike is the one that's confused. I was under the assumption we were gonna only be here for, like, a little bit, but then the flyer you just handed out to us said that your ticket sales for the first ever flight that we're waiting for is going on for months. So are we here for months?
+- **Vy:** What? That's the lowest roll, I think. Second to lowest I could have done. There's some numbers. A seven.
+- **Vy:** Caled great magical.
+- **Vy:** Yeah. It's a that is a excellent question. Thanks. Is your chance to make it lighter just for funsies?
+- **Vy:** Me tell you. I just Google searched D and D enchantments and clicked the first one, and the first thing that pops up is just called certain death. This weapon kills the thing. I'm just like, really? That is your homebrew enchantment? That's the best you could come up with?
+- **Vy:** Can I ask what you did?
+- **Vy:** Don't touch that. I have to do this ritual thing.
 - **GM:** To, like, hand you a bowl of some of the food or a plate of some food. Go enjoy this. I've got this from here. I'll come out and chat once we're a little more calm. Thank you. Vy, it was. Right? Thank you very much for your help.
-- **Jeff:** Of course. All those are come on.
-- **Jeff:** Ajää, eikös? Wanna try and figure out how to see if there's gonna be, like, an excursion or, like, a hunting thing for the strange beast sighted in the eastern outskirts. Nice. Just kinda figured. Guard area might give more information on that.
-- **Jeff:** Where is the front gate? Didn't hear me. Which ones are the what's that's the where's the front gate? Up here. Sorry. I was trying to figure out where, like, door is, and it's legitimately four walls all the way around.
-- **Jeff:** Hello. I've come to see if I can offer my assistance in tracking down this strange beast terrorizing the East.
-- **Jeff:** I am a member of the Adventurers Guild who was just given accommodation by the queen.
-- **Jeff:** I will teleport through the wall. Do they give a direction for the captain's quarters?
-- **Jeff:** Oh, okay. So do I see this monstrosity at the end of the hallway quite.
-- **Jeff:** Nervous to be like, hello. I'm just here to see the captain. Don't mind me.
-- **Jeff:** I'm gonna knock twice and then.
-- **Jeff:** Do one of those things where someone, like, walks up and, like, knocks out of the door frame.
-- **Jeff:** Hello there, sir. I'm here to offer my services in tracking down this beast in the East.
-- **Jeff:** I'd love to. I don't think an adventure party will would hurt gaining a healer. I'm only here for a few days and wanna offer my services to the best of my abilities.
-- **Jeff:** Fantastic. I know someone who also loves bees and tracking them.
-- **Jeff:** Lynn, I know. Yes. The probably Peter.
-- **Jeff:** Yeah. I know. He's Arthur, that's the king of, use of.
-- **Jeff:** Do you have any idea if they're meeting somewhere that I could catch up.
-- **Jeff:** Wonderful. Then I will go there now.
-- **Jeff:** Guess I'm gonna start heading there. From the map, I'm assuming the town square is in the town center, question mark? Or Okay. So I have to go past the.
-- **Jeff:** I'm I was trying to not say hotel because that was not what we were staying at. I we're going I'm gonna have to go past the inn anyways, so I might be able to go talk to Vy on the way there.
-- **Jeff:** Don't know. Touch it.
+- **Vy:** I'd love to. I don't think an adventure party will would hurt gaining a healer. I'm only here for a few days and wanna offer my services to the best of my abilities.
 - **GM:** Morton's looking like oh, yeah. Dame is kinda like, wouldn't have lived as long as I have. More information's not always the best. I'd be curious to hear what you had to say eventually, but I might have to turn in for the night. It's currently, like, 05:30. But she's a little old. Just don't burn down my shop. Like, gets up to go, feel free to use whatever is at your disposal. I will give you some time to formulate and think about your plan. I'm gonna hop over to Vy and Jeff. Where are we? Oh, you were heading back to the mountain and the bandit. Right? The inn? Okay. The excitement at the end is starting to kinda dwindle down a little bit, but there are.
-- **Jeff:** That is somebody who did not mean to do that.
-- **Jeff:** I'm gonna just hold my earpiece real fast because I can talk to Vy. And she'll be like, hey, Vy. Are you still at the inn? Yeah. Didn't you just walk in? I guess you can see me. You where are you? Look up and then straight back. Yeah. I can see through a dragon and a nuke. Try to get a little harder. I see you in the back there. I'm kinda close to the guy with the bazooka gun.
-- **Jeff:** Jacob is like, I regret giving them access to place things.
-- **Jeff:** Just, like, actually, campaign. Only for Jeff.
-- **Jeff:** I I thought I would ask if you wanted to go on an adventure. Apparently, Clint is leading a party in a campaign against a mysterious creature causing problems. A creature? I do know you love creatures as you become an active creature is it? No one know that mysterious. Oh, an undiscovered creature? Apparently, the only information we have thus far is that it's big and then can disappear without a trace after causing. Death problems are like monetary problems.
-- **Jeff:** It seems to just be attacking local markets and shops, but they're trying to get ahead of it before it escalates. If you wanted to come wet, I'm gonna go meet Clint in the town square. Sometime between now and sunset. Yeah. Yeah. That's good.
-- **Jeff:** Can you pull up the existing one from Petersburg?
-- **Jeff:** Twist. Change our plans and go back to Petersburg and prepare for Montreal.
-- **Jeff:** Before we head out, just gotta let my new friend know that I'm not gonna be out here. Okey dokey. I'm gonna pop my head in the kitchen and say, hey. Got a new another venture call.
-- **Jeff:** Yes. Yes. I will be.
-- **Jeff:** High top. It's better like. Mountain. High top. Okay. To get everyone to the peak. That's It works by the second.
-- **Jeff:** Worse by the second. No. I would like this. I would like to run it right by.
-- **Jeff:** Alright, Jeff. Let's go. Before we go, I just would like to ask because it sometimes happens. We don't have to go, but it's 08:00 if anyone else does. We're I think we're good. Just wanted to, like, hear.
-- **Jeff:** What's for your agreement with the tavern?
-- **Jeff:** And how long has he been trying to use that line?
-- **Jeff:** Nedoplný cholesterolu.
-- **Jeff:** Hey,
-- **Jeff:** Honest to god for a second there, I thought that token was someone being hued. Yeah. But just like that quick, like, look up moment.
+- **Vy:** I I thought I would ask if you wanted to go on an adventure. Apparently, Clint is leading a party in a campaign against a mysterious creature causing problems. A creature? I do know you love creatures as you become an active creature is it? No one know that mysterious. Oh, an undiscovered creature? Apparently, the only information we have thus far is that it's big and then can disappear without a trace after causing. Death problems are like monetary problems.
+- **Vy:** Worse by the second. No. I would like this. I would like to run it right by.
+- **Vy:** What's for your agreement with the tavern?
+- **Vy:** Honest to god for a second there, I thought that token was someone being hued. Yeah. But just like that quick, like, look up moment.
 - **GM:** We'll see you then. Alright. We'll go ahead and load up. It's there, and we're gonna say you're heading to the tavern to do your agreed upon performance, which we'll get to in a little bit, but then we'll get to our middle area here in the city center. You head to the city center, Vy and Jeff, and you do see and Mika all kinda hanging out. Oh, Mika? Yeah. And this looks so good. It's the staff. Yeah. You're right. Yikes. Oops. Yeah. Like, oh gosh. Okay. We're gonna move her down here. Put a little kind of shout out to you. Ah, bye, Jeff. Welcome back.
-- **Jeff:** My friend, if you'll have us, yes, I hear that you're going on a expedition searching for unknown.
-- **Jeff:** Hi. I suppose. No. I'm glad you're trying to help the city out. We're only here for another day, and I figured that we could help you given our history. That definitely happened.
 - **GM:** Yes. Some parts of it definitely happened. Yeah. It's oh, goodness. Well, let's see. I figured we spread out along the eastern section, and we can you know, I'll take one block and you can take another. This will be a lot. We'll be able to cover a lot more ground with you all. Vy, is bulldozer going to be with you, or would he be able to run his own block, do you think?
-- **Jeff:** He could probably run his own blog. I haven't had any glimmer. With his nine swords? Not I've not had a long rest, so nothing's equipped. 1 ano 700. Yeah. Darkness. Yeah. Do we have permission to use a thalamus or decantrum? We have permission to we have.
-- **Jeff:** Since it'll be dark, I'm sure we have ways of lighting flares up, and maybe we can just I was wondering if it's not a maternity because I make a flare somehow. Probably not, but that's okay. We could do a booming voice. Yeah. Ear. I don't oh, no. Yeah. Yeah. Yeah. Yeah. I mean That's that guy. I mean, we could just turn our torch, like, red and then, like, throw it real high or green, I guess, maybe. If it's an athletic role, probably. Great. Either way, Brent.
+- **Vy:** He could probably run his own blog. I haven't had any glimmer. With his nine swords? Not I've not had a long rest, so nothing's equipped. 1 ano 700. Yeah. Darkness. Yeah. Do we have permission to use a thalamus or decantrum? We have permission to we have.
 
 ## Session 7-9-26
-- **Jeff:** Gözlük şeymiş, baş başa.
-- **Jeff:** Wies is Rice.
-- **Jeff:** Yeah. Still up. It's still up.
-- **Jeff:** I'm slightly confused. I'm in. I wanna see what it does. But currently, your applied music is city with the mood of ominous, casually, whimsical.
-- **Jeff:** Is city, ominous, casual, whimsical, unless this is.
-- **Jeff:** Oh. I think that's what it's gone through. I see. I'm sorry. These are not all applied at once. Now we're just sitting.
-- **Jeff:** Real quick before we technically start, I remember saying last session, I noticed I was not I didn't have as many spells prepared I was capable of. I did not add them yet. I didn't know if you want it. I didn't think about it, and I kind of forgot. So right now, if you wanted me to wait until a long rest to add them or just to let you know what I added.
-- **Jeff:** I know I talked to you at one point about a spell I wanted, but we weren't sure how I was gonna get it.
+- **Vy:** I know I talked to you at one point about a spell I wanted, but we weren't sure how I was gonna get it.
 - **GM:** Yes. I that is a work in progress. I am figuring out how to tie it into the general narrative, but we'll find we'll find it. Alright. So last time you guys got to hang out in Stetvin. Jeff, you have some items that are being enchanted currently, your shield as well as your armor. Vy, you helped out with some food going back to your days of rescuing prisoner thirteen from so, so long ago. And Theren is in a battle with an old lady over a cursed book. As of right now, Jeff and Vy are heading off with Plinth, Mika, and the guy whose name I to find a monster that has been terrorizing part of the city, while Fairn is returning to the Mountain and the Bandit Inn, in order to have a bardic performance so that he doesn't have to pay the 2 measly gold a knight. And so we will go ahead and load into our scene here of the city. Alright. Vy and Jeff, we're gonna be starting with you today. You have headed off with Plinth and Arnak and Mika, and this is the section where a lot of the attacks have been focused on. You can kind of place your tokens wherever you would like to stand kind of guard. Flint and Mika and Arnak, we'll all put them down once you've kinda found a spot. Yeah. You could be you're gonna be on the roof. I love that. It's just like say, alright. Let's go keep guard. Jeff's like, alright. Tails of roof. It's a little early for I don't know what the this world's equipped.
-- **Jeff:** Put it down. The maps is really big.
-- **Jeff:** Waterfall unlock. My god. Wait. He's actually here too.
-- **Jeff:** What's the seed do? Now we're ominous.
-- **Jeff:** Bu ne ya? See everything.
-- **Jeff:** You're really good at binoculars.
-- **Jeff:** Okay. Do I see anything from my high vantage point, higher vantage point?
-- **Jeff:** We for sure heard stuff.
-- **Jeff:** And I guess I would like to try and get off the building.
-- **Jeff:** I'll take my time. I rolled the 21, though. I think it's good.
-- **Jeff:** Okay. Then I guess I'm gonna go, like.
-- **Jeff:** Time is it? So the reason I asked is there, like, lights coming out of these buildings here?
-- **Jeff:** Makes sense. I guess I'd like to, like, give the shadow of this tree kind of thing and then, like, cross to the shadow of a tree.
-- **Jeff:** Time I had heavy armor.
-- **Jeff:** It does. I rolled a one. So we're two. Just hear him whispering to himself, I am so stealthy.
+- **Vy:** Put it down. The maps is really big.
+- **Vy:** And I guess I would like to try and get off the building.
+- **Vy:** I'll take my time. I rolled the 21, though. I think it's good.
+- **Vy:** Time is it? So the reason I asked is there, like, lights coming out of these buildings here?
+- **Vy:** It does. I rolled a one. So we're two. Just hear him whispering to himself, I am so stealthy.
 - **GM:** You it's you think you're very stealthy. Vy, he's, like, doing the, like, like, pop in his chair. Shink. Shink. Shink. Shink. As he's going. But he's he know, to be fair, he is getting in the shadow shadowiest of areas. You can't see me. You can't see me. You can't see me. But you are able to get over kinda to that area. Vy, what are you doing in this moment?
-- **Jeff:** How tall is the rock I'm standing by?
-- **Jeff:** Am I eye level with the statue?
-- **Jeff:** Trying to have a steering contest.
-- **Jeff:** That's why I've missed every.
-- **Jeff:** Is this statue moving, or am I moving?
-- **Jeff:** Yeah. I'll move to investigate. Which way? Which direction we're just.
-- **Jeff:** Hopefully, I don't know. I'm gonna tell bulldozer to stay and alert me if somebody comes by.
-- **Jeff:** I would like to move stealthily following shadows.
-- **Jeff:** Time to shine. Roll to 19.
+- **Vy:** I would like to move stealthily following shadows.
+- **Vy:** Time to shine. Roll to 19.
 - **GM:** 19, you are very, very stealthy, slinking from one shadow to the next as you kinda move up down the road. Like, let me show you how it's done, Jeff. It's actually you're like I'm gonna say I'm gonna have you move right up to Jeff. Jeff, you're like, I'm so sneaky. I'm so sneaky. And then Vy is just next to you all of a sudden. Hazel, chill out. You still hear it's silent for a moment, and then you hear more crashing sounds coming now from a little, I'm gonna say, directly to the north of you.
-- **Jeff:** So how thick is this brush here? Like, is it, like, impossible to get through, or can I, like.
-- **Jeff:** Have you played or heard of the game called Whitechapel? Have you played or heard of the game called Whitechapel? It's a board game. Is almost exactly this concept, which I think is kind of funny. As constables trying to find Jack the Ripper. So you just hear, like, noise clues like this, and you have to try and track him down via, like, just sound clues, and Jack the Ripper's just trying to escape.
-- **Jeff:** 21. 13.
 - **GM:** 13. Vy and Jeff, you both see kind of rounding the corner. This large gray beast. It seems to have no hair or I almost said skin. It doesn't have any hair or, like, feathers or anything on it. It's just, like a like a light gray. Oh, yeah. Basically, like, a naked mole rat, except it has very large, teeth and glowing yellow orange eyes. So both of you see that. Jeff, with your what was your, perception in '21? '21, you notice at the top of the building, crouched like they're trying to hide, but their stealth did not get higher than your perception, you see a small cloaked figure hiding on the roof staring at you guys. This creature is has ripped up a fence post and is like gnawing on it, almost like a bone. You do notice as well, especially you, Vy, since you've kind of dedicated a lot of your time to like, you know, bulldozer and other monstrosities, This thing does not look to be in the best condition. Like, you can see the ribs poking through. It seems like it's not super well fed, hence probably why it's trying to eat a fence post at this current moment.
-- **Jeff:** Can I make a roll to see if I know what kind of beast it is?
-- **Jeff:** I recognie ada servis.
-- **Jeff:** Can I get speak with monstrosity, please?
-- **Jeff:** We gotta go help him. He's hungry. Yes. He's been eating people's property. Don't know what I would Are you gonna tell me about the person on top of the building, or do I need to pretend I don't see them yet? Because I did not roll out. Guess it is future. Oh, no. So where I'm at is I was gonna cast a spell, but I don't know if I can just do that willy nilly out of combat. I mean, I'm assuming I can.
-- **Jeff:** Was gonna cast sacred flame on the person on the roof in hopes that it will light them up because it cast a flame like radiance that descends on a creature I can see.
-- **Jeff:** Hoping to use this as more of, like, a beacon to, like, alert Mika and or I to where the person is.
-- **Jeff:** I get it. Oh, I yes. I don't under I I could fully understand that if it was, a spell off rip because that's an action which is theoretically, like, Atkins. But can chips are all at will. At least this one is. Oh, never mind. This is action. I'm so sorry. This is right at will. Poor will.
-- **Jeff:** I'm not even trying to use it as an attack if I'm being honest with you.
-- **Jeff:** Yeah. That is the goal of it. It's more just it has like, if I can make it not even do damage, I'm super for that. I'm trying to do, like, a, like, a flare almost. I'm super for that.
-- **Jeff:** Well, it's radiant, so I'm gonna go with, like, a orangest kind of thing.
+- **Vy:** Can I make a roll to see if I know what kind of beast it is?
+- **Vy:** Was gonna cast sacred flame on the person on the roof in hopes that it will light them up because it cast a flame like radiance that descends on a creature I can see.
+- **Vy:** I get it. Oh, I yes. I don't under I I could fully understand that if it was, a spell off rip because that's an action which is theoretically, like, Atkins. But can chips are all at will. At least this one is. Oh, never mind. This is action. I'm so sorry. This is right at will. Poor will.
+- **Vy:** Yeah. That is the goal of it. It's more just it has like, if I can make it not even do damage, I'm super for that. I'm trying to do, like, a, like, a flare almost. I'm super for that.
 - **GM:** Alright. Vy, you see you're asking you're like, hey, we gotta we gotta go help this creature. And Jeff, like, reaches out his hand and you see this, glow, emanating from the rooftop. And from the shine of it, you notice the crouched individual. You also hear, from a distance some footsteps, as you imagine that plinth and the rest of them were kind of coming in. Position having been exposed, the crouched, you'll see the gray creature kinda looks up at the light first, kind of being distracted by that. It's a pretty simple creature. But the cloaked individual is gonna stand up having been seen and is gonna draw and aim a bow at you. And at this point, I will have you guys go ahead and roll, some initiative. While you're doing that though, we're gonna quickly hop over to.
-- **Jeff:** Did you set to fighting as one? Wanted to go last. That's good.
-- **Jeff:** And the campaign.
 - **GM:** Where we have Vy and Jeff.
-- **Jeff:** They're tavern fighting me. Is that why I'm here?
-- **Jeff:** Got a 19.
-- **Jeff:** Just gonna wonder how you're gonna do this. I didn't know if it would let you, like, just pull up both maps side by side kind of thing, and then you just pan back and forth. It's easier to, swap scenes.
-- **Jeff:** I wanna ask a question, and I'm totally okay with the answer being no. You might have food supplies in my bag for bulldozer that I might not actually put in D and E Beyond.
+- **Vy:** They're tavern fighting me. Is that why I'm here?
+- **Vy:** Just gonna wonder how you're gonna do this. I didn't know if it would let you, like, just pull up both maps side by side kind of thing, and then you just pan back and forth. It's easier to, swap scenes.
 - **GM:** I would leave that up to you. Would Vy carry, things for bulldozer in your bag? Yeah. Then, yeah, absolutely, you can have those. Holy crap. That seems more like it. Alright. Combat here. Up first is Linf, so he's gonna run. Next is Mika, who's also going to run, but a little bit better than Plinth. Oh, she's actually close. She'll get kinda up there. Not quite close enough to initiate any attacks, but you have Mika with you at least. And then, Arnak, they rolled in oh, Arnak. Poor buddy. Doesn't have very long to go. Vy, it is you up first.
-- **Jeff:** I would like to pull a fish out of my backpack. Have speech. And I'm gonna move, like, 35 feet. And be like, do you want a fish? You wanna come get the fish?
-- **Jeff:** That was in MAT 20, by the way. Just kinda specify that.
+- **Vy:** I would like to pull a fish out of my backpack. Have speech. And I'm gonna move, like, 35 feet. And be like, do you want a fish? You wanna come get the fish?
 - **GM:** Someone is definitely interested. You, like, see its mouth beginning to, like, drool from the food, and it's nice. He is very interested in the food that you have, and he's staring directly at you. You absolutely have his attention. We'll see how it goes from there. Up next, Is going to be the hooded individual. They are gonna step forward and look at you and lose two arrows at you, Vy. That is a 23 to hit. And a 21 to hit.
-- **Jeff:** Having Jeff AC. So It's great.
-- **Jeff:** 15 total.
-- **Jeff:** You rolled lower than the big bad monster. Apparently, I'll go five and fifteen. I'm assuming that this individual on the roof is humanoid.
-- **Jeff:** And I cast old person.
-- **Jeff:** I think I can. It's been a long rest. Right?
-- **Jeff:** Good. I still read barbs then. Yes. Yes. Not at the last time.
-- **Jeff:** You magically distract and trigger a creature and turn its moment of uncertainty into encouragement for another creature. The triggering creature must reroll the d 20 and use the lower roll, and then I choose another one person to give advantage. I've never done, so that's cool.
-- **Jeff:** It does not succeed.
-- **Jeff:** So just to clarify, they are paralyzed. How is it performed?
-- **Jeff:** They're incapacitated. Speed is zero. No saving throws. Strength or dexterity. Attack rolls against them have advantage. Attack rolls that succeed automatically.
-- **Jeff:** Additionally, for incapacitated, I don't know if they do, but if they had any concentration, it's immediately broken.
-- **Jeff:** That would be action. I don't have a bonus action.
-- **Jeff:** Oh, I didn't say this out loud, but can I give Vy advantage?
-- **Jeff:** Nope. So fair. Just go with what you said.
-- **Jeff:** Alcancei senhor. Tchau, boa tarde.
+- **Vy:** You rolled lower than the big bad monster. Apparently, I'll go five and fifteen. I'm assuming that this individual on the roof is humanoid.
+- **Vy:** And I cast old person.
+- **Vy:** I think I can. It's been a long rest. Right?
+- **Vy:** You magically distract and trigger a creature and turn its moment of uncertainty into encouragement for another creature. The triggering creature must reroll the d 20 and use the lower roll, and then I choose another one person to give advantage. I've never done, so that's cool.
+- **Vy:** They're incapacitated. Speed is zero. No saving throws. Strength or dexterity. Attack rolls against them have advantage. Attack rolls that succeed automatically.
+- **Vy:** Additionally, for incapacitated, I don't know if they do, but if they had any concentration, it's immediately broken.
+- **Vy:** Oh, I didn't say this out loud, but can I give Vy advantage?
 - **GM:** With that being said, Vy, it is now your turn.
-- **Jeff:** Would have say, it's okay. It's okay. Can I help your shoulder?
-- **Jeff:** Gonna cash in my advantage. Who's cashing? Cashing the advantage?
-- **Jeff:** You choose a creature that has advantage, and it's an extra attack roll, ability check, or saving throw. I'm glad you did that. 18.
-- **Jeff:** I'll just refund these. Hunter mark the person on the roof.
-- **Jeff:** At the end of the turn, though. So that's why.
-- **Jeff:** Yes. So question for you before you roll because, technically, I used the rebarbs on my turn, but that was through the. But that was my turn, and it now is past my turn. So I still now have a reaction. Does.
-- **Jeff:** And using it okay. Okay. Yeah. Well, hold on.
-- **Jeff:** Okay. So it uses silvery bars without using a spell slap, but it still uses my reaction. Gotcha. Okay. I gotcha. Makes sense.
-- **Jeff:** I'm gonna go hypothetically, I'm gonna go five. I then cast misty stuff to get on the roof. And then do another five, and I'm going to attack them with my greatsword.
-- **Jeff:** 19.
-- **Jeff:** Yes. So can I just say off Ip, though, that I wanna not kill them if it does?
-- **Jeff:** So it is two d six plus six. I'm gonna expend a charge and add another two d six cold damage. How does that work with critical, though?
-- **Jeff:** Even work. I can just do more. That's 30 damage.
-- **Jeff:** That was legitimately everything I could.
-- **Jeff:** 05:10. Yeah. I'm gonna go fifteen, twenty, and just be on this side of her.
+- **Vy:** Gonna cash in my advantage. Who's cashing? Cashing the advantage?
+- **Vy:** You choose a creature that has advantage, and it's an extra attack roll, ability check, or saving throw. I'm glad you did that. 18.
+- **Vy:** Okay. So it uses silvery bars without using a spell slap, but it still uses my reaction. Gotcha. Okay. I gotcha. Makes sense.
+- **Vy:** I'm gonna go hypothetically, I'm gonna go five. I then cast misty stuff to get on the roof. And then do another five, and I'm going to attack them with my greatsword.
 - **GM:** Top of the round. Fifteen, twenty, 25, 30. There's Plinth. Plinth has made it there. He is going to hoist up his sword, and he is going to attack. As all he sees in this moment is a huge creature screaming, and he's by one of his favorite people, Right. He's two handing this. That's one hit. Second attack is. A natural one, so that's a miss. So that is six points of slashing. Why is it not. And since it's this flaming sword, 10 points of fire damage. The beast is going to swing wildly once again. One thigh, I'm gonna roll a d six. Do you want one and two, three and four, or five and six? Three and four. Alright. Mika will be lower than you. Plinth will be higher than you. Plinth. So he the creature is going to swing an arm around that plinth as it's taken damage. That is the 25 that is gonna hit. Hey. That's gonna hurt a little bit. Plinth takes the claw to the side, as it whips around and smacks him. Up next is going to be Mika. Was going to repeat her turn, smacking with the quarter staff. Är det snacka rätt? Is going to hit. Four. Oh. 12 points of damage there. And then flurry of blows as well. En. Alright. This thing is taking a little bit of damage. Our next is gonna run, and he is not gonna be able to make it. So while I'm moving his token, Vy, what are you trying to do? I will say you're you were recognizing at this point that there's not much you can do. You've slowed it down and kept it from attacking a lot, but Jeff just inflicted a ton of damage on its master.
-- **Jeff:** I wanna scream at the master. What have you done to this poor thing? And I'm going.
-- **Jeff:** I don't wanna hurt it. It's just baby. Why do I have that in my inventory? I don't know. I guess I will. I guess attack it with the intention of not murdering.
-- **Jeff:** Nope. 19 plus 11.
-- **Jeff:** James, reworking our next p g. So nobody did. Be fair. My understanding, 30 is supposed to be impossible.
-- **Jeff:** Still got it. You still got it? Yeah.
-- **Jeff:** Yeah. Well, it was it was my turn again.
-- **Jeff:** Might as well. It's only a first level. Silver barbs.
-- **Jeff:** Spell or magical effect for some odd reason.
-- **Jeff:** Oh my god. I gave it to myself. Thank god.
-- **Jeff:** One. Not much better this time though. Eleven.
-- **Jeff:** I would like to use half my movement right off. We have to stand on that.
-- **Jeff:** I will. Does this work? It'd be so funny if it works. How do I do shapes again, this blessed thing?
-- **Jeff:** This is not this is not gonna wanna work. Please, Lord God Almighty, I can't do it anyways. Never mind. Don't mind me cheating.
-- **Jeff:** I was gonna I was gonna see if I could do the cleave, but it takes three charges, and I used one of them. Though I don't actually have a recharge. Okay. I'm going to Oh, I messed up earlier. It's all good and fine. I'm so stupid. That's so sad, actually. I forgot to use divine strike with my, like, crits. So that's, like, two d nature. Yeah. It's fine. I will I will just I'll just attack the girl again.
-- **Jeff:** K. I'm gonna do I'm doing kind of okay. Whatever. Plus another two d six.
-- **Jeff:** One of them was radiant if that matters, but I don't know.
-- **Jeff:** Why does Bell. Will bonus action casts your chilling weapon. I'm doing at the third level because why not? I had gloves at one point, but I obviously don't think they're.
-- **Jeff:** I had do I not have that? Is that not just a deep Oh, it's hiding. I had scroll over. I had to scroll over. I didn't realize that. Anyways, 24 to hit with the spiritual weapon. And that's another 11 points of damage.
+- **Vy:** Yeah. Well, it was it was my turn again.
+- **Vy:** Spell or magical effect for some odd reason.
+- **Vy:** I would like to use half my movement right off. We have to stand on that.
+- **Vy:** Why does Bell. Will bonus action casts your chilling weapon. I'm doing at the third level because why not? I had gloves at one point, but I obviously don't think they're.
+- **Vy:** I had do I not have that? Is that not just a deep Oh, it's hiding. I had scroll over. I had to scroll over. I didn't realize that. Anyways, 24 to hit with the spiritual weapon. And that's another 11 points of damage.
 - **GM:** 11 points of damage taken. She's in the orange. Alright. Flint is here. Five, ten, fifteen, twenty, 25, 30. It's just action a dash to get up to the creature, and that's all he can do. Mika, 15, is gonna move over. Me I'll say that they have noticed at this point, Vy, that you are not, like, your strikes that you're aimed you've aimed at this creature are not intending to kill. So they are picking up on the, we're not killing this thing for some reason. Okay. We'll trust Vy. We like Vy, so we're gonna trust her. That's not gonna hit, though. That is gonna hit for eight points of bludgeoning. And then flurry blows again. Dang. 13 bludgeoning. Okay. That's it for Mika. Just gonna run over, but he is now officially somewhat within the divide is your turn. It have to be? I mean, I guess you could you could hold your action if you want to.
-- **Jeff:** How tall is the rest of this roof?
-- **Jeff:** Five and fifteen minutes. Thirty five. Not I'm not punching. I'm so sorry. I'm using my blade. I was like, yeah.
-- **Jeff:** You know, why not? Let's punch. I'm mad. No. Don't do it.
-- **Jeff:** Well, I rolled a 15 to hit.
-- **Jeff:** Bless. So it's either oh, and she's hunters mark too.
-- **Jeff:** You want do you want me to roll the damage from my blades, or do you want me to do the unarmed strike damage?
-- **Jeff:** I'm gonna do the unarmed strike. They're just six damage.
-- **Jeff:** I misrolled that. I'm Wait. I'm. Okay. So I still have and then for my attack, second attack, I use the drapes or do I need to punch again?
-- **Jeff:** 31. That's a crit.
+- **Vy:** Well, I rolled a 15 to hit.
+- **Vy:** You want do you want me to roll the damage from my blades, or do you want me to do the unarmed strike damage?
+- **Vy:** I'm gonna do the unarmed strike. They're just six damage.
+- **Vy:** I misrolled that. I'm Wait. I'm. Okay. So I still have and then for my attack, second attack, I use the drapes or do I need to punch again?
 - **GM:** That, yeah, that hits. So don't mess with Vy.
-- **Jeff:** 14 piercing.
-- **Jeff:** Then I get to roll hunter's mark again.
-- **Jeff:** I really want it to be like mine or some you know, like, that's mean. Nonlethal.
-- **Jeff:** I need to know how steep is the roof.
+- **Vy:** Then I get to roll hunter's mark again.
 - **GM:** Are you asking if she's just gonna down? Gonna honestly, it's steep enough, and I think Vy hit with enough force. Here's what I'll let you do. Vy, she's gonna tip over and start rolling down. Are you gonna as I'll let you as part of your, like, finishing move or bonus action, are you gonna try to keep her keep her held, or are you just gonna let her fall off the roof?
-- **Jeff:** Do I think letting her fall off the roof would kill her? Oh, she's rolling off the roof.
-- **Jeff:** What would the creature try and bite? You can't. That's so sad.
+- **Vy:** What would the creature try and bite? You can't. That's so sad.
 - **GM:** Anything else from you, Vy? Alright. She's unconscious. Let me see real quick. Yeah. Okay. Didn't die immediately. Theren, it's back to you. Back to you already. As you're performing, you're just tied with Malondro, and you feel like the end of the performance is drawing near.
-- **Jeff:** Maybe they should look really bad.
-- **Jeff:** You should look at this really fast. Is that my chair? Not the. Think probably seen a little bit.
-- **Jeff:** I probably 60 22.
-- **Jeff:** Have seven HP.
-- **Jeff:** Bir de hangi devirde düşünüyorsunuz?
-- **Jeff:** I'm going to, as soon as I find it, do the action where I can give myself a bunch of light.
-- **Jeff:** I know Divinity Preserve Life. I can restore 65, but I can only restore up to half, which for me is a 154. I'm just gonna heal up to that. I have 10 points of healing to whoever needs it if they're below.
+- **Vy:** I'm going to, as soon as I find it, do the action where I can give myself a bunch of light.
 - **GM:** K. I think the only one Vy, did you take damage from the arrows?
-- **Jeff:** Probably not to blow half, though. I mean, no. I'm it's down 15 points total.
-- **Jeff:** Yep. Then there's a survey. It's fine.
-- **Jeff:** That's that is a action. So I will then draw a bonus action, move my thing over here, and swing with virtual weapon.
-- **Jeff:** 34. Double down.
-- **Jeff:** Do I get hit with sacred attacks and Clint gets hit with one? It's I yes. I get it.
-- **Jeff:** Will walk over. And I will hit with my blades to do. Lost the damage, but nothing that's gonna kill.
-- **Jeff:** 14 damage.
-- **Jeff:** I'll swing with I'll do the second hand attack.
-- **Jeff:** Come on, just calm down. Well, stop hitting.
+- **Vy:** That's that is a action. So I will then draw a bonus action, move my thing over here, and swing with virtual weapon.
+- **Vy:** Will walk over. And I will hit with my blades to do. Lost the damage, but nothing that's gonna kill.
+- **Vy:** 14 damage.
 - **GM:** Inspiration. That's awesome. Very nice. Alright. Excellently done. Crowds are cheering and shouting as the bardic battle has come to an end. But the and we'll divvy up some golden stuff in a moment. But the lethal battle is still continuing as the gray render. It now has four options. We'll do one Mika, two Plinth, three Vy, four Jeff. It was the reaction to being hit. So the it just really likes you, Jeff. You got a bite in two claws coming at you. That is the 19 on the bite. That is 17 points of piercing damage, and I need you to give me a strength saving throw. 17 succeeds. You are not knocked prone. Two claws. That's a 15 to hit. Second one, 22. Alright. That'll be 13 points of slashing damage.
-- **Jeff:** Like my arm with that.
-- **Jeff:** Will just tacosort. Keep messing this up. Yes, baby. What? I'm seven plus 11. It's eighteen of the day.
-- **Jeff:** And then I will bonus action, spiritual weapon, hit. Also 23 to hit. And then it will do 10 points of damage.
-- **Jeff:** Because maybe it just deserves another chance and a better home.
-- **Jeff:** Kill anyone, I guess.
-- **Jeff:** I was just a minor. That's what he says. It's just like it should reeks, like, just, like, dash the hell up.
-- **Jeff:** What is it? What does a person look like when he's at 25% of his original health? Is it just, like, arm kind of, like, two?
-- **Jeff:** Can I pick through her pocket?
-- **Jeff:** I recognize any of the names?
-- **Jeff:** Does this scroll have worked?
-- **Jeff:** I don't recognize this.
-- **Jeff:** Ask if Jeff recognizes it.
+- **Vy:** And then I will bonus action, spiritual weapon, hit. Also 23 to hit. And then it will do 10 points of damage.
 - **GM:** Actually, you know what? Both of you wait. Hold on. Hold on. I forgot that you had some spells that you took, Vy. What spells what this is what third level spells do you have?
-- **Jeff:** Абзор, а juster level? Itwo thousand 400 and hundred 4 404.
-- **Jeff:** Less than 15. So let me see.
 - **GM:** Okay. I'm gonna say, Jeff, you have no idea. Vy, this is a scroll of fear. Terrifying spell. Other than that, you also find let's see. You also find 85 gold in her pockets.
-- **Jeff:** Well, I'll temporarily take that now.
-- **Jeff:** I don't see anything that would cause her to. Control the monstrosity.
-- **Jeff:** Okay. Can I go look at the the creature's shoulder?
-- **Jeff:** I will poke the lump.
-- **Jeff:** Oh my god, is that its baby?
-- **Jeff:** Eyes. Eyes. It's a baby.
-- **Jeff:** Anybody have a blanket or a towel I can wrap it in?
-- **Jeff:** I walk gently towards the baby, and I'm like, hey. Come here. You can come here.
-- **Jeff:** I wrap it up very gently and slowly in the in the cake and pick it up in my arms.
-- **Jeff:** Okay. I know we've talked about this before. I'm wearing the helm of comprehending languages. Can I understand it?
-- **Jeff:** Well, I'm gonna start singing a lullaby that Vy definitely knows from her brother that's a pair of her growing up.
-- **Jeff:** Cool. Cool. Cool. Cool.
-- **Jeff:** Be careful. It's a mom. But did it kill anybody?
-- **Jeff:** Baby. I will be calling bulldozer and glimmer over to me at this point for the sake of.
-- **Jeff:** It's nothing because it was just for his free room and board.
-- **Jeff:** I would like to go back to the So I would like to ask where they're gonna take the prisoner just because I said I would help out. So I'm gonna see wanna see it to completion. I'm assuming we're not doing anything tonight, so I'd love to short rest, which means probably back to hotel.
-- **Jeff:** Yes. I will ask Lynn because he was leading this expedition what his plan I'm hoping maybe I can meet up with him tomorrow if he's, like, planning on continuing along.
-- **Jeff:** Would like to join you then.
-- **Jeff:** Then that's my plan.
-- **Jeff:** How is bulldozer and glimmer reacting so far to the new baby?
-- **Jeff:** We got a friend.
-- **Jeff:** I want to go back to the hotel so I can go into my suitcase of magical animals and see if there's any books or resources so I can determine what kind of animal monster this is what I need to do for the baby. And if I don't find anything, I wanna take one of my special pieces of paper out that I have to, like, write letters, and it goes off really fast to send it to Newt asking for advice.
-- **Jeff:** I have it at, like, 1%, and I can still hear it constantly.
-- **Jeff:** Honestly, though, it is low as it's going. It's kinda nice because then it's like, you can kind of hear it sometimes, and it sets a little bit of a background sound.
+- **Vy:** Okay. Can I go look at the the creature's shoulder?
+- **Vy:** I walk gently towards the baby, and I'm like, hey. Come here. You can come here.
+- **Vy:** I would like to go back to the So I would like to ask where they're gonna take the prisoner just because I said I would help out. So I'm gonna see wanna see it to completion. I'm assuming we're not doing anything tonight, so I'd love to short rest, which means probably back to hotel.
+- **Vy:** I want to go back to the hotel so I can go into my suitcase of magical animals and see if there's any books or resources so I can determine what kind of animal monster this is what I need to do for the baby. And if I don't find anything, I wanna take one of my special pieces of paper out that I have to, like, write letters, and it goes off really fast to send it to Newt asking for advice.
 - **GM:** He just had an epic bard battle with Oddlwin. Alright. So we're gonna jump back and forth between Theren and Vy. And then, Jeff, if you think of anything you wanna do, feel free to speak up, and we'll pop over to you as well. But we'll start with Theren heading to Mulundro. We'll say he's in this room here. Oh, come on. Sorry. My Discord's being weird.
-- **Jeff:** Or he's tied up and gagged for you.
 - **GM:** Oh, he does not have Incyte. Low roll. 20. Yeah. Yeah. He bought he seems to buy this story. Well, that is quite interesting. Let me ponder for a moment, and we're gonna hop over to Vy. Oh, please tell me I kept the thing again. I got no. I did not. We're just gonna have to pretend.
-- **Jeff:** Gonna have to title it do not get rid of.
-- **Jeff:** Yes. I'm not leaving that thing unattended.
-- **Jeff:** Wow.
-- **Jeff:** It's just a baby.
-- **Jeff:** Okay. Well,
-- **Jeff:** Does it match any of the environments in the case?
-- **Jeff:** Well, little guy, you're with me for now.
-- **Jeff:** Love you too. Technically, it's not scratched at the ground yet because I've been holding it this whole time.
-- **Jeff:** I feel honored that it's saying to me because maybe I am by smarter than she thinks. You know? She's feeling a little like, oh, maybe. So now she really wants to show it off to Theren. So I'm going to let bulldozer go play with the Albear cup. Make sure everyone's fed, including my new baby, and I wanna go find Theren and show off my new baby.
-- **Jeff:** Does the guy tell me what it prefers to eat?
-- **Jeff:** I want it to be, like a teddy bear at Marches.
-- **Jeff:** I'm kinda just preparing for a long rest.
-- **Jeff:** Over here just, like, traumatized because I've been in this all this armor for, like, months on a year, and now I'm in, like, just rags in my mind.
+- **Vy:** I feel honored that it's saying to me because maybe I am by smarter than she thinks. You know? She's feeling a little like, oh, maybe. So now she really wants to show it off to Theren. So I'm going to let bulldozer go play with the Albear cup. Make sure everyone's fed, including my new baby, and I wanna go find Theren and show off my new baby.
+- **Vy:** I'm kinda just preparing for a long rest.
 - **GM:** And then he will respond. Do you speak under common? Okay. He'll respond in under common, but you get the gist of, like, it end with you or something along those lines. It has that kind of feel to it. Those aren't the exact words he says, but he will close the door on your way out. And as you turn around, Theren, you see Vy holding something big in her arms.
-- **Jeff:** Look, Theren. It's my new baby. It said I was intelligent.
-- **Jeff:** So these creatures bind themselves to intelligent creatures, and it bound itself to me, which means I'm an intelligent creature. So how's that for a good mood? Gray matter.
-- **Jeff:** Ray render. Well, I was with, the Avengers going after the monster that was destroying the city, and it was its mom. And. Didn't kill its mom. He made it unconscious.
-- **Jeff:** The kid came out on its own. Was its natural time, and it doesn't do the mom doesn't take care of the kid anymore.
-- **Jeff:** Yeah. Well, okay. So birds and bees, Darren. Let's get into it.
-- **Jeff:** So when a mom and a dad love each other very much, they make a baby. And babies of all different types of species have different things they do. So this baby is supposed to grow up and be on its own. Unlike you, who needs a mom a lot. Psychic. Psychic.
-- **Jeff:** Really? Interesting.
-- **Jeff:** I'm always interested in interesting things.
-- **Jeff:** Oh. K. That sounds fun. Okay. Doctor, you're not here.
-- **Jeff:** Yeah. I know Jeff wants to go check on the prisoners in the morning with lengthen them, but then we could. I think I agreed to help with tomorrow's dinner rush.
-- **Jeff:** I don't remember if I need to help with breakfast.
-- **Jeff:** Feel like Vy is. She's like, when she wakes up, she's just happy.
-- **Jeff:** Opposite of what a dwarf normally is. Like, she forgot to keep the book of grudges and have, like, the book of happy moments or something.
-- **Jeff:** Trauma bondage. Abandoned by your parent at a young age. I relate.
-- **Jeff:** Okay. Question. What if they're not a performer and they hop in?
-- **Jeff:** Oh, well, this little guy can sing sometimes, but only to me because I'm his favorite.
-- **Jeff:** You know, it's smarter than bulldozer. Bulldozer has an intelligence of two.
-- **Jeff:** Try to Why as a thing for dumb creatures?
-- **Jeff:** Pardon, nasıl?
-- **Jeff:** Yeah. It's also sideways. Can you try to turn it off?
-- **Jeff:** Well, Zane said spiders kiss, and I said, is that porn?
-- **Jeff:** Actually, a racehorse. What's that? Racehorse? It's racehorse, rock band, or, porn star. Yeah. It was a radio in the morning we were listening to. It's a good There's only a lot of over. Surprise.
+- **Vy:** So these creatures bind themselves to intelligent creatures, and it bound itself to me, which means I'm an intelligent creature. So how's that for a good mood? Gray matter.
+- **Vy:** Ray render. Well, I was with, the Avengers going after the monster that was destroying the city, and it was its mom. And. Didn't kill its mom. He made it unconscious.
+- **Vy:** Okay. Question. What if they're not a performer and they hop in?
+- **Vy:** Try to Why as a thing for dumb creatures?
 
 ## Session 8-6-26
 - **GM:** Hello. Yikes. You rolled a 10. Perfectly forgettable. The bards will sing of someone else. Anyway, last session, Micah or Jeff and Vy took on a very large gray beast. They were able to subdue the owner and subdue the beast without killing either. You'd buy now has a new pet in her briefcase. Surely that will not come back to bite me later. Farron had an epic bard duel, where he was interrupted very rudely, by another bard, but managed to feed him in bardic combat. And we ended our session with people heading to sleep, and you guys have some various things I know you wanted to do. I know that Jeff has some things waiting for him to be picked up that he is pretty maybe anxious to get back to after last night's fights.
-- **Jeff:** Oh, yeah. Would agree. But mhmm.
-- **Jeff:** It was during the this thing. I you actually popped my one HP something during that. But, technically, we were level, like, nine, so I didn't have as much HP, which is so, like, I definitely got lower in a different session, but damage overall wise, for sure. Yesterday.
-- **Jeff:** I can either go first or you can skip me, but I just need to go pick up my stuff. And that's pretty much all I had planned, if I'm being honest, because it's gonna take, like, all of my resources.
-- **Jeff:** Marthor Pers을? Yes. I did have one thing. Yes.
-- **Jeff:** Miranda somehow remembered. Yes. I did want because I was gonna meet back up with the straggot boy, and he's he was gonna keep.
-- **Jeff:** Yes. It was it was it was late morning, though, so I guess I would still do.
 - **GM:** Yeah. You could yeah. You would have time if you wanted to stop by, the shop first. You can do that. Vy, is there anything you're planning on.
-- **Jeff:** Well, I needed to do some research on my new friend. That is a. That I definitely know the name of.
-- **Jeff:** Curious if it's American or English.
-- **Jeff:** Heck yeah. That's American.
-- **Jeff:** I also did promise I'd help in the kitchen again.
-- **Jeff:** You throw around his mother and family name to get him alone? Oh my god. Theren's a Neppo baby.
 - **GM:** Theren's an epo baby. Jeff is kind of a prince, and Vy.
-- **Jeff:** Oh my goodness. I'm an orphaned thief. When Kristen was here, she was a princess.
-- **Jeff:** Don't think It was Madison. We didn't I don't think we discussed Madison's backstory at all, if I'm being completely honest. I don't even know if she wrote one because okay.
-- **Jeff:** There's one store there is a I would like I would like to go get more of the, like, mail letters I can send that just, like, mail themselves and get replies, like that paper, whatever that was.
+- **Vy:** There's one store there is a I would like I would like to go get more of the, like, mail letters I can send that just, like, mail themselves and get replies, like that paper, whatever that was.
 - **GM:** Right. Okay. So fans heading to Malandro. Jeff is heading to pick up his items, and Vy has a choice as to where she would like to go. I think we'll start with Jeff, then we'll kinda cycle through. Where did I put that map?
-- **Jeff:** It's gonna focus.
-- **Jeff:** If you brought up the map, I could tell you where it was.
-- **Jeff:** Je sais que c'est pire. I didn't know if that was a burger.
-- **Jeff:** Yeah. I will I don't know if it would help you. I can tell you where it was on the full map, and then I don't know if it would help you figure it out. It was approximately, like, here. Because that there are from my remembrance, our hotel is, like, near the Center North. It's near this building, I think, one of these here. And I just went down this one. And so if something in this, like, general vicinity over here has, like, a forged name, That works. Also, I have the power. I'm pretty sure I can just go really quickly search through our session notes from last week.
-- **Jeff:** Armor and yes. I only left armor and then also commissioned something else. So I'm back for old pieces of items. Both items. Yes.
-- **Jeff:** We agreed on a price. I still have 34,000 gold. So either I had a shit ton or I didn't pay, and I don't know which it is. My memory tells me we agreed on either 15 or 20,000 gold, though.
-- **Jeff:** Believe it was fifteen if I remember because it was, like, ten then five, and then it was, like, this weird, deal. But, boy, howdy do I not remember if I hate.
-- **Jeff:** It's made me wanna go back to taking notes.
-- **Jeff:** I also, you know, sometimes care, sometimes don't. Did it? Probably. I'm looking through his stuff right now. Can you do that? Scribbler?
-- **Jeff:** Eznalio narkoga.
-- **Jeff:** I'll pay 3,000. Hey. Do not get me wrong. There is a receipt. AI can never be wrong. AI can never be wrong. Those numbers have to be correct.
-- **Jeff:** That might have been the down. I don't remember removing.
-- **Jeff:** I'm down I get I'm down for. Continue with that. Understanding. Because I get I really thought it was, like, 15,000 gold. So or maybe it was 20,000 gold, and I paid 1,500. I don't know. One of those two. We got 30,000 gold.
-- **Jeff:** Email.
-- **Jeff:** I found that so much faster than I did.
-- **Jeff:** Oh, I don't know. I don't know how you did lines. I have I have a times day of seventeen fifty six. Yeah. That it was correct.
-- **Jeff:** We certainly have the agreed upon gold on our person.
-- **Jeff:** Will promptly place 3 thousand gold pieces.
-- **Jeff:** It not the is that not the cult symbol? Am I misremembering?
-- **Jeff:** Excuse me, friend. Hello, sir. Friend, I don't remember this armor having this symbol and or belonging to my arch enemy's cult. Any chance you might be able to explain that?
-- **Jeff:** I'm just gonna very slowly just, like, point to it. Put a little, tap tap tap.
-- **Jeff:** I am familiar with it. Are you saying this is not my armor and that you just kinda mixed it up, or are you saying what are you saying? Oh, he was just wearing it.
-- **Jeff:** Gotcha. No. Yes. I am familiar with this symbol and somewhat familiar with the cult that it or the group that it belongs to. Are they here and giving you commissions?
-- **Jeff:** Woah. Where's your color? Most groups of people eventually either become cult like. Any big gatherings of people who have a doctrine are cultish. What enchantment are you putting on these?
-- **Jeff:** Just kinda give them, like, a.
-- **Jeff:** As in, like, it stops them from being detected or it stops.
-- **Jeff:** The name of the place?
-- **Jeff:** Yeah. Money is definitely still good. Now when you just said a few pieces here and there over the past few days, are we talking, like, one or two or, like it's a few to you.
-- **Jeff:** Interesting. And I must did they mention when they were gonna come pick it up? I know a few of them, and I was I would I've always wanted to get back in contact with a few of its members.
-- **Jeff:** Not she, you say.
-- **Jeff:** Die Diana Grau. Does my husband have any question in marriage? No. I thank you for this, Aubrey. Would you mind if I waited around?
-- **Jeff:** I got apparently, I have gold burning a hole in my pocket. Yeah. You're but as you can see, Britney.
-- **Jeff:** I paid good money. On that note, I'm going to don my armor. I'll feel whole again.
-- **Jeff:** Corrupted spell guard shield. Did that note go?
-- **Jeff:** Well, we discussed more restrictions than that. Yeah. But it was it was definitely not supposed to be, like, you can do it every turn kind of thing from my understanding because that would have been kind of broken. My remembrance of it, it was like, you can almost, like with in over the span of two turns, you can, like, kinda set it up. So, like, if you have shield out, if you wanted it, like, not this turn, but next turn to be able to use sword, you could, like, start that process. And then vice versa if you had sword and wide shields.
-- **Jeff:** Yes. But it would take my both my actions.
-- **Jeff:** Think if I just take both my bonus actions in this case or something along those lines.
-- **Jeff:** Don't know if that's super too good. Well, play it by you. Yeah.
-- **Jeff:** I definitely can't use my share with this as much.
+- **Vy:** If you brought up the map, I could tell you where it was.
+- **Vy:** Yeah. I will I don't know if it would help you. I can tell you where it was on the full map, and then I don't know if it would help you figure it out. It was approximately, like, here. Because that there are from my remembrance, our hotel is, like, near the Center North. It's near this building, I think, one of these here. And I just went down this one. And so if something in this, like, general vicinity over here has, like, a forged name, That works. Also, I have the power. I'm pretty sure I can just go really quickly search through our session notes from last week.
+- **Vy:** Excuse me, friend. Hello, sir. Friend, I don't remember this armor having this symbol and or belonging to my arch enemy's cult. Any chance you might be able to explain that?
+- **Vy:** Die Diana Grau. Does my husband have any question in marriage? No. I thank you for this, Aubrey. Would you mind if I waited around?
+- **Vy:** I got apparently, I have gold burning a hole in my pocket. Yeah. You're but as you can see, Britney.
+- **Vy:** I paid good money. On that note, I'm going to don my armor. I'll feel whole again.
+- **Vy:** Corrupted spell guard shield. Did that note go?
+- **Vy:** Well, we discussed more restrictions than that. Yeah. But it was it was definitely not supposed to be, like, you can do it every turn kind of thing from my understanding because that would have been kind of broken. My remembrance of it, it was like, you can almost, like with in over the span of two turns, you can, like, kinda set it up. So, like, if you have shield out, if you wanted it, like, not this turn, but next turn to be able to use sword, you could, like, start that process. And then vice versa if you had sword and wide shields.
+- **Vy:** Yes. But it would take my both my actions.
 - **GM:** Yeah. Looks like what the thing you bonk. The big bonk. The spiritual bonk as it were. Alright. So you are hanging out now, perusing, and waiting. And we will head over to. Set over to Theren and then Vy. If you're thinking about if you wanna go to the library, if you wanna go to Sill and Cypher. Mr. Theren. That's oronting you're chynne speak with. Lolth:, Lolth:, thank you. Okay. You do still have a key to his room.
 - **GM:** Alright. What's your next plan of action? We'll get your plan of action for where you wanna go next, and then we're gonna jump over to Vy. Okay. Hopping over to Vy, you've got a couple of different options for places you can go. Try.
-- **Jeff:** Like to start at the library, please.
-- **Jeff:** Also, I try to steal.
-- **Jeff:** Nothing. I would never steal from a library. Just get out my motley crew here.
-- **Jeff:** How big is the limber? One foot, three foot,
-- **Jeff:** Hi. I'm looking for books on gray renders.
-- **Jeff:** Currently, the little bye. But I think it goes under Little bye? Monsterrers. Monsterrers.
-- **Jeff:** Do with this. Oh, this is investigation is not bad, except it doesn't tell me what I roll. Micah, can you look at your screen to see what I roll?
-- **Jeff:** What is happening? Why do I not get to see this? Mean, showed an 11, but it also Not adding my Yeah. It's not adding any of your stuff. Can I add let me grab actual dice?
-- **Jeff:** Yeah. The dice aren't showing on my screen or my voice.
-- **Jeff:** Mean, it happens sometimes. What is she trying to roll?
-- **Jeff:** What the how do I look over here and see a plus 15 for athletics? What?
-- **Jeff:** Can I can I just.
-- **Jeff:** Sit. Please. Oops. That No. You need roll a d 20. Yeah.
-- **Jeff:** 9. 13.
-- **Jeff:** Feeding information, basic care information, preferred habitat.
-- **Jeff:** Just kind of preferred eating, preferred habitat, Just care general care.
-- **Jeff:** Jacob's yet to figure out a way to get me to not take on a creature. So gross this at her. Oh, crap. Make it ugly as hell. It doesn't work. It's just a bad way.
-- **Jeff:** Yes. I would like to go find those notes.
-- **Jeff:** I don't know if I wanna wait here much longer. I did wanna say hi and see what they were up to, but I do have other commitments to take care of today. I guess what.
-- **Jeff:** Yeah. No. I would I would love that. We're staying at the Red Dragon Inn. No. This is Micah not remembering.
-- **Jeff:** Do you guys have a policy on, if someone doesn't come pick up, like, a item, like, how long you'll hold it for? Because I again, like, I'm looking for them. So if they don't come pick it up and it and it goes past that time, I would be more than willing to buy them and then hold on to them as I look for them and can give it to them in the future.
-- **Jeff:** I'm I'm in town for the next some amount of hours at this point, probably less than twenty four, so it might not work out. Again, you have my address, so please don't hesitate to send a message. Keep me informed.
-- **Jeff:** I will. I definitely have a spell I wanted to cast, and I wish I was looking it up earlier. But I also didn't know. Have anything I can, like don't know if I prepared it. I remember having, like, a trap spell that I could have placed outside the door that would go off if a specific person walked over it, but I don't know if that's me remembering something I have or if I actually have it. That just stops teleporting.
-- **Jeff:** No. I was more looking for, like, a trap based one where I can have it just, like, notify me, but I don't think that is a concept.
-- **Jeff:** Yeah. I don't even have that either. So.
-- **Jeff:** Oh, you're right. Well, yeah, I guess I got the exception for the hunt, and it's probably over now. Well, I will do none of that then.
-- **Jeff:** I take a different type of I would like to cast the seventh level spell destroy. The seventh level spell, win the encounter.
-- **Jeff:** So I got nothing actually. So I will just continue on and try and meet up with Clint. I well, quickly, though, can I as I'm leaving the shop, can I see if anyone is, like, watching it, like, seeing if when I leave and kind of anticipating it? Like, they were going to go in, but then realized I was there and are, like, kinda staking that out almost.
-- **Jeff:** Heck yeah. I have that. Maybe some on the Well, let's see. It's been higher. 10.
-- **Jeff:** That's super fair. Okay. But I will officially head out to go meet up with Clint.
-- **Jeff:** F. Don't remember where the guard station is. I remember the town square has me walk past the hotel or the inn. So if I do go past the inn, I would love to use my earpiece of communication that lets whatever it is, just to ask if anyone's if I get in range of anyone. Would like to inform people that I can that, like, the cult of the eternal one is active in the city and to be on the lookout.
-- **Jeff:** It would probably specifically go to well, I don't know. Yeah. Actually, I don't know if I know where anyone went. You know what? Scratch that. I'm just gonna burn it and use a ascending spell, probably specifically to Wonder if that can trigger the Oh, it might. Would that trigger antimagic? That might be actually a good question. I'll hold off.
-- **Jeff:** A hold off. It's all good. Let me just I'll keep to the original thing. If I happen to walk past 500 feet or whatever the small is, I'll do it. If not, I'll just wait to and maybe just talk to the guard captain.
+- **Vy:** Currently, the little bye. But I think it goes under Little bye? Monsterrers. Monsterrers.
+- **Vy:** What is happening? Why do I not get to see this? Mean, showed an 11, but it also Not adding my Yeah. It's not adding any of your stuff. Can I add let me grab actual dice?
+- **Vy:** Mean, it happens sometimes. What is she trying to roll?
+- **Vy:** What the how do I look over here and see a plus 15 for athletics? What?
+- **Vy:** Sit. Please. Oops. That No. You need roll a d 20. Yeah.
+- **Vy:** Yes. I would like to go find those notes.
+- **Vy:** I will. I definitely have a spell I wanted to cast, and I wish I was looking it up earlier. But I also didn't know. Have anything I can, like don't know if I prepared it. I remember having, like, a trap spell that I could have placed outside the door that would go off if a specific person walked over it, but I don't know if that's me remembering something I have or if I actually have it. That just stops teleporting.
+- **Vy:** Oh, you're right. Well, yeah, I guess I got the exception for the hunt, and it's probably over now. Well, I will do none of that then.
+- **Vy:** I take a different type of I would like to cast the seventh level spell destroy. The seventh level spell, win the encounter.
+- **Vy:** So I got nothing actually. So I will just continue on and try and meet up with Clint. I well, quickly, though, can I as I'm leaving the shop, can I see if anyone is, like, watching it, like, seeing if when I leave and kind of anticipating it? Like, they were going to go in, but then realized I was there and are, like, kinda staking that out almost.
+- **Vy:** It would probably specifically go to well, I don't know. Yeah. Actually, I don't know if I know where anyone went. You know what? Scratch that. I'm just gonna burn it and use a ascending spell, probably specifically to Wonder if that can trigger the Oh, it might. Would that trigger antimagic? That might be actually a good question. I'll hold off.
 - **GM:** Yeah. I'm gonna say at this point, don't I believe Theren would have already spoken to Malandro, and it's probably on his way to spell or cipher and scribes. I think that Vy you might catch Vy as she's walking, also on the way to Cypher And Scribe, but she's coming from a place that's kinda closer to the town. So you'll hear it just very faintly into your earpiece by.
-- **Jeff:** Yes. I'll just be like, hey. To anyone who can hear this, if I happen to get within range, the cult the cult of the eternal one is commissioning anti scrying armor. It doesn't seem like it's a big outfit, but definitely somewhere in, like, the 10 to 15 person range. And we all know that they cannot be up to good. So, keep that in mind. Let Erin know if you happen to run into him. Interesting. I don't like that. I love that. It's super great. Jeff's psych.
-- **Jeff:** Oh, awesome. Alright. But mine is, like, baby version.
-- **Jeff:** Not too bad. Flint, I unfortunately just learned that there is a outfit for the cult of the eternal one in this city. So we know how much how good how much good they can do. So maybe be on the lookout and let and or know.
-- **Jeff:** Yes. I would love to do that if we can get his ear.
-- **Jeff:** Maybe we can ask the prisoner that we're here to see if she knows anything as well. Heck yeah.
-- **Jeff:** Sorry. I'm trying to get there. Good morning, captain. I'm here with my I am tagging along to my companion who is taking charge on the, disturbance. Don't even know. Adventure mission. I believe we delivered a prisoner here last night. God bless. And we were just following up trying to glean some information about it and also have a discussion about some slightly more disturbing news.
-- **Jeff:** I officially, like, assuming it'd be in the same spot, like, on the chest piece here. Can I just see if he has a, a bloody teardrop or whatever?
-- **Jeff:** I can hopefully do better than I did before. I can no. I can't. 11.
-- **Jeff:** Okay. That's good. So I'll continue on. I just got back from the top 80 town blacksmith, the old smoke and the young flame. Very reputable place. Fantastic work. But I noticed that they were doing commissions with the cult of the eternal one crest on it. And we have had run ins with them in the past, and nothing good can come from them doing anything in this city. It seems like they're commissioning anti scrying armor.
-- **Jeff:** He look nervous at all?
-- **Jeff:** Oh, good. A new one.
-- **Jeff:** Not 17.
-- **Jeff:** Yeah. It's not too far from here, Jeff says very confidently.
-- **Jeff:** Perfect. They're they're good people. They're good. They're good people.
-- **Jeff:** He's good. He's nice. We like them. They did nothing wrong. They're just working. Right.
-- **Jeff:** I have an off topic E and D question. What do bunnies in D and D look like?
-- **Jeff:** I confused at why they have the same peasant person imprisoned, like, 10 times? Jim. Hi, Jim. Hi, Jim. Jim.
-- **Jeff:** 6 7.
-- **Jeff:** Just pulling it up. It's I guess it makes sense because it's in yeah.
-- **Jeff:** They're running an elaborate, like, scam.
-- **Jeff:** I guess I'll just come up to, like, and just be kinda, like.
-- **Jeff:** I don't particularly have much to say to you. I'm just trying to understand what's kinda going on in this city. I'm a little bit new. I'm just trying to catch up with things. We were told that you were causing multiple disturbances throughout the city for no apparent reason, but also that no one was seriously hurt. So I can't imagine you. Are doing this out of, like, malice. Why? Fair enough. Well, I don't really have much to say in anything that goes on around here, but I hope the person or thing that you were protecting is worth it. I do have one question realistically now, in. I guess you don't have to answer, but I would I mean, Jeff would love to pay attention to how she reacts. But do you do you know anything of, like, the cult of the eternal ones actions in the city?
-- **Jeff:** Can you stop that? And can Jeff just, like, absorb the cosmos and get the answer? Because the deck that Jeff's using are not being cooperative. 14.
-- **Jeff:** Why? Do you are you in are you, familiar with the cult of the eternal one? Because I have some pretty close history with them. Jeff is not happy now. There's a there's a not subtle Ah, I see you know my father. May he rest in pieces. Right. Yes. For now, he seems to get entangled in some fun things that always come back to bite me. So you obviously seem to know of my father and the cults. Is it with, loyalty or with the same nature that I have? Mad, are you? Like, is this an intuit?
-- **Jeff:** I don't know if he's, like, mad yet, but definitely more and I'll try and act it, but more clip, like, more short, I guess. Short-tempered.
-- **Jeff:** Fun. I sure would love to figure out what that man has planned ahead of time, but can't jump the gun yet, it seems. Can't seem to get rid of him either. Sure you don't wanna spoil it just a little bit taste of what's to come?
-- **Jeff:** I'm sure, and I'm also sure that you won't really be around to experience it. So I'll let you have your last bit of fun before this guard behind me has his. That is all I had. I just wanted to look in your eyes and ask these final questions. So enjoy the rest of your life, however short it may be. I guess I will turn to Plinth and ask him if he has anything he would like to say or ask.
-- **Jeff:** Can I wave at the tiefling?
-- **Jeff:** Sorry. No. Miranda's laughing at what I was doing. Çok teşekkür.
-- **Jeff:** He zoomed in really, really fucking close on the token. C'est pour toi. C'est correct.
-- **Jeff:** I have so many questions. Now with that, I think Jeff will suddenly just go back and wait for the guard captain's return to kinda get his side of the story on what happened with. Smoke boy. Smoke and flame. Yes.
-- **Jeff:** Specifically also would like to wave at the seven gyms on my way out.
-- **Jeff:** Hey. What's up, buttercup?
-- **Jeff:** Did you get it on with that bard? I was talking to Mountain in the kitchen, and she said that you two were, like, duetting really hardcore last night.
-- **Jeff:** Oh, she said it was, like, natural chemistry up there.
-- **Jeff:** Ай, ай, бай!
-- **Jeff:** There's a hummingbird. Like a hummingbird. Why not? He's he's a. Oh, nice. That's awesome.
-- **Jeff:** I do well. How are you?
-- **Jeff:** What did you do this time?
-- **Jeff:** Two should just kiss already.
-- **Jeff:** Okay. So the container etched with runes. Since I'm wearing my helm of speak of comprehend languages. Is a room something I can't is a is a room a language I can comprehend if I touch it?
-- **Jeff:** Follow-up question. Was it this game where we were playing and we found something with rooms that we couldn't read or understand? Was that a dream I had?
-- **Jeff:** Okay. So it's there wasn't, like, we recently found either in the battle I was just in or anything where we found a paper with stuff we couldn't read.
-- **Jeff:** Great. Okay. So then, first of all, I want the purple quill with a silver nib that glitters. That sounds pretty. And then I would like to ask. I'm sorry, ma'am. I didn't catch your name. I'm gonna stand purposefully in front of Theren.
-- **Jeff:** Oh, that's so sweet of you. It's a little bar, but that's still very sweet of you. I was wondering, do you happen to have parchment that I can write messages on and it'll go to a friend in a faraway city, and then they can send a reply to me?
-- **Jeff:** That would be wonderful. And then do you happen to have any books on beasts or monstrosities? I did notice that you had a two tome with a beast on it. Right? I didn't look much closer than that, to be honest.
-- **Jeff:** Can I buy an attunement slot?
-- **Jeff:** Okay. Yeah. I'm still interested in.
-- **Jeff:** I just wanna peek and see if it has one thing real fast, but I'm pretty sure I'm gonna purchase this.
-- **Jeff:** 'm gonna peek and see if it has information on gray rendering.
-- **Jeff:** And then I wanna so then I'm gonna test it, and then I'm gonna think about bulldozer. Yes, I would very much like this book, please. I'll hold on to it. I'm ready to purchase, though.
-- **Jeff:** I also wanna grab the purple quilt. It's just pretty. I'm sure it does things, but it's pretty.
-- **Jeff:** Does Theren overhear me not bargaining.
-- **Jeff:** Okay. So I just start getting the money out and start ready to pay.
-- **Jeff:** All of a sudden, Vy remembers oh, Theren. I got a message from Jeff. He said the cult of the eternal one is in town, and we need to be on the lookout. There's, like, ten to twelve or something like that. And I want to, while I'm saying it, purposefully say it out loud and just, like, see the shopkeeper in my peripheral.
-- **Jeff:** That was my reaction. There he goes. Cool. Cool. Cool. Cool. And I go, that was my reaction.
-- **Jeff:** Because we're adventurer.
-- **Jeff:** Our friend lost his parents because of it.
-- **Jeff:** By times in unprompted,
+- **Vy:** I have an off topic E and D question. What do bunnies in D and D look like?
+- **Vy:** I'm sure, and I'm also sure that you won't really be around to experience it. So I'll let you have your last bit of fun before this guard behind me has his. That is all I had. I just wanted to look in your eyes and ask these final questions. So enjoy the rest of your life, however short it may be. I guess I will turn to Plinth and ask him if he has anything he would like to say or ask.
+- **Vy:** He zoomed in really, really fucking close on the token. C'est pour toi. C'est correct.
+- **Vy:** I have so many questions. Now with that, I think Jeff will suddenly just go back and wait for the guard captain's return to kinda get his side of the story on what happened with. Smoke boy. Smoke and flame. Yes.
+- **Vy:** Follow-up question. Was it this game where we were playing and we found something with rooms that we couldn't read or understand? Was that a dream I had?
+- **Vy:** All of a sudden, Vy remembers oh, Theren. I got a message from Jeff. He said the cult of the eternal one is in town, and we need to be on the lookout. There's, like, ten to twelve or something like that. And I want to, while I'm saying it, purposefully say it out loud and just, like, see the shopkeeper in my peripheral.
+- **Vy:** That was my reaction. There he goes. Cool. Cool. Cool. Cool. And I go, that was my reaction.
 - **GM:** Scroll of Quickening. I believe your dwarvish friend was looking at it a little bit ago. It is she'll kinda mosey her way on over, and she picks up the box with runes or the scroll in the container etched with runes that Vy had been looking at. The scroll of quickening. Find it. I went too far. Scroll of quick wing. This parchment scroll is held in a container etched with golden symbols and has a smooth texture. Any text written on the scroll can be read at can be read at half its usual pace. When the parchment scroll is used to create a spell scroll with a spell that has the casting time of an action, the caster can use a bonus action instead of an action to attempt to cast the spell. The spell scroll otherwise functions as a nor as normal and crumbles to dust once the spell has been cast from.
-- **Jeff:** Was just gonna say, I technically just customized the item and just gave it a notes, and it shows up on the main page so I can see it. But if you wanna give me, like, the exact I'll send you what I wrote, and then you can we can just work on it together.
-- **Jeff:** Wait to find out what my pen does.
-- **Jeff:** I'm gonna let you choose Centimeters because Vy never asked and the shopkeeper never said. You can do it whenever I write with it. I'll make sure to say I'm writing with it or I'm playing with the quilt or I have it out. And you can decide if its abilities spark then or shoot off or they get told by NPCs. I'm gonna let you flavor that one in because my just went pretty and grabbed it.
-- **Jeff:** I have a cigar box?
-- **Jeff:** Curious as to why I decided to keep that, but I had a reason. I'm good forever now.
-- **Jeff:** You get them, girl.
-- **Jeff:** You think he's heading back to the tavern?
-- **Jeff:** I'm gonna go into my earpiece. I have no idea where I'm located currently. I'm gonna go, this is Vy. Is Jeff out there? Jeff? Hello, Jeff? Jeff?
-- **Jeff:** Hi, everyone. That did good. Hey. Just be on the lookout, you said. So look out.
-- **Jeff:** Yeah. For what? I'll get more you'll probably get more information.
-- **Jeff:** I'm glad that O'Malley, this is the cat.
-- **Jeff:** You like our parrot.
-- **Jeff:** Like to start off by throwing around fireballs.
-- **Jeff:** Don't we headed up. I don't know where the entrance to the dungeon is, so I'd assume we might be waiting in the courtyard and not his office.
-- **Jeff:** You definitely start off annoyed with them, but slowly but surely, they whittle you down.
-- **Jeff:** Nothing of importance. As you know, the prisoner refused to talk. It does seem like they are heavily involved with the cult of the paternal, either in a positive way or negative. They seem to be foreshadowing some events to come that are definitely not good.
-- **Jeff:** I would agree.
-- **Jeff:** Hopefully, you paid a fair price for these.
-- **Jeff:** I would probably leave that to you. It seems like the prisoner wanted nothing to do with me and might need a little bit of coercion to, start talking.
-- **Jeff:** Please do. I don't know if you know much of the cult of the eternal one, but you should be on alert for them infiltrating places of, importance around this city. They like to warm their way in before taking over. It's like a festering rot.
-- **Jeff:** I guess with that, Jeff will head back to the inn because they got nothing else.
-- **Jeff:** Hazel. Yes. Take out everything.
-- **Jeff:** Explosion in the digital scroll initiative.
-- **Jeff:** Je reste à mon tour.
+- **Vy:** I'm gonna let you choose Centimeters because Vy never asked and the shopkeeper never said. You can do it whenever I write with it. I'll make sure to say I'm writing with it or I'm playing with the quilt or I have it out. And you can decide if its abilities spark then or shoot off or they get told by NPCs. I'm gonna let you flavor that one in because my just went pretty and grabbed it.
+- **Vy:** You think he's heading back to the tavern?
+- **Vy:** Don't we headed up. I don't know where the entrance to the dungeon is, so I'd assume we might be waiting in the courtyard and not his office.
+- **Vy:** Explosion in the digital scroll initiative.
 
