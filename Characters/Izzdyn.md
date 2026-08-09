@@ -8,3 +8,5 @@
 - **12-4-25:** Izzdyn was associated with the party's ship and the larger naval conflict while the group prepared for combat against the Blood Rider.
 - **3-12-26:** Vy considered asking Izzdyn whether it had dealt with devils before, using the sword as a source of historical and supernatural knowledge.
 - **6-11-26:** A shard recovered after the Oddlwin battle radiated authority, suggesting a connection to the same divine-level forces associated with Izzdyn and Godsbane.
+- **Additional recovered event:** The transcript sometimes renders Izzdyn as “Isdyn,” “Izin,” or “Izz.” References to an intelligent sword, a trapped soul, or a Russian-accented voice were assigned to Izzdyn.
+- **Additional recovered event:** The party repeatedly consulted Izzdyn about the Eternal One, devils, undead, and the symbols found in the temples.

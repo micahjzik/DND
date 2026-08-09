@@ -2,6 +2,10 @@
 
 These files summarize recurring characters, creatures, and powers mentioned in the campaign transcripts. Entries are paraphrased for readability and arranged in session order rather than copied from the raw dialogue.
 
+See [Name Corrections](Name%20Corrections.md) for the likely transcription variants that were consolidated under the correct characters.
+
+For a campaign-wide chronology, see [Campaign Summary](../Campaign%20Summary.md).
+
 Names and spellings follow the cleaned transcripts where possible. Some transcription errors made identities or details uncertain; those points are described cautiously rather than presented as fact.
 
 ## Files
